@@ -1,0 +1,36 @@
+{
+ "scenario": "nz-coalition-2026",
+ "brain": "claude-haiku-5-5",
+ "runs": 5,
+ "outcomes": {
+  "second election": 5
+ },
+ "roles": {
+  "national": {
+   "no government": 5
+  },
+  "labour": {
+   "no government": 5
+  },
+  "greens": {
+   "no government": 5
+  },
+  "act": {
+   "no government": 5
+  },
+  "nz-first": {
+   "no government": 5
+  },
+  "top": {
+   "no government": 5
+  },
+  "te-pati-maori": {
+   "no government": 5
+  }
+ },
+ "terms": {},
+ "gave_up": {},
+ "avg_score_when_signed": {},
+ "avg_rounds": 1.0,
+ "errors": 40
+}
