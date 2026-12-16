@@ -183,6 +183,11 @@ def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str
             on_round(rnd, scene)
         if formed:
             break
+        # 0.2.0: when every party's first turn failed (no key, a refusal on every turn), the rest of the run would fail the
+        # same way and still cost money, so it stops here
+        if rnd == 0 and round_log["moves"] and all(m.get("error") for m in round_log["moves"]):
+            errors.append("every party's first turn failed, so this run stopped after round 1")
+            break
 
     if formed:
         vote = confidence_vote(scn, formed.members, formed.support, formed.abstain)
@@ -195,7 +200,7 @@ def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str
             ledger=ledger, log=log, errors=errors,
         )
     outcome = scn.rules.get("no_deal_outcome", "no_deal")
-    return RunResult(seed=seed, outcome=outcome, label=outcome.replace("_", " "), rounds=scn.max_rounds,
+    return RunResult(seed=seed, outcome=outcome, label=outcome.replace("_", " "), rounds=len(log),
                      government=None, ledger={}, log=log, errors=errors)
 
 

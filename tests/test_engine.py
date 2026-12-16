@@ -159,3 +159,12 @@ def test_publish_results(scn, tmp_path):
     assert idx["batches"][0]["id"] == "123" and idx["batches"][0]["request"] == "abc"
     assert (checkout / "runs" / "123" / "run-001.md").exists()
     assert not (checkout / "runs" / "123" / "run-001.json").exists()
+
+
+def test_run_stops_when_every_first_turn_fails(scn):
+    class Broken(StubBrain):
+        def act(self, *a, **k):
+            raise RuntimeError("model declined this turn (test)")
+    r = run_one(scn, Broken(), seed=1)
+    assert r.rounds == 1 and r.government is None
+    assert r.errors[-1].startswith("every party's first turn failed")

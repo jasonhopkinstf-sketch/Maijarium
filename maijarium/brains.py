@@ -220,7 +220,10 @@ class ClaudeBrain:
         add_usage(self.usage, u)
         add_usage(self.usage_by_model.setdefault(model, {}), u)
         if resp.stop_reason == "refusal":
-            raise RuntimeError("model declined this turn")
+            sd = getattr(resp, "stop_details", None)
+            sd = sd if isinstance(sd, dict) else (sd.model_dump() if hasattr(sd, "model_dump") else {})
+            why = ", ".join(str(sd[k]) for k in ("category", "explanation") if sd.get(k))
+            raise RuntimeError(f"model declined this turn ({why or 'no reason given'})")
         if resp.stop_reason == "max_tokens":
             raise RuntimeError("model ran out of tokens this turn")
         text = next(b.text for b in resp.content if b.type == "text")
