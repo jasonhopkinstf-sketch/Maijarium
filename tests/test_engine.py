@@ -90,7 +90,7 @@ def test_claude_brain_request_shape(scn, monkeypatch):
     class FakeMessages:
         def create(self, **kw):
             sent.update(kw)
-            empty = {"private_note": "", "messages": [], "responses": [], "walk_away": False,
+            empty = {"next_steps": "", "messages": [], "responses": [], "walk_away": False,
                      "new_proposal": {"make_proposal": False, "members": [], "support": [], "abstain": [],
                                       "terms": [], "side_deals": "", "pitch": ""}}
             return SimpleNamespace(stop_reason="end_turn", usage=SimpleNamespace(input_tokens=1, output_tokens=1),
@@ -106,3 +106,65 @@ def test_claude_brain_request_shape(scn, monkeypatch):
     assert sent["system"][0]["cache_control"] == {"type": "ephemeral"}
     assert "temperature" not in sent
     assert "Opportunity" in sent["system"][0]["text"]
+
+
+def test_haiku_has_no_fallbacks(scn, monkeypatch):
+    """Haiku 5.5 has no server-side fallback, so we must not ask for it (0.2.0)."""
+    sent = []
+
+    class FakeMessages:
+        def create(self, **kw):
+            sent.append(kw)
+            return SimpleNamespace(stop_reason="end_turn",
+                                   usage=SimpleNamespace(input_tokens=5, output_tokens=2, cache_read_input_tokens=100),
+                                   content=[SimpleNamespace(type="text", text=json.dumps({"scene": "x"}))])
+
+    import anthropic
+    monkeypatch.setattr(anthropic, "Anthropic", lambda: SimpleNamespace(messages=FakeMessages()))
+    ClaudeBrain(model="claude-haiku-5-5").scene(scn, {"round": 0}, None)
+    ClaudeBrain(model="claude-opus-5-5").scene(scn, {"round": 0}, None)
+    assert "extra_body" not in sent[0] and "extra_headers" not in sent[0]
+    assert sent[1]["extra_body"] == {"fallbacks": "default"}
+
+
+def test_cost_estimates():
+    from maijarium.cost import cost_usd, estimate_usd
+    assert estimate_usd("claude-haiku-5-5", 5) < 2
+    assert estimate_usd("claude-opus-5-5", 20) > estimate_usd("claude-sonnet-5-5", 20) > estimate_usd("claude-haiku-5-5", 20)
+    assert estimate_usd("some-other-model", 5) is None
+    assert cost_usd("claude-haiku-5-5", {"input_tokens": 1_000_000, "output_tokens": 1_000_000}) == 0.6
+
+
+def test_results_json_for_maijel(scn, tmp_path):
+    from maijarium.report import write_outputs
+    results = run_many(scn, StubBrain, 3, base_seed=1)
+    write_outputs(scn, results, "stub", tmp_path, {"model": "stub"})
+    doc = json.loads((tmp_path / "results.json").read_text())
+    assert doc["model"] == "stub" and len(doc["runs_list"]) == 3
+    assert doc["labels"]["actors"] and doc["labels"]["issues"]
+    assert all((tmp_path / r["transcript"]).exists() for r in doc["runs_list"])
+
+
+def test_publish_results(scn, tmp_path):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("pub", Path(__file__).parent.parent / "tools" / "publish_results.py")
+    pub = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pub)
+    batch = tmp_path / "out"
+    write_outputs(scn, run_many(scn, StubBrain, 2, base_seed=1), "stub", batch, {"model": "stub", "runs": 2,
+                                                                               "started": "2026-12-16T05:00:00Z"})
+    checkout = tmp_path / "results"
+    assert pub.main([str(checkout), str(batch), "123", "--request", "abc"]) == 0
+    idx = json.loads((checkout / "index.json").read_text())
+    assert idx["batches"][0]["id"] == "123" and idx["batches"][0]["request"] == "abc"
+    assert (checkout / "runs" / "123" / "run-001.md").exists()
+    assert not (checkout / "runs" / "123" / "run-001.json").exists()
+
+
+def test_run_stops_when_every_first_turn_fails(scn):
+    class Broken(StubBrain):
+        def act(self, *a, **k):
+            raise RuntimeError("model declined this turn (test)")
+    r = run_one(scn, Broken(), seed=1)
+    assert r.rounds == 1 and r.government is None
+    assert r.errors[-1].startswith("every party's first turn failed")

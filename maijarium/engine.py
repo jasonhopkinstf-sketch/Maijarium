@@ -50,7 +50,7 @@ def _view_for(scn: Scenario, actor_id: str, rnd: int, scene: str, event: str | N
             for p in proposals if p.status == "open"
         ],
         "messages": visible_msgs[-30:],
-        "your_private_notes": notes.get(actor_id, [])[-4:],
+        "your_earlier_aims": notes.get(actor_id, [])[-4:],
         "referee_feedback_to_you": feedback.get(actor_id, [])[-6:],
         "walked_away": sorted(walked),
     }
@@ -104,9 +104,10 @@ def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str
                 round_log["moves"].append({"actor": actor_id, "error": str(e)})
                 continue
             move: dict[str, Any] = {"actor": actor_id}
-            if action.get("private_note"):
-                notes.setdefault(actor_id, []).append(f"[{scn.round_label(rnd)}] {action['private_note']}")
-                move["private_note"] = action["private_note"]
+            aim = action.get("next_steps") or action.get("private_note")
+            if aim:
+                notes.setdefault(actor_id, []).append(f"[{scn.round_label(rnd)}] {aim}")
+                move["next_steps"] = aim
             for m in action.get("messages") or []:
                 to = m.get("to", "all")
                 if to != "all" and to not in scn.actors:
@@ -183,6 +184,11 @@ def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str
             on_round(rnd, scene)
         if formed:
             break
+        # 0.2.0: when every party's first turn failed (no key, a refusal on every turn), the rest of the run would fail the
+        # same way and still cost money, so it stops here
+        if rnd == 0 and round_log["moves"] and all(m.get("error") for m in round_log["moves"]):
+            errors.append("every party's first turn failed, so this run stopped after round 1")
+            break
 
     if formed:
         vote = confidence_vote(scn, formed.members, formed.support, formed.abstain)
@@ -195,7 +201,7 @@ def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str
             ledger=ledger, log=log, errors=errors,
         )
     outcome = scn.rules.get("no_deal_outcome", "no_deal")
-    return RunResult(seed=seed, outcome=outcome, label=outcome.replace("_", " "), rounds=scn.max_rounds,
+    return RunResult(seed=seed, outcome=outcome, label=outcome.replace("_", " "), rounds=len(log),
                      government=None, ledger={}, log=log, errors=errors)
 
 

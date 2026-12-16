@@ -1,0 +1,118 @@
+# Run a batch of Maijarium talks with Claude and publish the results to the `results` branch,
+# where Maijel's Maijarium page reads them (0.2.0).
+#
+# Started from Maijel (workflow_dispatch), from the Actions tab, or by a push to a branch
+# whose commit message contains [haiku-test] (used to test before merging).
+# The Anthropic key lives only in this repo's ANTHROPIC_API_KEY secret.
+name: Run Maijarium
+
+run-name: >-
+  ${{ github.event_name == 'workflow_dispatch'
+      && format('Maijarium {0} x{1} {2}', inputs.model, inputs.runs, inputs.request)
+      || 'Maijarium Haiku test' }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Model for the parties and the referee
+        type: choice
+        options: [claude-haiku-5-5, claude-sonnet-5-5, claude-opus-5-5]
+        default: claude-haiku-5-5
+      runs:
+        description: How many runs of the talks (1 to 20)
+        type: number
+        default: 5
+      effort:
+        description: How hard each model thinks
+        type: choice
+        options: [low, medium, high]
+        default: medium
+      request:
+        description: Id Maijel uses to find this run (leave empty by hand)
+        type: string
+        default: ""
+  push:
+    branches-ignore: [main, results]
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[haiku-test]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      MODEL: ${{ inputs.model || 'claude-haiku-5-5' }}
+      RUNS: ${{ inputs.runs || 5 }}
+      EFFORT: ${{ inputs.effort || 'medium' }}
+      REQUEST: ${{ inputs.request }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install
+        run: pip install -e .
+
+      - name: Check the inputs and that the key is set (by name only)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "${ANTHROPIC_API_KEY}" ]; then
+            echo "::error::The ANTHROPIC_API_KEY repository secret is missing."
+            exit 1
+          fi
+          echo "ANTHROPIC_API_KEY is set."
+          case "$RUNS" in ''|*[!0-9]*) echo "::error::runs must be a whole number"; exit 1;; esac
+          if [ "$RUNS" -lt 1 ] || [ "$RUNS" -gt 20 ]; then echo "::error::runs must be 1 to 20"; exit 1; fi
+          case "$REQUEST" in *[!A-Za-z0-9-]*) echo "::error::request may only hold letters, digits and hyphens"; exit 1;; esac
+
+      - name: Run the talks
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          PAR=$(( RUNS < 5 ? RUNS : 5 ))
+          python -m maijarium run scenarios/nz-coalition-2026 \
+            --model "$MODEL" --runs "$RUNS" --effort "$EFFORT" --parallel "$PAR" \
+            --out "out/$GITHUB_RUN_ID"
+          cat "out/$GITHUB_RUN_ID/summary.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the raw records for 30 days
+        uses: actions/upload-artifact@v4
+        with:
+          name: maijarium-${{ github.run_id }}
+          path: out/${{ github.run_id }}
+          retention-days: 30
+
+      - name: Publish to the results branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          URL="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for i in 1 2 3 4 5; do
+            rm -rf pub
+            if git ls-remote --exit-code --heads "$URL" results >/dev/null 2>&1; then
+              git clone -q --depth 1 --branch results "$URL" pub
+            else
+              git init -q -b results pub
+              git -C pub remote add origin "$URL"
+            fi
+            python tools/publish_results.py pub "out/$GITHUB_RUN_ID" "$GITHUB_RUN_ID" \
+              --request "$REQUEST" --event "$GITHUB_EVENT_NAME" --commit "$GITHUB_SHA"
+            git -C pub add -A
+            git -C pub commit -q -m "Results for run $GITHUB_RUN_ID"
+            if git -C pub push -q origin results; then
+              echo "Published runs/$GITHUB_RUN_ID to the results branch."
+              exit 0
+            fi
+            sleep $(( i * 5 ))
+          done
+          echo "::error::Could not publish to the results branch."
+          exit 1
