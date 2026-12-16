@@ -1,6 +1,22 @@
 {
  "batches": [
   {
+   "id": "49723929739",
+   "request": "",
+   "event": "push",
+   "scenario": "NZ coalition talks, December 2026",
+   "model": "claude-haiku-5-5",
+   "effort": "medium",
+   "runs": 5,
+   "started": "2026-12-16T05:08:56Z",
+   "seconds": 459,
+   "cost_usd": 0.354,
+   "outcomes": {
+    "second election": 5
+   },
+   "errors": 0
+  },
+  {
    "id": "49723668963",
    "request": "",
    "event": "push",
