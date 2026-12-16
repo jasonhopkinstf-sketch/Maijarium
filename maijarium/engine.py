@@ -56,7 +56,10 @@ def _view_for(scn: Scenario, actor_id: str, rnd: int, scene: str, event: str | N
     }
 
 
-def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str], None] | None = None) -> RunResult:
+def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str], None] | None = None,
+            on_step: Callable[[list[dict[str, Any]]], None] | None = None) -> RunResult:
+    """on_step (0.3.0) is called with the log so far after the scene is set, after every turn and after each round's
+    ruling, so a watcher can follow the run as it happens (see live.py)."""
     rng = random.Random(seed)
     proposals: list[Proposal] = []
     messages: list[dict[str, Any]] = []
@@ -90,6 +93,8 @@ def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str
             scene = f"{scn.round_label(rnd)}."
             errors.append(f"round {rnd} referee: {e}")
         round_log: dict[str, Any] = {"round": rnd, "date": scn.round_label(rnd), "event": event, "scene": scene, "moves": []}
+        step = (lambda: on_step(log + [round_log])) if on_step else (lambda: None)
+        step()
 
         # 2. Actors move, in a random order each round.
         order = [a for a in scn.actors if a not in walked]
@@ -102,6 +107,7 @@ def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str
             except Exception as e:
                 errors.append(f"round {rnd} {actor_id}: {e}")
                 round_log["moves"].append({"actor": actor_id, "error": str(e)})
+                step()
                 continue
             move: dict[str, Any] = {"actor": actor_id}
             aim = action.get("next_steps") or action.get("private_note")
@@ -171,6 +177,7 @@ def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str
                         p.accepted_by.discard(actor_id)
                 move["walked_away"] = True
             round_log["moves"].append(move)
+            step()
 
         # 3. Referee rules: does any open proposal now form a government?
         ready = [p for p in proposals if p.status == "open" and set(p.signatories) <= p.accepted_by
@@ -180,6 +187,8 @@ def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str
             formed.status = "formed"
             round_log["formed"] = formed.id
         log.append(round_log)
+        if on_step:
+            on_step(log)
         if on_round:
             on_round(rnd, scene)
         if formed:
@@ -206,11 +215,12 @@ def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str
 
 
 def run_many(scn: Scenario, brain_factory: Callable[[], Brain], runs: int, base_seed: int = 1,
-             parallel: int = 1, on_done: Callable[[RunResult], None] | None = None) -> list[RunResult]:
+             parallel: int = 1, on_done: Callable[[RunResult], None] | None = None,
+             on_step: Callable[[int, list[dict[str, Any]]], None] | None = None) -> list[RunResult]:
     seeds = [base_seed + i for i in range(runs)]
 
     def one(seed: int) -> RunResult:
-        r = run_one(scn, brain_factory(), seed)
+        r = run_one(scn, brain_factory(), seed, on_step=(lambda lg: on_step(seed, lg)) if on_step else None)
         if on_done:
             on_done(r)
         return r

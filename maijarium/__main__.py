@@ -3,12 +3,14 @@ from __future__ import annotations
 
 import argparse
 import sys
+import threading
 import time
 from pathlib import Path
 
 from .brains import ClaudeBrain, StubBrain
 from .cost import estimate_usd, total_cost
 from .engine import run_many
+from .live import live_doc, seed_file, summary_of, write_atomic
 from .report import write_outputs
 from .scenario import load_scenario
 
@@ -19,6 +21,8 @@ def main(argv: list[str] | None = None) -> int:
     r = sub.add_parser("run", help="run a scenario pack several times and summarise the patterns")
     r.add_argument("scenario", help="path to a scenario pack folder")
     r.add_argument("--runs", type=int, default=20)
+    r.add_argument("--rounds", type=int, default=None,
+                   help="rounds per run, 2 to 20 (default: the pack's own; dates are spread over the pack's calendar)")
     r.add_argument("--seed", type=int, default=1, help="first seed; run i uses seed+i")
     r.add_argument("--stub", action="store_true", help="play the actors with simple rules instead of Claude (free)")
     r.add_argument("--model", default="claude-opus-5-5", help="model for the actors")
@@ -29,10 +33,14 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--soft-rule-outs", action="store_true", help="let parties break their firm rule-outs")
     r.add_argument("--soft-red-lines", action="store_true", help="let parties break their red lines")
     r.add_argument("--out", default=None, help="output folder (default runs/<scenario>-<time>)")
+    r.add_argument("--no-live", action="store_true", help="don't write the live/ files the Maijel page watches")
     a = ap.parse_args(argv)
 
-    scn = load_scenario(a.scenario, verified_only=a.verified_only,
-                        soft_rule_outs=a.soft_rule_outs, soft_red_lines=a.soft_red_lines)
+    try:
+        scn = load_scenario(a.scenario, verified_only=a.verified_only, rounds=a.rounds,
+                            soft_rule_outs=a.soft_rule_outs, soft_red_lines=a.soft_red_lines)
+    except ValueError as e:
+        ap.error(str(e))
     if a.stub:
         factory, name = StubBrain, "stub"
     else:
@@ -45,21 +53,55 @@ def main(argv: list[str] | None = None) -> int:
         name = a.model
     out = Path(a.out or f"runs/{scn.id}-{time.strftime('%Y%m%d-%H%M%S')}")
     if not a.stub:
-        est = estimate_usd(a.model, a.runs)
+        est = estimate_usd(a.model, a.runs, scn.max_rounds)
         if est is not None:
-            print(f"Estimated cost: up to about US${est:.2f} for {a.runs} runs on {a.model}", file=sys.stderr)
+            print(f"Estimated cost: up to about US${est:.2f} for {a.runs} runs of {scn.max_rounds} rounds on {a.model}",
+                  file=sys.stderr)
     started = time.time()
 
     done = 0
+    # 0.3.0: live/ holds one file per run, rewritten after every turn, and an index of all runs, so the Maijel page can
+    # follow the talks as they happen (the Run workflow pushes the folder to GitHub every few seconds)
+    live_dir = out / "live"
+    lock = threading.Lock()
+    lines: dict[int, dict] = {}
+
+    def write_index(status: str = "running") -> None:
+        write_atomic(live_dir / "index.json", {
+            "version": 1, "status": status, "model": name, "runs": a.runs, "rounds": scn.max_rounds,
+            "scenario": scn.title, "started": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(started)),
+            "updated": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "seeds": [lines.get(a.seed + i) or {"seed": a.seed + i, "status": "waiting", "round_now": 0,
+                                                "rounds_total": scn.max_rounds, "closeness": 0, "track": []}
+                      for i in range(a.runs)],
+        })
+
+    def live_step(seed: int, log: list) -> None:
+        doc = live_doc(scn, seed, log)
+        with lock:
+            write_atomic(live_dir / seed_file(seed), doc)
+            lines[seed] = summary_of(doc)
+            write_index()
 
     def tick(res):
         nonlocal done
+        if not a.no_live:
+            doc = live_doc(scn, res.seed, res.log, status="done", outcome=res.outcome, label=res.label, errors=len(res.errors))
+            with lock:
+                write_atomic(live_dir / seed_file(res.seed), doc)
+                lines[res.seed] = summary_of(doc)
+                write_index()
         done += 1
         print(f"[{done}/{a.runs}] seed {res.seed}: {res.label} after {res.rounds} rounds", file=sys.stderr)
 
-    results = run_many(scn, factory, a.runs, base_seed=a.seed, parallel=a.parallel, on_done=tick)
+    if not a.no_live:
+        write_index()
+    results = run_many(scn, factory, a.runs, base_seed=a.seed, parallel=a.parallel, on_done=tick,
+                       on_step=None if a.no_live else live_step)
+    if not a.no_live:
+        write_index("done")
     results.sort(key=lambda x: x.seed)
-    meta: dict = {"model": name, "effort": None if a.stub else a.effort, "runs": a.runs,
+    meta: dict = {"model": name, "effort": None if a.stub else a.effort, "runs": a.runs, "rounds": scn.max_rounds,
                   "started": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(started)),
                   "seconds": round(time.time() - started)}
     calls = 0

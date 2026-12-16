@@ -39,14 +39,26 @@ rules:
   no_deal_outcome: second_election
 
 timeline:   # one label per round; the last is the deadline
-  - "Tue 16 Dec"
-  - "Thu 18 Dec"
-  - "Sat 20 Dec (ACT's deadline for signed deals)"
-  - "Tue 23 Dec (Luxon wants a deal before Christmas)"
-  - "Sat 27 Dec (talks resume after Christmas)"
-  - "Wed 31 Dec"
-  - "Tue 6 Jan"
-  - "Mon 12 Jan (Parliament must sit by 14 January)"
+  - "Wed 16 Dec"
+  - "Fri 18 Dec"
+  - "Sun 20 Dec (ACT's deadline for signed deals)"
+  - "Wed 23 Dec (Luxon wants a deal before Christmas)"
+  - "Sun 27 Dec (talks resume after Christmas)"
+  - "Thu 31 Dec"
+  - "Wed 6 Jan"
+  - "Tue 12 Jan (Parliament must sit by 14 January)"
+
+# When a run asks for another number of rounds, its dates are spread evenly from start to end
+# (so the last round is still the deadline) and each milestone is named on the round that falls
+# on it, or on the first round after it.
+calendar:
+  start: 2026-12-16
+  end: 2027-01-12
+  milestones:
+    2026-12-20: ACT's deadline for signed deals
+    2026-12-23: Luxon wants a deal before Christmas
+    2026-12-27: talks resume after Christmas
+    2027-01-12: Parliament must sit by 14 January
 
 # Random events. Each round the referee draws at most one, with these
 # probabilities, so the same scenario plays out differently across runs.

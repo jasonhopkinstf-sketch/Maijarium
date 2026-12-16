@@ -7,6 +7,7 @@ issues file and one YAML sheet per actor. Nothing here knows about politics:
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -74,19 +75,54 @@ class Scenario:
     timeline: list[str]
     events: list[Event] = field(default_factory=list)
     weight_label: str = "weight"
+    calendar: dict[str, Any] = field(default_factory=dict)
+    rounds: int | None = None  # 0.3.0: a run's own round count, chosen when it starts; None = the pack's max_rounds
 
     @property
     def max_rounds(self) -> int:
+        if self.rounds:
+            return int(self.rounds)
         return int(self.rules.get("max_rounds", len(self.timeline) or 8))
 
+    @property
+    def labels(self) -> list[str]:
+        """One date label per round (0.3.0).
+
+        With the pack's own round count, the pack's timeline. With another count and a calendar
+        (start, end, milestones), the rounds are spread evenly from start to end, so the last round
+        is still the deadline; each milestone is named on the round that falls on it, or else on the
+        first round after it.
+        """
+        n = self.max_rounds
+        if len(self.timeline) == n or not self.calendar.get("start") or not self.calendar.get("end"):
+            return [self.timeline[i] if i < len(self.timeline) else f"Round {i + 1}" for i in range(n)]
+        start, end = _day(self.calendar["start"]), _day(self.calendar["end"])
+        span = (end - start).days
+        days = [start + timedelta(days=round(i * span / max(n - 1, 1))) for i in range(n)]
+        notes: dict[int, list[str]] = {}
+        for when, note in sorted((self.calendar.get("milestones") or {}).items(), key=lambda kv: str(kv[0])):
+            d = _day(when)
+            i = next((k for k, day in enumerate(days) if day >= d), None)
+            if i is None:
+                continue
+            notes.setdefault(i, []).append(str(note) if days[i] == d else f"since {_fmt(d)}: {note}")
+        return [f"{_fmt(day)}" + (f" ({'; '.join(notes[i])})" if i in notes else "") for i, day in enumerate(days)]
+
     def round_label(self, n: int) -> str:
-        if n < len(self.timeline):
-            return self.timeline[n]
-        return f"Round {n + 1}"
+        labels = self.labels
+        return labels[n] if 0 <= n < len(labels) else f"Round {n + 1}"
+
+
+def _day(v: Any) -> date:
+    return v if isinstance(v, date) else date.fromisoformat(str(v))
+
+
+def _fmt(d: date) -> str:
+    return f"{d.strftime('%a')} {d.day} {d.strftime('%b')}"
 
 
 def load_scenario(path: str | Path, *, verified_only: bool = False,
-                  soft_rule_outs: bool = False, soft_red_lines: bool = False) -> Scenario:
+                  soft_rule_outs: bool = False, soft_red_lines: bool = False, rounds: int | None = None) -> Scenario:
     """Read a scenario pack from disk.
 
     verified_only: drop every stance marked 'inferred' (the actor is treated as
@@ -95,7 +131,11 @@ def load_scenario(path: str | Path, *, verified_only: bool = False,
       anything that was only a reading of the reporting.
     soft_rule_outs: treat every rule-out as soft (agents may reverse them).
     soft_red_lines: let agents accept terms outside their red lines.
+    rounds: play this many rounds instead of the pack's max_rounds (2 to 20); the dates
+      are spread over the pack's calendar so the last round is still the deadline.
     """
+    if rounds is not None and not 2 <= int(rounds) <= 20:
+        raise ValueError("rounds must be 2 to 20")
     root = Path(path)
     spec = yaml.safe_load((root / "scenario.yaml").read_text(encoding="utf-8"))
 
@@ -179,4 +219,6 @@ def load_scenario(path: str | Path, *, verified_only: bool = False,
         timeline=list(spec.get("timeline") or []),
         events=[Event(**e) for e in (spec.get("events") or [])],
         weight_label=actors_spec.get("weight_label", "weight"),
+        calendar=dict(spec.get("calendar") or {}),
+        rounds=int(rounds) if rounds else None,
     )

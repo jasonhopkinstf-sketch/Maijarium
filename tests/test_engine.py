@@ -168,3 +168,70 @@ def test_run_stops_when_every_first_turn_fails(scn):
     r = run_one(scn, Broken(), seed=1)
     assert r.rounds == 1 and r.government is None
     assert r.errors[-1].startswith("every party's first turn failed")
+
+
+def test_rounds_spread_over_the_calendar():
+    s8 = load_scenario(PACK)
+    assert s8.max_rounds == 8 and s8.labels[0] == "Wed 16 Dec" and s8.labels[-1].startswith("Tue 12 Jan")
+    s12 = load_scenario(PACK, rounds=12)
+    assert s12.max_rounds == 12 and len(s12.labels) == 12
+    assert s12.labels[0] == "Wed 16 Dec" and s12.labels[-1].startswith("Tue 12 Jan")
+    assert sum("ACT's deadline" in x for x in s12.labels) == 1
+    s2 = load_scenario(PACK, rounds=2)
+    assert s2.labels[0].startswith("Wed 16 Dec") and s2.labels[1].startswith("Tue 12 Jan")
+    for bad in (1, 21):
+        with pytest.raises(ValueError):
+            load_scenario(PACK, rounds=bad)
+
+
+def test_cost_estimate_follows_rounds():
+    from maijarium.cost import estimate_usd
+    assert estimate_usd("claude-haiku-5-5", 5, 16) > estimate_usd("claude-haiku-5-5", 5) > estimate_usd("claude-haiku-5-5", 5, 4)
+    assert estimate_usd("claude-haiku-5-5", 5) == estimate_usd("claude-haiku-5-5", 5, 8)
+
+
+def test_live_view_follows_every_turn(scn):
+    from maijarium.live import live_doc, summary_of
+    seen = []
+    res = run_one(scn, StubBrain(), 7, on_step=lambda lg: seen.append(sum(len(r["moves"]) for r in lg)))
+    assert seen == sorted(seen) and len(seen) > len(res.log)
+    doc = live_doc(scn, 7, res.log, status="done", outcome=res.outcome, label=res.label)
+    assert len(doc["rounds"]) == len(res.log) and len(doc["track"]) == len(res.log)
+    assert all(0 <= c <= 100 for c in doc["track"])
+    if res.outcome == "government":
+        assert doc["closeness"] == 100 and doc["rounds"][-1]["formed"] == res.government["id"]
+    last = doc["rounds"][-1]
+    assert set(last["stances"]) == set(scn.actors)
+    assert summary_of(doc)["seed"] == 7
+
+
+def test_live_referee_rulings(scn):
+    from maijarium.live import replay
+    terms = {i: next(iter(scn.issues[i].options)) for i in scn.issues}
+    log = [{"round": 0, "date": "d", "scene": "s", "moves": [
+        {"actor": "national", "messages": [{"to": "all", "text": "hello"}], "responses": [],
+         "proposal": {"id": "P1", "by": "national", "round": 0, "members": ["national", "act"], "support": ["nz-first"],
+                      "abstain": [], "terms": terms, "accepted_by": ["national"]}},
+        {"actor": "act", "messages": [], "responses": [{"proposal_id": "P9", "decision": "accept"}]},
+        {"actor": "nz-first", "messages": [], "responses": [{"proposal_id": "P1", "decision": "reject", "reason": "no"}],
+         "walked_away": True},
+        {"actor": "greens", "error": "boom"},
+    ]}]
+    r = replay(scn, log)[0]
+    t = {x["actor"]: x for x in r["turns"]}
+    assert t["national"]["said"][0]["text"] == "hello" and t["national"]["proposal"]["id"] == "P1"
+    assert "isn't on the table" in t["act"]["rulings"][0]
+    assert any("walked away" in x for x in t["nz-first"]["rulings"])
+    assert "error" in t["greens"]
+    assert r["closest"] == "P1" and r["stances"]["national"] == "yes" and r["stances"]["nz-first"] == "walked"
+
+
+def test_cli_writes_live_files(tmp_path):
+    from maijarium.__main__ import main
+    assert main(["run", str(PACK), "--stub", "--runs", "2", "--rounds", "5", "--out", str(tmp_path)]) == 0
+    idx = json.loads((tmp_path / "live" / "index.json").read_text())
+    assert idx["status"] == "done" and idx["rounds"] == 5 and [s["status"] for s in idx["seeds"]] == ["done", "done"]
+    doc = json.loads((tmp_path / "live" / "seed-001.json").read_text())
+    assert doc["rounds_total"] == 5 and len(doc["dates"]) == 5
+    assert json.loads((tmp_path / "results.json").read_text())["rounds"] == 5
+    assert not list((tmp_path / "live").glob("*.tmp"))
