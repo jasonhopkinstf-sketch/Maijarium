@@ -58,9 +58,20 @@ Output goes to `runs/<scenario>-<time>/`: a readable transcript per run (`run-00
 
 Useful flags: `--model` (default `claude-opus-5-5`), `--referee-model`, `--effort low|medium|high`, `--verified-only`, `--soft-rule-outs`, `--soft-red-lines`, `--seed`.
 
+Each batch also writes `results.json`: the summary, a line per run (outcome, the government formed, its terms) and the names of the parties and issues, so another app can show it without the pack.
+
 ### Cost
 
-Each actor turn is one Claude call with a cached system prompt of about 10,000 tokens (the party's full brief). A run is up to 8 rounds of 7 actors plus the referee. Rough estimate for 20 runs: about $60 to $100 on Opus 5.5 at medium effort, about half that on Sonnet 5.5 (`--model claude-sonnet-5-5`), and a few dollars on Haiku 5.5. Try `--runs 1` first; the CLI prints the tokens used.
+Each actor turn is one Claude call with a cached system prompt of about 10,000 tokens (the party's full brief). A run is up to 8 rounds of 7 actors plus the referee. The CLI prints an upper-bound estimate before it starts and the real cost when it ends (`maijarium/cost.py`). Upper bounds at medium effort: 5 runs about $0.40 on Haiku 5.5, $8 on Sonnet 5.5 and $17 on Opus 5.5; 20 runs about $1.70, $33 and $66.
+
+## Running on GitHub, and from Maijel
+
+`.github/workflows/run.yml` runs a batch on GitHub's machines with the `ANTHROPIC_API_KEY` repository secret, then publishes the batch to the `results` branch:
+
+- `index.json`: one line per batch, newest first.
+- `runs/<id>/results.json`, `summary.md` and `run-NNN.md` transcripts.
+
+Start it from the Actions tab (Run Maijarium, Run workflow: model, runs 1 to 20, effort), or from the Maijarium page in Maijel, which starts the same workflow and reads the `results` branch back. The raw per-turn records stay as an Actions artifact for 30 days.
 
 ## Secrets
 

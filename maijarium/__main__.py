@@ -7,6 +7,7 @@ import time
 from pathlib import Path
 
 from .brains import ClaudeBrain, StubBrain
+from .cost import estimate_usd, total_cost
 from .engine import run_many
 from .report import write_outputs
 from .scenario import load_scenario
@@ -43,6 +44,11 @@ def main(argv: list[str] | None = None) -> int:
             return b
         name = a.model
     out = Path(a.out or f"runs/{scn.id}-{time.strftime('%Y%m%d-%H%M%S')}")
+    if not a.stub:
+        est = estimate_usd(a.model, a.runs)
+        if est is not None:
+            print(f"Estimated cost: up to about US${est:.2f} for {a.runs} runs on {a.model}", file=sys.stderr)
+    started = time.time()
 
     done = 0
 
@@ -53,14 +59,36 @@ def main(argv: list[str] | None = None) -> int:
 
     results = run_many(scn, factory, a.runs, base_seed=a.seed, parallel=a.parallel, on_done=tick)
     results.sort(key=lambda x: x.seed)
-    write_outputs(scn, results, name, out)
+    meta: dict = {"model": name, "effort": None if a.stub else a.effort, "runs": a.runs,
+                  "started": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(started)),
+                  "seconds": round(time.time() - started)}
+    calls = 0
+    if not a.stub:
+        by_model: dict[str, dict[str, int]] = {}
+        for b in brains:
+            for m, u in b.usage_by_model.items():
+                tgt = by_model.setdefault(m, {})
+                for k, v in u.items():
+                    tgt[k] = tgt.get(k, 0) + v
+        calls = sum(b.usage["calls"] for b in brains)
+        meta.update({"calls": calls, "usage": by_model, "cost_usd": total_cost(by_model)})
+    write_outputs(scn, results, name, out, meta)
     print((out / "summary.md").read_text())
     if not a.stub:
-        calls = sum(b.usage["calls"] for b in brains)
-        tin = sum(b.usage["input_tokens"] for b in brains)
-        tout = sum(b.usage["output_tokens"] for b in brains)
-        print(f"Claude calls: {calls}, input tokens {tin:,} (plus cached reads), output tokens {tout:,}", file=sys.stderr)
+        tot: dict[str, int] = {}
+        for u in meta["usage"].values():
+            for k, v in u.items():
+                tot[k] = tot.get(k, 0) + v
+        print(f"Claude calls: {calls}; tokens in {tot.get('input_tokens', 0):,}, cache writes "
+              f"{tot.get('cache_creation_input_tokens', 0):,}, cache reads {tot.get('cache_read_input_tokens', 0):,}, "
+              f"out {tot.get('output_tokens', 0):,}", file=sys.stderr)
+        if meta["cost_usd"] is not None:
+            print(f"Cost: about US${meta['cost_usd']:.2f}", file=sys.stderr)
     print(f"Transcripts and summary written to {out}/", file=sys.stderr)
+    if not a.stub and calls == 0:
+        errs = [e for r in results for e in r.errors][:3]
+        print("No Claude call succeeded. First errors:\n  " + "\n  ".join(errs), file=sys.stderr)
+        return 1
     return 0
 
 

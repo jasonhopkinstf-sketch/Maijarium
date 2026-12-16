@@ -130,7 +130,36 @@ def summary_md(scn: Scenario, s: dict[str, Any]) -> str:
     return "\n".join(out) + "\n"
 
 
-def write_outputs(scn: Scenario, results: list[RunResult], brain_name: str, out_dir: Path) -> dict[str, Any]:
+def results_doc(scn: Scenario, results: list[RunResult], s: dict[str, Any],
+                meta: dict[str, Any] | None = None) -> dict[str, Any]:
+    """One file a reader (Maijel's Maijarium page) can show without the scenario pack (0.2.0)."""
+    from .referee import deal_label
+    runs = []
+    for r in results:
+        g = r.government
+        runs.append({
+            "seed": r.seed, "label": r.label, "outcome": r.outcome, "rounds": r.rounds,
+            "errors": len(r.errors), "transcript": f"run-{r.seed:03d}.md",
+            "government": None if not g else {
+                "label": deal_label(scn, g["members"], g["support"], g["abstain"]),
+                "members": g["members"], "support": g["support"], "abstain": g["abstain"],
+                "vote": g["vote"], "terms": g["terms"],
+            },
+        })
+    return {
+        **(meta or {}),
+        "scenario": {"id": scn.id, "title": scn.title},
+        "summary": s,
+        "labels": {
+            "actors": {a.id: {"name": a.name, "short": a.short, "weight": a.weight} for a in scn.actors.values()},
+            "issues": {i.id: {"title": i.title, "options": i.options} for i in scn.issues.values()},
+        },
+        "runs_list": runs,
+    }
+
+
+def write_outputs(scn: Scenario, results: list[RunResult], brain_name: str, out_dir: Path,
+                  meta: dict[str, Any] | None = None) -> dict[str, Any]:
     out_dir.mkdir(parents=True, exist_ok=True)
     for r in results:
         (out_dir / f"run-{r.seed:03d}.json").write_text(json.dumps(r.to_dict(), indent=1, default=list))
@@ -138,4 +167,5 @@ def write_outputs(scn: Scenario, results: list[RunResult], brain_name: str, out_
     s = summarise(scn, results, brain_name)
     (out_dir / "summary.json").write_text(json.dumps(s, indent=1))
     (out_dir / "summary.md").write_text(summary_md(scn, s))
+    (out_dir / "results.json").write_text(json.dumps(results_doc(scn, results, s, meta), indent=1, ensure_ascii=False))
     return s

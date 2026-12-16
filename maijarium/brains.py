@@ -19,6 +19,7 @@ import yaml
 from .referee import (
     confidence_vote, lead_of, normalise_terms, passes_confidence, red_line_breaches,
 )
+from .cost import FALLBACK_MODELS, add_usage
 from .scenario import Actor, Scenario
 
 # ---------------------------------------------------------------------------
@@ -179,11 +180,12 @@ class ClaudeBrain:
     """Actors and referee as Claude agents.
 
     model: defaults to claude-opus-5-5. effort: low | medium | high.
-    Refusals fall back on the server (server-side fallback, 'default' routing).
+    Refusals fall back on the server (server-side fallback, 'default' routing) on the
+    models that have it. Haiku 5.5 has none, so it is left off there (0.2.0).
     """
 
     def __init__(self, model: str = "claude-opus-5-5", referee_model: str | None = None,
-                 effort: str = "medium", max_tokens: int = 16000, fallbacks: bool = True):
+                 effort: str = "medium", max_tokens: int = 16000, fallbacks: bool | None = None):
         import anthropic  # imported here so the stub works without the SDK
 
         self.client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY / ant auth profile
@@ -191,13 +193,16 @@ class ClaudeBrain:
         self.referee_model = referee_model or model
         self.effort = effort
         self.max_tokens = max_tokens
-        self.fallbacks = fallbacks
+        self.fallbacks = fallbacks  # None: on wherever the model supports it
         self.name = f"claude:{model}"
-        self.usage = {"input_tokens": 0, "output_tokens": 0, "cache_read_input_tokens": 0, "calls": 0}
+        self.usage = {"input_tokens": 0, "output_tokens": 0, "cache_read_input_tokens": 0,
+                      "cache_creation_input_tokens": 0, "calls": 0}
+        self.usage_by_model: dict[str, dict[str, int]] = {}
 
     def _call(self, model: str, system: str, user: str, schema: dict[str, Any]) -> dict[str, Any]:
         extra: dict[str, Any] = {}
-        if self.fallbacks:
+        use_fallbacks = (model in FALLBACK_MODELS) if self.fallbacks is None else self.fallbacks
+        if use_fallbacks:
             extra = {
                 "extra_headers": {"anthropic-beta": "server-side-fallback-2026-07-01"},
                 "extra_body": {"fallbacks": "default"},
@@ -212,9 +217,8 @@ class ClaudeBrain:
         )
         u = resp.usage
         self.usage["calls"] += 1
-        self.usage["input_tokens"] += getattr(u, "input_tokens", 0) or 0
-        self.usage["output_tokens"] += getattr(u, "output_tokens", 0) or 0
-        self.usage["cache_read_input_tokens"] += getattr(u, "cache_read_input_tokens", 0) or 0
+        add_usage(self.usage, u)
+        add_usage(self.usage_by_model.setdefault(model, {}), u)
         if resp.stop_reason == "refusal":
             raise RuntimeError("model declined this turn")
         if resp.stop_reason == "max_tokens":
