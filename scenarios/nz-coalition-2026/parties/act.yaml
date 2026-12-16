@@ -1,0 +1,475 @@
+id: act
+name: ACT New Zealand
+short: ACT
+as_of: 2026-12-16
+seats: 13
+party_vote_pct: 10.54
+bloc: right
+leaders:
+  - name: David Seymour
+    role: Leader; Deputy Prime Minister since 31 May 2025 (caretaker); Minister for Regulation 2023-26
+  - name: Nicole McKee
+    role: Deputy leader since late June 2026 (succeeded Brooke van Velden); Minister for Courts 2023-26
+identity: >-
+  A classical-liberal party of the right that sells itself on smaller government,
+  lower spending, property rights and equal treatment under the law regardless of race.
+  It won 10.54% and 13 seats in 2026 (11 seats, 8.64% in 2023), its third record result
+  in a row, and was a partner in the 2023-26 National-led coalition, where Seymour held
+  Regulation and became Deputy PM in May 2025. Its campaign theme was to "lock Labour out"
+  and to keep Labour's policies out of government.
+values:
+  - Smaller, cheaper government; balance the books without new taxes
+  - Individual freedom and property rights, including property rights in the Bill of Rights Act
+  - Equal citizenship and "one law for all"; need, not race, as the basis for public services
+  - Markets and competition over regulation; a Ministry for Regulation and Regulatory Standards Act to test new law
+  - Tougher, consequence-based approach to crime
+policies:
+  - area: spending
+    position: Deliver $22bn of savings over four years and reduce forecast debt by $12.4bn by 2031; the Spinoff's reading of the fiscal plan counts $9.9bn in cuts and an OBEGALX surplus of $79m in 2028.
+    importance: 4
+    flexibility: Accepted smaller savings in the 2023 deal (inferred); Seymour now says the next government must keep saving after the 9 Dec 2026 OCR rise.
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  - area: spending
+    position: Consolidate government into 19 departments and 18 ministers, and go further than last term on cutting departments.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - area: spending
+    position: Raise NZ Super eligibility by three months a year to 67 by 2035, with early access for physically demanding work; pause NZ Super Fund contributions.
+    importance: 3
+    flexibility: National has resisted a faster rise in the past (unverified); none stated
+    status: verified
+    source: https://thespinoff.co.nz/politics/12-10-2026/acts-fiscal-plan-deeper-cuts-earlier-surplus-but-no-income-tax-cuts
+  - area: foreign_defence
+    position: Return foreign aid to 2017 levels, saving about $283m a year, while protecting Ukraine support.
+    importance: 2
+    flexibility: none stated
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  - area: economy_tax
+    position: No new taxes and no broad income tax cuts in the 2026 fiscal plan (only a hinted targeted cut costing $264m in 2028); the earlier sheet's 28% top rate was not found and appears to be a mix-up with the 2017 foreign aid level.
+    importance: 5
+    flexibility: Seymour says "everything is negotiable" in principle; no new tax is the strongest stated line (inferred)
+    status: verified
+    source: https://thespinoff.co.nz/politics/12-10-2026/acts-fiscal-plan-deeper-cuts-earlier-surplus-but-no-income-tax-cuts
+  - area: economy_tax
+    position: Remove tax on KiwiSaver earnings and end government KiwiSaver contributions; oppose compulsory KiwiSaver.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - area: economy_tax
+    position: Pause annual adult minimum wage rises and add a training wage for under-20s; make union fee collection by employers voluntary.
+    importance: 2
+    flexibility: none stated
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  - area: economy_tax
+    position: Increase grocery competition by cutting red tape for new supermarkets and a third major competitor; breaking up Foodstuffs "won't happen" and Seymour called it "unethical".
+    importance: 4
+    flexibility: none stated on forced break-up
+    status: verified
+    source: https://www.interest.co.nz/public-policy/141106/whats-political-promise-if-everythings-negotiable-bottom-lines-promises-and
+  - area: health
+    position: $400m more for general practice over four years, pharmacies treating more minor ailments, keep 12-month prescriptions, and a NZ Cancer Centre with Auckland and Christchurch campuses.
+    importance: 2
+    flexibility: none stated
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  - area: education
+    position: 10,000 charter school enrolments by end of 2029; finish replacing NCEA with subject-based qualifications; $500 investing accounts for Year 11 students.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  - area: housing
+    position: Replace the RMA with property-rights-based planning law; pay councils $1 per commercial guest night (Local Tourism Dividend, no bed tax); end loss ring-fencing for future rental losses.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  - area: climate_environment
+    position: Repeal the Zero Carbon Act and net zero target, remove the ETS price floor, keep agriculture out of the ETS, and return carbon revenue through a Carbon Tax Refund.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  - area: climate_environment
+    position: Scrap the Climate Change Commission and move its monitoring to a ministry; Seymour said $45m had been spent on it with no clear benefit (1 Sep 2026). Restated as a talks position by RNZ on 30 Nov 2026.
+    importance: 3
+    flexibility: none stated; Opportunity treats protecting the Commission as a bottom line
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - area: climate_environment
+    position: Renegotiate the Paris commitment, withdrawing if no fair deal is possible; RNZ (30 Nov 2026) reports ACT wants withdrawal unless emissions targets are eased.
+    importance: 3
+    flexibility: none stated; ACT stayed in a Paris-committed government in 2023-26
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - area: climate_environment
+    position: Fisheries - permanently end dredging in currently closed North Island fisheries, separate management area for the Hauraki Gulf, levies that reflect environmental damage without raising the overall burden; no bottom trawling ban in the plan. RNZ calls this a "more nuanced" plan that could be a middle ground.
+    importance: 2
+    flexibility: Could be a middle ground between NZ First and Opportunity (RNZ reading)
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - area: treaty_maori
+    position: Complete historical Treaty claims, end the Waitangi Tribunal's contemporary jurisdiction, and disestablish it once its historical work is done.
+    importance: 4
+    flexibility: none stated; Opportunity has ruled out supporting abolition
+    status: verified
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  - area: treaty_maori
+    position: After the Treaty Principles Bill's defeat, write parliamentary sovereignty, the rule of law and equality before the law into the Constitution Act; courts not to recognise tikanga unless Parliament expressly authorises it; need, not race, as the legal standard for public services.
+    importance: 4
+    flexibility: none stated
+    status: verified
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  - area: democracy_integrity
+    position: Binding referendum on abolishing the Māori seats, by November 2027 so it applies at the 2029 election; Seymour said ACT "may well" push for it in coalition talks (24 Nov 2026).
+    importance: 3
+    flexibility: Not a stated demand; Seymour conceded it "wouldn't fully solve the problem" of overhang
+    status: verified
+    source: https://www.1news.co.nz/2026/11/24/act-calls-for-maori-seats-to-go-as-mmp-overhang-fight-heats-up/
+  - area: democracy_integrity
+    position: Referendum on a four-year parliamentary term in 2029; abolish the Broadcasting Standards Authority; remove the $33,333 cap on donation tax credits.
+    importance: 2
+    flexibility: none stated
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  - area: law_order
+    position: Three strikes for burglary (at least three years without parole on a third conviction); 100,000 more police patrol hours a year for rural communities; illegal dumping fines of $1,000 and $2,000 for repeat offenders.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  - area: immigration
+    position: Deport resident visa holders convicted of offences with a maximum penalty of 10+ years; five-year stand-down from income-tested benefits for new residents; three-year rural visas with a residence path after six years.
+    importance: 2
+    flexibility: none stated
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  - area: other
+    position: Seymour wants the Finance portfolio, saying it is "no longer tenable" for National to expect to hold it; Luxon called a National finance minister "non-negotiable" (10 Nov 2026).
+    importance: 3
+    flexibility: Seymour later backed Luxon holding caretaker Finance as "the right thing" (11 Dec 2026)
+    status: verified
+    source: https://thespinoff.co.nz/politics/10-11-2026/how-the-parties-are-positioned-ahead-of-coalition-negotiations
+issue_stances:
+  new_taxes:
+    preferred: none
+    acceptable: [none]
+    importance: 5
+    red_line: false
+    note: Plan balances the books "without new taxes" (verified); no formal bottom line because Seymour rejects bottom lines and says everything is negotiable (verified), but a land tax would be very hard for ACT (inferred).
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  paris_agreement:
+    preferred: renegotiate
+    acceptable: [renegotiate, stay]
+    importance: 3
+    red_line: false
+    note: Renegotiate, withdraw if no fair deal (verified, plan and RNZ 30 Nov); 'stay' acceptable because ACT governed within Paris in 2023-26 and National and Opportunity both treat staying as a bottom line (inferred).
+    status: inferred
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  climate_commission:
+    preferred: scrap
+    acceptable: [scrap, weaken]
+    importance: 3
+    red_line: false
+    note: Abolish the Commission (verified); a narrowed role is the likely landing given Opportunity's bottom line and National's comfort with keeping it (inferred).
+    status: inferred
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  bottom_trawling:
+    preferred: no_ban
+    acceptable: [no_ban, phased_with_review]
+    importance: 2
+    red_line: false
+    note: No trawling ban in the plan, but targeted fisheries measures (end dredging in closed North Island fisheries, Hauraki Gulf management area) that RNZ calls a possible middle ground (verified); acceptance of a slow phase-out is inferred.
+    status: inferred
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  waitangi_tribunal:
+    preferred: wind_up
+    acceptable: [wind_up, limit]
+    importance: 4
+    red_line: false
+    note: End contemporary jurisdiction then disestablish after historical claims (verified); ending or limiting contemporary jurisdiction is the fallback (inferred). Directly against Opportunity's stance.
+    status: verified
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  treaty_constitution:
+    preferred: remove_clauses
+    acceptable: [remove_clauses, review_clauses]
+    importance: 4
+    red_line: false
+    note: One law for all, equality before the law in the Constitution Act, need not race (verified); a clause review as in the 2023 deal is the fallback (inferred).
+    status: inferred
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  maori_seats:
+    preferred: referendum
+    acceptable: [referendum, status_quo]
+    importance: 3
+    red_line: false
+    note: Binding referendum by Nov 2027, ACT "may well" push for it in talks (verified); not framed as a demand, so status_quo acceptable (inferred). NZ First also supports a binding referendum (verified, 1News 24 Nov).
+    status: verified
+    source: https://www.1news.co.nz/2026/11/24/act-calls-for-maori-seats-to-go-as-mmp-overhang-fight-heats-up/
+  competition:
+    preferred: status_quo
+    acceptable: [status_quo, stronger_powers]
+    importance: 4
+    red_line: true
+    note: Breaking up Foodstuffs is an "absolute no-go" and "won't happen" (verified); Opportunity's Commerce Commission intervention commitment is "incredibly off-putting" to Seymour (Spinoff, verified); case-by-case stronger powers acceptable is inferred. ACT prefers more competition by cutting red tape for new entrants.
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  lobbying_donations:
+    preferred: status_quo
+    acceptable: [status_quo, register_only]
+    importance: 2
+    red_line: false
+    note: No lobbying policy in ACT's plan (verified); it wants to remove the cap on donation tax credits, which points away from donation caps (inferred).
+    status: inferred
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  health_plan:
+    preferred: funding_boost
+    acceptable: [funding_boost, status_quo, cross_party_10yr]
+    importance: 2
+    red_line: false
+    note: $400m for general practice over four years plus pharmacy and cancer centre items (verified); no stated view on a 10-year cross-party plan (inferred low objection).
+    status: inferred
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  kiwisaver:
+    preferred: status_quo
+    acceptable: [status_quo]
+    importance: 3
+    red_line: false
+    note: Opposes compulsory enrolment; wants no tax on KiwiSaver earnings and an end to government contributions (verified). Higher mandated employer contributions conflict with its cost-of-business line (inferred).
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  immigration:
+    preferred: tighter
+    acceptable: [tighter, status_quo, more_open]
+    importance: 2
+    red_line: false
+    note: Deport serious offenders and a five-year benefit stand-down are tighter, rural visas more open (verified); no hard cap in the plan and opposition to NZ First's cap is inferred.
+    status: inferred
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  fiscal:
+    preferred: deep_cuts
+    acceptable: [deep_cuts, moderate_restraint]
+    importance: 4
+    red_line: false
+    note: $22bn savings over four years (verified); Seymour says the 9 Dec OCR rise shows the next government must keep saving (verified, ACT release title); accepting moderate restraint is inferred from 2023.
+    status: verified
+    source: https://www.act.org.nz/news/ocr-hike-reminds-us-next-government-must-be-proactive-on-savings
+  law_and_order:
+    preferred: tougher
+    acceptable: [tougher, status_quo]
+    importance: 3
+    red_line: false
+    note: Three strikes for burglary, more rural patrol hours (verified); voted for three strikes and gang patch ban 2024 (verified).
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  regulatory_standards:
+    preferred: keep
+    acceptable: [keep]
+    importance: 5
+    red_line: false
+    note: ACT's own law, passed 13 Nov 2025 (68-55), in force 1 Jan 2026 (verified). NZ First pledged on 20 Nov 2025 to repeal it (verified via Wikipedia), so this is an ACT-NZ First clash. Not declared a bottom line (inferred near-red line).
+    status: verified
+    source: https://en.wikipedia.org/wiki/Regulatory_Standards_Act_2025
+  foreign_minister:
+    preferred: peters
+    acceptable: [peters, someone_else]
+    importance: 1
+    red_line: false
+    note: No ACT statement found; ACT's relationship with NZ First is described as an "unhappy marriage" (Spinoff, verified), so ACT is unlikely to fight for Peters (inferred).
+    status: inferred
+    source: https://thespinoff.co.nz/politics/10-11-2026/how-the-parties-are-positioned-ahead-of-coalition-negotiations
+  deal_structure:
+    preferred: joint_agreement
+    acceptable: [joint_agreement, bilateral]
+    importance: 3
+    red_line: false
+    note: Seymour called for a "single four-party deal" for certainty and a "spider's web" of talks (verified); Luxon confirmed separate bilateral deals on 16 Dec and ACT is negotiating on that basis (verified), while still wanting partners bound to agree on government business (verified, RNZ 30 Nov).
+    status: verified
+    source: https://www.1news.co.nz/2026/12/03/opportunitys-options-decoded-from-coalition-to-the-cross-benches/
+red_lines:
+  - text: No published bottom lines; Seymour criticises parties that set them and says "everything is negotiable".
+    status: verified
+    source: https://www.interest.co.nz/public-policy/141106/whats-political-promise-if-everythings-negotiable-bottom-lines-promises-and
+  - text: Breaking up Foodstuffs "won't happen"; described by RNZ as an absolute no-go for ACT.
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - text: Will not work with Labour, the Greens or Te Pāti Māori; wants Labour's policies locked out of government.
+    status: verified
+    source: https://www.1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/
+  - text: Any deal must last a full three-year term and bind government parties to agree on government business.
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+voting_record:
+  - item: Fair Pay Agreements Act Repeal Bill, third reading
+    vote: for
+    date: 2023-12-14
+    status: verified
+    source: https://www.rnz.co.nz/news/political/504707/parliament-repeals-fair-pay-agreements
+  - item: Smokefree Environments and Regulated Products Amendment Bill (repeal of smokefree generation), passed under urgency
+    vote: for
+    date: 2024-02-28
+    status: inferred
+    source: https://www.rnz.co.nz/news/political/510439/smokefree-generation-law-scrapped-by-coalition-government
+  - item: Gangs Legislation Amendment Bill (gang patch ban), third reading
+    vote: for
+    date: 2024-09-19
+    status: verified
+    source: https://www.rnz.co.nz/news/top/528460/coalition-s-gang-legislation-passes-into-law-banning-patches-in-public-places
+  - item: Treaty Principles Bill, first reading (passed 68-54)
+    vote: for
+    date: 2024-11-14
+    status: verified
+    source: https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - item: Sentencing (Reinstating Three Strikes) Amendment Bill, third reading (passed 68-43)
+    vote: for
+    date: 2024-12-13
+    status: verified
+    source: https://en.wikipedia.org/wiki/Sentencing_(Reinstating_Three_Strikes)_Amendment_Act_2024
+  - item: Fast-track Approvals Bill, third reading (party-line vote)
+    vote: for
+    date: 2024-12-17
+    status: verified
+    source: https://en.wikipedia.org/wiki/Fast-track_Approvals_Act_2024
+  - item: Treaty Principles Bill, second reading (defeated 112-11; only ACT for)
+    vote: for
+    date: 2025-04-10
+    status: verified
+    source: https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - item: Regulatory Standards Bill, third reading (passed 68-55); royal assent 18 Nov 2025, in force 1 Jan 2026
+    vote: for
+    date: 2025-11-13
+    status: verified
+    source: https://en.wikipedia.org/wiki/Regulatory_Standards_Act_2025
+coalition_stance:
+  prefers: [national, nz-first, top]
+  open_to: []
+  rules_out:
+    - party: labour
+      firmness: hard
+      status: verified
+      source: https://thespinoff.co.nz/politics/30-10-2026/a-definitive-guide-of-election-2026-rule-outs-as-of-right-now
+    - party: greens
+      firmness: hard
+      status: verified
+      source: https://thespinoff.co.nz/politics/01-12-2026/untangling-the-spiders-web-of-coalition-negotiations
+    - party: te-pati-maori
+      firmness: hard
+      status: verified
+      source: https://thespinoff.co.nz/politics/01-12-2026/untangling-the-spiders-web-of-coalition-negotiations
+  arrangements: [coalition]
+  wants:
+    - Finance portfolio for Seymour (stated 10 Nov 2026; Luxon called National holding Finance non-negotiable)
+    - One four-party agreement, or at least a commitment that government parties agree on government business
+    - A deal built to last three years, signed fast enough for Parliament to sit before Christmas
+    - More weight for ACT and NZ First relative to National (Seymour expects National to be "more of a team player")
+  note: >-
+    ACT needs Opportunity to return to government and says it will consider "any option no matter how
+    odd" to keep Labour out (Spinoff 10 Nov, verified). Seymour phoned Wong the weekend of 12-13 Dec,
+    told her "this not-talking needs to end", and the two planned a face-to-face meeting the week of
+    14 Dec (1News, verified). Opportunity's Commerce Commission and Paris commitments are "incredibly
+    off-putting" to Seymour (Spinoff reading, verified). ACT's own 23 Nov newsletter said that without the
+    Māori seats Opportunity would be kingmaker "and probably go left" (verified). Opportunity's party
+    ids above assume the simulator uses "top", "nz-first", "te-pati-maori" (unverified ids).
+recent_news:
+  - date: 2026-12-16
+    summary: Luxon confirms separate agreements with ACT, NZ First and Opportunity as in 2023; Wong and Seymour have spoken by phone and plan to meet face to face this week; all four leaders have not met in one room.
+    source: https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/
+  - date: 2026-12-14
+    summary: Seymour says signed deals are needed by the weekend for Parliament to sit before Christmas ("about three days to wrap it up") but warns against a rushed "rubbish gift for the next three Christmases"; he called Wong to say "this not talking needs to end".
+    source: https://www.1news.co.nz/2026/12/14/luxon-hopes-for-coalition-deal-under-the-tree-seymour-says-times-tight/
+  - date: 2026-12-13
+    summary: Opportunity confirms weekend talks with National and ACT but not NZ First; Seymour initiated the call to Wong.
+    source: https://www.1news.co.nz/2026/12/13/opportunity-in-weekend-talks-with-luxon-and-seymour/
+  - date: 2026-12-11
+    summary: Seymour says teams have worked through "hundreds of policies" and talks are into the "nitty-gritty"; says a long negotiation hurts the dollar and households and "we also need to lock Labour's policies out of government".
+    source: https://www.1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/
+  - date: 2026-12-09
+    summary: ACT release says the OCR rise shows the next government must be proactive on savings.
+    source: https://www.act.org.nz/news/ocr-hike-reminds-us-next-government-must-be-proactive-on-savings
+  - date: 2026-12-04
+    summary: ACT release says talks are "progressing well", it has met all negotiating parties, and it wants a government that lasts the full three years.
+    source: https://www.act.org.nz/news/progress-being-made-towards-stable-government
+  - date: 2026-11-30
+    summary: RNZ lists ACT's talk positions - abolish the Climate Commission, leave Paris unless targets ease, wind up the Tribunal after settlements, no Foodstuffs break-up, no compulsory KiwiSaver, fewer departments.
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - date: 2026-11-24
+    summary: Seymour calls for a binding referendum to abolish the Māori seats by November 2027, blaming them for the overhang, and says ACT "may well" push it in talks; NZ First supports a binding referendum.
+    source: https://www.1news.co.nz/2026/11/24/act-calls-for-maori-seats-to-go-as-mmp-overhang-fight-heats-up/
+leader_style: >-
+  Seymour sets the pace and talks in public: he favours "talk early, talk often", speaks to media
+  during talks where Luxon says that does not help, and publicly pushes deadlines (1News, 14 Dec).
+  He rejects bottom lines and says everything is negotiable (interest.co.nz, 16 Nov), but he
+  stakes out positions loudly, such as on Finance and Foodstuffs. He frames delay as costly to the
+  dollar and households (1News, 11 Dec) and wants a durable three-year deal rather than a quick one.
+  A former ACT chief of staff says only Seymour knows whether he would have walked away in 2023
+  (Spinoff, 23 Nov). The earlier sheet's Spinoff line "wiser, but in some cases more bitter" was not
+  re-checked this pass (unverified).
+negotiation_notes:
+  must_win:
+    - Visible spending restraint and public-sector consolidation (fiscal plan, fewer departments)
+    - No new taxes, including no land tax from Opportunity
+    - Keep the Regulatory Standards Act in force against NZ First's repeal pledge (inferred)
+    - At least one Treaty/equal-citizenship item (Tribunal jurisdiction, Māori seats referendum or constitutional equality clause) (inferred)
+    - A bigger share of senior roles than in 2023, ideally Finance (inferred priority; demand verified)
+  could_trade:
+    - Paris withdrawal threat (governed within Paris in 2023-26) (inferred)
+    - Full abolition of the Climate Commission in exchange for a narrower role (inferred)
+    - Māori seats referendum, which Seymour has framed as "may well" rather than a demand (inferred)
+    - Single four-party agreement; already negotiating bilaterally (inferred)
+    - Finance minister ask, given Seymour's later support for Luxon as caretaker Finance minister (inferred)
+    - Bottom trawling, where ACT has no ban position and a middle-ground fisheries plan (inferred)
+  pressure_points:
+    - Needs Opportunity's seven seats to govern; no left option
+    - Parliament must sit by 14 January 2027; Seymour's own pre-Christmas deadline
+    - Economic framing - OCR rise of 9 Dec and the dollar - which Seymour uses to argue for speed
+    - Tension with NZ First (Regulatory Standards Act repeal pledge, "unhappy marriage")
+    - Opportunity's bottom lines on Paris, the Climate Commission and competition collide with ACT's platform
+gaps:
+  - No direct ACT statement found on Opportunity's five bottom lines or on a land tax as of December 2026; the Wong-Seymour face-to-face meeting outcome is not reported
+  - ACT's view on Peters as Foreign Minister not found
+  - Several key pages (Newsroom handbrake piece, RNZ "secret life of coalition talks", Stuff 15 Dec live) would not load or returned no body; NZ Herald premium pieces not read
+  - Vote tallies for the gang patch, Fair Pay repeal and smokefree repeal bills not found; smokefree vote recorded as inferred because the page did not name ACT
+  - Discrepancy between the plan's "$22bn savings over four years" and the Spinoff's "$9.9bn in cuts" not resolved (likely different measures)
+  - No ACT lobbying or donations-cap policy found; health-plan stance inferred
+  - The 28% top tax rate in the earlier sheet could not be found in any source and is dropped
+sources:
+  - https://www.interest.co.nz/sites/default/files/2026-10/ACT%27s_Plan_to_Unlock_New_Zealand%27s_Potential.pdf
+  - https://thespinoff.co.nz/politics/12-10-2026/acts-fiscal-plan-deeper-cuts-earlier-surplus-but-no-income-tax-cuts
+  - https://www.1news.co.nz/2026/11/27/the-special-votes-are-in-whats-changed-since-election-night/
+  - https://www.odt.co.nz/news/national/election-2026-final-results-released-f6ydj3qq
+  - https://en.wikipedia.org/wiki/ACT_New_Zealand
+  - https://en.wikipedia.org/wiki/Regulatory_Standards_Act_2025
+  - https://www.rnz.co.nz/news/top/578793/controversial-regulatory-standards-bill-passes-third-reading
+  - https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - https://en.wikipedia.org/wiki/Fast-track_Approvals_Act_2024
+  - https://en.wikipedia.org/wiki/Sentencing_(Reinstating_Three_Strikes)_Amendment_Act_2024
+  - https://www.rnz.co.nz/news/top/528460/coalition-s-gang-legislation-passes-into-law-banning-patches-in-public-places
+  - https://www.rnz.co.nz/news/political/510439/smokefree-generation-law-scrapped-by-coalition-government
+  - https://www.rnz.co.nz/news/political/504707/parliament-repeals-fair-pay-agreements
+  - https://thespinoff.co.nz/politics/23-11-2026/i-cant-see-everyone-sitting-around-the-table-and-negotiating-together
+  - https://thespinoff.co.nz/politics/01-12-2026/untangling-the-spiders-web-of-coalition-negotiations
+  - https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  - https://thespinoff.co.nz/politics/25-11-2026/david-seymour-eyes-a-maori-seats-referendum-as-chris-bishop-warns-of-an-overhang-arms-race
+  - https://thespinoff.co.nz/politics/10-11-2026/how-the-parties-are-positioned-ahead-of-coalition-negotiations
+  - https://thespinoff.co.nz/politics/30-10-2026/a-definitive-guide-of-election-2026-rule-outs-as-of-right-now
+  - https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - https://www.interest.co.nz/public-policy/141106/whats-political-promise-if-everythings-negotiable-bottom-lines-promises-and
+  - https://www.1news.co.nz/2026/11/24/act-calls-for-maori-seats-to-go-as-mmp-overhang-fight-heats-up/
+  - https://www.1news.co.nz/2026/12/03/opportunitys-options-decoded-from-coalition-to-the-cross-benches/
+  - https://www.1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/
+  - https://www.1news.co.nz/2026/12/13/opportunity-in-weekend-talks-with-luxon-and-seymour/
+  - https://www.1news.co.nz/2026/12/14/luxon-hopes-for-coalition-deal-under-the-tree-seymour-says-times-tight/
+  - https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/
+  - https://act.org.nz/press_releases
+  - https://www.act.org.nz/news/progress-being-made-towards-stable-government
+  - https://www.act.org.nz/news/ocr-hike-reminds-us-next-government-must-be-proactive-on-savings
+  - https://www.act.org.nz/news/saving-mmp-(wait-‘til-you-hear-the-alternative)
+  - https://pmn.co.nz/read/political/david-seymour-says-scrapping-climate-watchdog-better-for-pacific-island-nations
+  - https://www.top.org.nz/opportunity_will_defend_climate_change_commission_in_national_led_government

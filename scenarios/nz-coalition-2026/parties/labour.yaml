@@ -1,0 +1,486 @@
+id: labour
+name: New Zealand Labour Party
+short: Labour
+as_of: 2026-12-16
+seats: 36
+party_vote_pct: 29.88
+bloc: left
+leaders:
+  - name: Chris Hipkins
+    role: Leader (staying on through government formation, then reconsidering his future)
+  - name: Carmel Sepuloni
+    role: Deputy leader (verified, Spinoff 2 Dec 2026 and interest.co.nz 10 Dec 2026)
+  - name: Barbara Edmonds
+    role: Finance spokesperson (verified, interest.co.nz 10 Dec 2026)
+  - name: Willie Jackson
+    role: Maori caucus co-chair (verified, Spinoff 2 Dec 2026)
+identity: >-
+  Centre-left party that led government 2017-23 and lost in 2023 with 34 seats and 26.91% of the party
+  vote (verified, Electoral Commission). In 2026 it won the largest party vote (29.88%, figure from the
+  earlier sheet, not re-checked this pass) and 36 seats, gaining Hamilton East and Wairarapa, but the
+  left bloc plus Opportunity totals 65 of 130, one short, so Labour is out of the talks. Hipkins says the
+  result is "not proportionate, and it is not representative" (verified). The CGT is a reversal: Ardern
+  ruled one out on 17 April 2019 for as long as she led Labour, citing NZ First and no mandate (verified,
+  RNZ), and Hipkins ruled out CGT and wealth tax in 2023 before changing his mind on CGT (verified, 1News).
+values:
+  - Cost of living as the first priority ("number one priority as your next prime minister")
+  - Free and accessible public health care, funded by a targeted capital gains tax
+  - Fiscal credibility, costed and funded commitments within the same Budget allowances as National
+  - Fair pay and workers' rights (pay equity, Fair Pay, contractor gateway test)
+  - Te Tiriti as the founding document, partnership, protection and participation, without constitutional transformation
+  - Competition and consumer protection against supermarket and power-company market power
+policies:
+  - area: economy_tax
+    position: 28% capital gains tax on profits from selling investment and commercial property, only on gains after a 1 July 2027 valuation day, taxed on sale; family home, farms, KiwiSaver, shares, businesses, inheritances and personal items exempt; about $700m a year on average, rising to $1.35bn a year from 2030.
+    importance: 5
+    flexibility: Design details (rate, scope) could move, but Hipkins said goodwill "will not extend to Labour agreeing to do things that we said before the election we won't do"; it is the funding base for Medicard.
+    status: verified
+    source: https://www.1news.co.nz/2026/10/18/labours-capital-gains-tax-explained-what-is-it-and-who-will-pay/
+  - area: economy_tax
+    position: Every dollar of capital gains tax revenue is ring-fenced for health.
+    importance: 4
+    flexibility: none stated
+    status: verified
+    source: https://www.labour.org.nz/fiscal-plan
+  - area: economy_tax
+    position: No wealth tax, no inheritance tax, no corporate tax increase; of the Greens' tax package only restoring interest deductibility for landlords was still under consideration (June 2026).
+    importance: 4
+    flexibility: Interest deductibility for residential landlords left open.
+    status: verified
+    source: https://www.1news.co.nz/2026/06/23/hipkins-confident-he-can-form-coalition-with-greens-without-budging-on-tax/
+  - area: economy_tax
+    position: Freeze fuel excise for three years, stopping a planned 22 cents a litre rise; claimed to save an average family $520 a year by 2030 (no cost or start date given).
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.labour.org.nz/fuel-tax-freeze
+  - area: spending
+    position: Return to an OBEGAL surplus in 2028/29, net debt below 20% of GDP over time, operating allowance of $2.4bn per Budget, $12bn of capital allowances over three Budgets, $15.5bn extra for health, and reverse half of National's planned next-Budget cuts.
+    importance: 4
+    flexibility: none stated
+    status: verified
+    source: https://www.labour.org.nz/fiscal-plan
+  - area: spending
+    position: Create a NZ Future Fund seeded with a small number of Crown-owned assets protected by law from sale, run by the Guardians of the Super Fund, investing in infrastructure and NZ businesses (no amount or date given).
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.labour.org.nz/futurefund
+  - area: health
+    position: Medicard giving every New Zealander three free doctor or nurse practitioner visits a year at their enrolled practice; $393.3m in 2027/28 rising to about $553m a year; from July 2028 about 4 in 5 people pay nothing for a routine GP visit.
+    importance: 5
+    flexibility: none stated
+    status: verified
+    source: https://www.labour.org.nz/medicard
+  - area: health
+    position: Remove the $5 prescription fee from 1 July 2027 ($74.5m a year); free maternity scans from July 2028; free cervical screening ages 25-69 from 1 October 2027; $525m graduate nurse job guarantee; end the health hiring freeze.
+    importance: 4
+    flexibility: none stated
+    status: verified
+    source: https://www.labour.org.nz/policies
+  - area: economy_tax
+    position: KiwiSaver employer contributions compulsory from 1 July 2028 (including when employees pause) and extended to over-65s, rising to 6% by 2032; ban new total remuneration contracts; contributions for people on paid parental leave.
+    importance: 3
+    flexibility: Phasing managed through the Budget, 2027/28 to 2030/31.
+    status: verified
+    source: https://www.labour.org.nz/strengthening-kiwisaver
+  - area: other
+    position: Force Woolworths and Foodstuffs to begin separating wholesale from retail, guarantee wholesale access to smaller grocers, ban junk fees on suppliers; ban price gouging with Commerce Commission power to order repayment; review the electricity market structure within 100 days and legislate within six months.
+    importance: 4
+    flexibility: none stated
+    status: verified
+    source: https://www.labour.org.nz/fairer-grocery-prices
+  - area: education
+    position: Cut eligible student loan balances by 10% and write off balances under $2,000 from 1 April 2027; healthy school lunches return from Term 1 2028; pause curriculum changes not yet implemented.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.labour.org.nz/policies
+  - area: housing
+    position: First Home Loan at 5% deposit with a $300,000 income cap; $950m Crown guarantee for the Community Housing Funding Agency; work toward ending homelessness and regulate property managers.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.labour.org.nz/policies
+  - area: other
+    position: $20 weekly public transport fare cap ($10 outside Auckland, Wellington and Christchurch) by 1 July 2027.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.labour.org.nz/farecap
+  - area: other
+    position: Pay equity worth a $4 an hour rise from 1 January 2027 and restored pay equity legislation; restore the employee-versus-contractor gateway test.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.odt.co.nz/news/national/cost-of-living-no-1-priority-labour-releases-manifesto-tgxe8giu
+  - area: climate_environment
+    position: Fix the Emissions Trading Scheme as an urgent priority, pause new forestry registrations, stop whole-farm conversions; "fully committed to the Paris Agreement".
+    importance: 4
+    flexibility: none stated
+    status: verified
+    source: https://www.labour.org.nz/news/release-labour-to-accelerate-climate-action/
+  - area: climate_environment
+    position: Reinstate the offshore oil and gas exploration ban; no LNG import facility; more bioenergy, offshore wind and geothermal; SolarSaver ($160m over four years) to remove upfront solar costs.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.odt.co.nz/news/national/cost-of-living-no-1-priority-labour-releases-manifesto-tgxe8giu
+  - area: climate_environment
+    position: Ban bottom trawling in the Hauraki Gulf; Hipkins supported phasing in a ban in other areas.
+    importance: 2
+    flexibility: Gradual elsewhere; the unsent letter conceded Opportunity's bottom lines, which include beginning a phase-out (inferred).
+    status: verified
+    source: https://thespinoff.co.nz/politics/14-10-2026/why-fisheries-policies-is-such-a-hot-issue-this-election
+  - area: treaty_maori
+    position: Repeal the Regulatory Standards Act; Duncan Webb said within 100 days and lodged a repeal member's bill on 25 November 2025.
+    importance: 4
+    flexibility: none stated
+    status: verified
+    source: https://en.wikipedia.org/wiki/Regulatory_Standards_Bill
+  - area: treaty_maori
+    position: Reinstate section 7AA of the Oranga Tamariki Act, require school boards to give effect to Te Tiriti, put Maori wards on the same footing as other wards; 5% procurement target for Maori businesses.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.odt.co.nz/news/national/cost-of-living-no-1-priority-labour-releases-manifesto-tgxe8giu
+  - area: treaty_maori
+    position: Ruled out Te Pati Maori's proposed parliamentary commissioner for te tiriti.
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://thespinoff.co.nz/atea/25-08-2026/where-political-parties-stand-on-te-tiriti-o-waitangi
+  - area: law_order
+    position: Keep the gang patch ban, review legal aid funding, invest in crime prevention and early intervention; would not commit (May 2026) to repealing three strikes or move-on orders.
+    importance: 2
+    flexibility: Open on three strikes; Belich "would be very surprised" if Labour kept supporting it.
+    status: verified
+    source: https://www.odt.co.nz/news/national/cost-of-living-no-1-priority-labour-releases-manifesto-tgxe8giu
+  - area: immigration
+    position: Set long-term immigration goals through a government policy statement and require four years of residence before qualifying for permanent residence.
+    importance: 2
+    flexibility: none stated
+    status: verified
+    source: https://www.odt.co.nz/news/national/cost-of-living-no-1-priority-labour-releases-manifesto-tgxe8giu
+  - area: democracy_integrity
+    position: Restore same-day enrolment and a mandatory lobbyist code of conduct and register; supported capping political donations in a September 2026 survey; Parliamentary Budget Office.
+    importance: 2
+    flexibility: Caps supported in general terms, not a specific manifesto commitment.
+    status: verified
+    source: https://www.otago.ac.nz/news/newsroom/lobbying-reform-gains-cross-party-support,-but-national-and-act-stay-silent
+  - area: democracy_integrity
+    position: Hipkins personally favours weighted voting in Parliament by party vote share to neutralise overhang; he said it is not party policy and he would take it to caucus.
+    importance: 2
+    flexibility: Personal position only.
+    status: verified
+    source: https://www.interest.co.nz/public-policy/141477/labour-leader-chris-hipkins-reflects-election-campaign-suggests-weighted
+  - area: foreign_defence
+    position: Keep relationships with both the US and China, work with Pacific partners, impose economic sanctions on Israel, support South Africa's ICJ case.
+    importance: 2
+    flexibility: none stated
+    status: verified
+    source: https://www.odt.co.nz/news/national/cost-of-living-no-1-priority-labour-releases-manifesto-tgxe8giu
+issue_stances:
+  new_taxes:
+    preferred: cgt_property
+    acceptable: [cgt_property]
+    importance: 5
+    red_line: false
+    note: Targeted 28% CGT on investment property funds Medicard (verified); wealth and inheritance taxes ruled out (verified); position on a land value tax not stated, and the unsent letter to Opportunity did not need to concede it because it is not an Opportunity bottom line (inferred).
+    status: verified
+    source: https://www.1news.co.nz/2026/10/18/labours-capital-gains-tax-explained-what-is-it-and-who-will-pay/
+  paris_agreement:
+    preferred: stay
+    acceptable: [stay]
+    importance: 4
+    red_line: false
+    note: '"Fully committed to the Paris Agreement" (verified, 8 Sept 2026 release).'
+    status: verified
+    source: https://www.labour.org.nz/news/release-labour-to-accelerate-climate-action/
+  climate_commission:
+    preferred: keep_independent
+    acceptable: [keep_independent]
+    importance: 3
+    red_line: false
+    note: Labour created the Commission in the Zero Carbon Act and conceded Opportunity's bottom line to keep it (inferred; the pages read do not state a Commission policy).
+    status: inferred
+    source: null
+  bottom_trawling:
+    preferred: phased_with_review
+    acceptable: [phase_out_now, phased_with_review]
+    importance: 2
+    red_line: false
+    note: Hauraki Gulf ban plus a phased ban elsewhere (verified); the unsent letter conceded Opportunity's phase-out bottom line (inferred).
+    status: verified
+    source: https://thespinoff.co.nz/politics/14-10-2026/why-fisheries-policies-is-such-a-hot-issue-this-election
+  waitangi_tribunal:
+    preferred: leave_alone
+    acceptable: [leave_alone]
+    importance: 3
+    red_line: false
+    note: No stated Tribunal policy found; opposes moves to diminish the Treaty and does not back binding powers (inferred).
+    status: inferred
+    source: https://thespinoff.co.nz/atea/25-08-2026/where-political-parties-stand-on-te-tiriti-o-waitangi
+  treaty_constitution:
+    preferred: status_quo
+    acceptable: [status_quo]
+    importance: 4
+    red_line: false
+    note: Restore Treaty obligations the coalition removed (e.g. 7AA, schools), voted against the Treaty Principles Bill at both readings, ruled out a Treaty commissioner and stops short of constitutional change (verified; option mapping inferred).
+    status: verified
+    source: https://thespinoff.co.nz/atea/25-08-2026/where-political-parties-stand-on-te-tiriti-o-waitangi
+  maori_seats:
+    preferred: status_quo
+    acceptable: [status_quo, entrench]
+    importance: 3
+    red_line: false
+    note: Labour contests and holds Maori seats and opposed ACT's Treaty referendum; no stated entrenchment policy found (inferred).
+    status: inferred
+    source: null
+  competition:
+    preferred: structural_separation
+    acceptable: [structural_separation, stronger_powers]
+    importance: 4
+    red_line: false
+    note: Supermarket wholesale separation and an electricity market structure review in 100 days (verified).
+    status: verified
+    source: https://www.labour.org.nz/fairer-grocery-prices
+  lobbying_donations:
+    preferred: register_only
+    acceptable: [register_only, caps_and_register]
+    importance: 2
+    red_line: false
+    note: Manifesto commits to a mandatory lobbyist register and code; donation caps supported in general terms (verified); conceded Opportunity's caps-and-register bottom line in the unsent letter (inferred).
+    status: verified
+    source: https://www.odt.co.nz/news/national/cost-of-living-no-1-priority-labour-releases-manifesto-tgxe8giu
+  health_plan:
+    preferred: funding_boost
+    acceptable: [funding_boost, cross_party_10yr]
+    importance: 5
+    red_line: false
+    note: $15.5bn extra health funding and Medicard in its own plan (verified); conceded Opportunity's 10-year cross-party plan in the unsent letter (inferred).
+    status: verified
+    source: https://www.labour.org.nz/fiscal-plan
+  kiwisaver:
+    preferred: employer_6pct
+    acceptable: [employer_6pct, compulsory_higher]
+    importance: 3
+    red_line: false
+    note: Employer contributions to 6% by 2032 and made compulsory for employers from July 2028, employee default 4% (verified); not a 12% target (verified).
+    status: verified
+    source: https://www.labour.org.nz/strengthening-kiwisaver
+  immigration:
+    preferred: tighter
+    acceptable: [tighter, status_quo]
+    importance: 2
+    red_line: false
+    note: Modest tightening (four years' residence before permanent residence, long-term goals in a policy statement) (verified); opposes NZ First's framing of immigration as divisive (inferred from Hipkins' August 2026 remarks).
+    status: verified
+    source: https://www.odt.co.nz/news/national/cost-of-living-no-1-priority-labour-releases-manifesto-tgxe8giu
+  fiscal:
+    preferred: more_spending
+    acceptable: [more_spending, moderate_restraint]
+    importance: 4
+    red_line: false
+    note: Same Budget allowances as National but reverses planned cuts and adds health spending funded by the CGT; surplus 2028/29 (verified).
+    status: verified
+    source: https://www.labour.org.nz/fiscal-plan
+  law_and_order:
+    preferred: status_quo
+    acceptable: [status_quo, decarcerate]
+    importance: 2
+    red_line: false
+    note: Keeps the gang patch ban, voted against three strikes but would not commit to repeal (verified).
+    status: verified
+    source: https://www.newstalkzb.co.nz/news/politics/election-2026-labour-criticises-govt-crime-policies-as-bumper-stickers-but-won-t-commit-to-repealing-them/
+  regulatory_standards:
+    preferred: repeal
+    acceptable: [repeal]
+    importance: 4
+    red_line: false
+    note: Voted against all readings and committed to repeal within 100 days (verified).
+    status: verified
+    source: https://en.wikipedia.org/wiki/Regulatory_Standards_Bill
+  foreign_minister:
+    preferred: someone_else
+    acceptable: [someone_else]
+    importance: 1
+    red_line: false
+    note: Labour is not party to the deal; it ruled out NZ First over "overt racism" after Peters' remark to a Green MP prompted calls for him to be sacked as foreign minister (verified for the rule-out; preference inferred).
+    status: inferred
+    source: https://www.1news.co.nz/2026/08/10/labour-rules-out-nz-first-hipkins-says-caucus-call-was-unanimous/
+  deal_structure:
+    preferred: bilateral
+    acceptable: [bilateral, joint_agreement]
+    importance: 1
+    red_line: false
+    note: Not in the talks; in 2017 Labour governed through separate agreements with NZ First and the Greens; its planned 2026 approach was a single offer letter to Opportunity agreed in principle with the Greens and TPM (inferred).
+    status: inferred
+    source: https://thespinoff.co.nz/politics/11-12-2026/chris-hipkins-on-the-letter-to-qiulae-wong-that-he-never-sent
+red_lines:
+  - text: Will not work with NZ First; caucus decision on 10 August 2026 was unanimous, reaffirmed by caucus on 1 December 2026.
+    status: verified
+    source: https://www.1news.co.nz/2026/08/10/labour-rules-out-nz-first-hipkins-says-caucus-call-was-unanimous/
+  - text: No wealth tax, inheritance tax or corporate tax increase; will not do things it said before the election it would not do.
+    status: verified
+    source: https://www.1news.co.nz/2026/06/23/hipkins-confident-he-can-form-coalition-with-greens-without-budging-on-tax/
+  - text: Finance portfolio only to Barbara Edmonds, not Chloe Swarbrick (reported, not quoted directly).
+    status: verified
+    source: https://www.interest.co.nz/public-policy/140560/barbara-edmonds-chl%C3%B6e-swarbrick-and-qiulae-wong-potential-finance-associates
+  - text: No parliamentary commissioner for te tiriti (Te Pati Maori proposal).
+    status: verified
+    source: https://thespinoff.co.nz/atea/25-08-2026/where-political-parties-stand-on-te-tiriti-o-waitangi
+  - text: Will not work with ACT (headline of a 28 June 2026 1News article quoting McAnulty; article text not read).
+    status: unverified
+    source: https://www.1news.co.nz/2026/06/28/labour-wont-work-with-act-but-nz-first-highly-unlikely-mcanulty/
+voting_record:
+  - item: Treaty Principles Bill, first reading (passed 68-54)
+    vote: against
+    date: 2024-11-14
+    status: verified
+    source: https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - item: Treaty Principles Bill, second reading (defeated 11-112)
+    vote: against
+    date: 2025-04-10
+    status: verified
+    source: https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - item: Regulatory Standards Bill, second and third readings (passed 68-55 along party lines)
+    vote: against
+    date: 2025-11-13
+    status: verified
+    source: https://en.wikipedia.org/wiki/Regulatory_Standards_Bill
+  - item: Fast-track Approvals Bill, third reading (passed along party lines; 68-54 at second reading)
+    vote: against
+    date: 2024-12-17
+    status: verified
+    source: https://en.wikipedia.org/wiki/Fast-track_Approvals_Act_2024
+  - item: Gang patch ban (Gangs Legislation Amendment), passed into law; Labour opposed, chiefly the ban in private homes
+    vote: against
+    date: 2024-09-19
+    status: verified
+    source: https://www.rnz.co.nz/news/top/528460/coalition-s-gang-legislation-passes-into-law-banning-patches-in-public-places
+  - item: Smokefree generation repeal, passed under urgency (no tally on the pages read)
+    vote: against
+    date: 2024-02-28
+    status: verified
+    source: https://en.wikipedia.org/wiki/Smokefree_Environments_and_Regulated_Products_(Smoked_Tobacco)_Amendment_Act_2022
+  - item: Reinstating three strikes, third reading (passed 68-43 along party lines; Labour issued a dissenting report)
+    vote: against
+    date: 2024-12-13
+    status: verified
+    source: https://en.wikipedia.org/wiki/Sentencing_(Reinstating_Three_Strikes)_Amendment_Act_2024
+coalition_stance:
+  prefers: [greens, top]
+  open_to: [te-pati-maori]
+  rules_out:
+    - party: nz-first
+      firmness: hard
+      status: verified
+      source: https://thespinoff.co.nz/politics/02-12-2026/what-the-hell-is-going-on-with-labour-and-nz-first
+    - party: act
+      firmness: hard
+      status: unverified
+      source: https://www.1news.co.nz/2026/06/28/labour-wont-work-with-act-but-nz-first-highly-unlikely-mcanulty/
+    - party: national
+      firmness: soft
+      status: inferred
+      source: null
+  arrangements: [coalition, opposition]
+  wants: []
+  note: >-
+    Out of the talks. Hipkins had a signed letter to Wong, agreed in principle with the Greens and TPM,
+    conceding all of Opportunity's bottom lines, but the final count left the left bloc at 65 and it was
+    never sent (verified). The Iwi Chairs Forum urged NZ First to talk to Labour; Willie Jackson was open
+    to it, but the 1 December caucus reaffirmed the NZ First rule-out and Peters rebuffed the idea,
+    committing to a centre-right government (verified). Labour's realistic role is opposition; it would
+    re-enter only if the National-led talks collapse, and even then it is one seat short without NZ First
+    (inferred).
+recent_news:
+  - date: 2026-12-10
+    summary: At Victoria University's post-election conference Hipkins revealed the unsent signed letter to Wong conceding Opportunity's bottom lines, called 2026 possibly "the election that broke MMP", and floated weighted voting by party vote as a personal idea.
+    source: https://1news.co.nz/2026/12/10/hipkins-had-letter-ready-conceding-all-of-opportunitys-bottom-lines/
+  - date: 2026-12-03
+    summary: Spinoff column says Hipkins' authority over caucus has "rapidly disappeared" and Willie Jackson publicly diverged from him on NZ First; no successor has emerged.
+    source: https://thespinoff.co.nz/politics/03-12-2026/will-somebody-please-let-chris-hipkins-stop-being-labour-leader
+  - date: 2026-12-01
+    summary: Three-hour caucus reaffirmed no deal with NZ First; Hipkins stays through government formation on his own terms, then considers his future; no vote taken.
+    source: https://thespinoff.co.nz/politics/02-12-2026/what-the-hell-is-going-on-with-labour-and-nz-first
+  - date: 2026-11-29
+    summary: Hipkins came close to resigning at the 27 November final-count press conference; frontbenchers talked him out of it. Labour rules require a caucus endorsement vote (60% plus one) within three months of the election.
+    source: https://www.1news.co.nz/2026/11/29/chris-hipkins-talked-out-of-resigning-by-senior-labour-mps/
+  - date: 2026-11-27
+    summary: Final count left Labour, Greens, TPM and Opportunity on 65 of 130, one short of a majority; Labour gained Hamilton East and Wairarapa.
+    source: https://www.1news.co.nz/2026/11/29/chris-hipkins-talked-out-of-resigning-by-senior-labour-mps/
+  - date: 2026-11-10
+    summary: Wong met Hipkins for an hour after meeting Luxon; she said Opportunity would talk to National first and turn to Labour if those talks stalled.
+    source: https://1news.co.nz/2026/11/10/opportunitys-wong-meets-luxon-and-hipkins-what-we-know-so-far/
+leader_style: >-
+  Reporting describes Hipkins as disappointed and "emptied out" in post-election interviews, with his
+  authority over MPs having "rapidly disappeared" (Spinoff, 3 Dec 2026). He nearly resigned on 27 November
+  and stays only through government formation (1News, 29 Nov). Publicly he is combative toward National
+  ("petty, childish and dishonest" campaign) and defends Labour's boldness on GP visits, the CGT and
+  competition (Spinoff and interest.co.nz, 10-11 Dec). Before the election he was firm on not giving
+  ground on tax to the Greens (1News, 23 June). His instinct in 2026 was pragmatic: prepare to concede
+  all of a kingmaker's bottom lines to change the government (inferred from the letter).
+negotiation_notes:
+  must_win:
+    - Capital gains tax funding Medicard and free GP visits (core of its 2026 pitch)
+    - Repeal of the Regulatory Standards Act
+    - Staying in Paris and a working ETS
+    - No deal with NZ First, holding the 10 August and 1 December caucus line
+  could_trade:
+    - Opportunity's five bottom lines (health plan, competition, lobbying and donations, bottom trawling, Paris and the Commission) were all conceded in the unsent letter
+    - Lobbying and donation detail (register versus caps)
+    - Pace of bottom trawling phase-out outside the Hauraki Gulf
+    - Three strikes repeal (not committed)
+    - Green tax ideas other than wealth, inheritance and corporate tax (interest deductibility was open)
+  pressure_points:
+    - Leadership instability; caucus endorsement vote due within three months of the election
+    - Willie Jackson and the Iwi Chairs Forum pressure to talk to NZ First
+    - A collapse of National-Opportunity talks or a second election (Labour would want to be ready)
+    - Being the largest party by party vote yet out of power, which feeds its "broken MMP" argument
+gaps:
+  - Official 2026 party vote of 29.88% not re-checked against the Electoral Commission this pass
+  - Labour's positions on the Climate Change Commission, the Waitangi Tribunal and Maori seat entrenchment were not found on a page; marked inferred
+  - The text of the June 2026 McAnulty article on ruling out ACT was not read
+  - Exact parliamentary tallies for the smokefree repeal and gang patch ban were not found
+  - The earlier sheet's named successors Barbara Edmonds and Arena Williams were not found; 1News named Sepuloni (backs Hipkins), McAnulty and Wood (both ruled themselves out)
+  - The date the earlier sheet gives for Peters ruling out Labour (19 July) was not confirmed; Peters says he has ruled Labour out repeatedly
+  - No Labour statements found from 11-16 December 2026
+  - Fast-track repeal: no Labour repeal pledge found
+  - Leadership vote threshold differs between sources (1News - 60% plus one of caucus to endorse the leader; Spinoff - two-thirds); not checked against Labour's constitution
+sources:
+  - https://www.labour.org.nz/policies
+  - https://www.labour.org.nz/medicard
+  - https://www.labour.org.nz/fuel-tax-freeze
+  - https://www.labour.org.nz/strengthening-kiwisaver
+  - https://www.labour.org.nz/fairer-grocery-prices
+  - https://www.labour.org.nz/fiscal-plan
+  - https://www.labour.org.nz/futurefund
+  - https://www.labour.org.nz/farecap
+  - https://www.labour.org.nz/news/release-labour-to-accelerate-climate-action/
+  - https://www.1news.co.nz/2026/10/18/labours-capital-gains-tax-explained-what-is-it-and-who-will-pay/
+  - https://www.1news.co.nz/2026/06/23/hipkins-confident-he-can-form-coalition-with-greens-without-budging-on-tax/
+  - https://www.1news.co.nz/2026/08/10/labour-rules-out-nz-first-hipkins-says-caucus-call-was-unanimous/
+  - https://www.1news.co.nz/2026/06/28/labour-wont-work-with-act-but-nz-first-highly-unlikely-mcanulty/
+  - https://www.1news.co.nz/2026/11/29/chris-hipkins-talked-out-of-resigning-by-senior-labour-mps/
+  - https://1news.co.nz/2026/12/10/hipkins-had-letter-ready-conceding-all-of-opportunitys-bottom-lines/
+  - https://1news.co.nz/2026/11/10/opportunitys-wong-meets-luxon-and-hipkins-what-we-know-so-far/
+  - https://thespinoff.co.nz/politics/02-12-2026/what-the-hell-is-going-on-with-labour-and-nz-first
+  - https://thespinoff.co.nz/politics/03-12-2026/will-somebody-please-let-chris-hipkins-stop-being-labour-leader
+  - https://thespinoff.co.nz/politics/11-12-2026/chris-hipkins-on-the-letter-to-qiulae-wong-that-he-never-sent
+  - https://thespinoff.co.nz/politics/14-10-2026/why-fisheries-policies-is-such-a-hot-issue-this-election
+  - https://thespinoff.co.nz/atea/25-08-2026/where-political-parties-stand-on-te-tiriti-o-waitangi
+  - https://www.interest.co.nz/public-policy/141477/labour-leader-chris-hipkins-reflects-election-campaign-suggests-weighted
+  - https://www.interest.co.nz/public-policy/140560/barbara-edmonds-chl%C3%B6e-swarbrick-and-qiulae-wong-potential-finance-associates
+  - https://www.odt.co.nz/news/national/cost-of-living-no-1-priority-labour-releases-manifesto-tgxe8giu
+  - https://www.newstalkzb.co.nz/news/politics/election-2026-labour-criticises-govt-crime-policies-as-bumper-stickers-but-won-t-commit-to-repealing-them/
+  - https://www.otago.ac.nz/news/newsroom/lobbying-reform-gains-cross-party-support,-but-national-and-act-stay-silent
+  - https://elections.nz/media-and-news/2023/official-results-for-the-2023-general-election/
+  - https://www.rnz.co.nz/news/political/387253/no-mandate-for-capital-gains-tax-pm
+  - https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - https://en.wikipedia.org/wiki/Regulatory_Standards_Bill
+  - https://en.wikipedia.org/wiki/Fast-track_Approvals_Act_2024
+  - https://www.rnz.co.nz/news/top/528460/coalition-s-gang-legislation-passes-into-law-banning-patches-in-public-places
+  - https://en.wikipedia.org/wiki/Smokefree_Environments_and_Regulated_Products_(Smoked_Tobacco)_Amendment_Act_2022
+  - https://en.wikipedia.org/wiki/Sentencing_(Reinstating_Three_Strikes)_Amendment_Act_2024

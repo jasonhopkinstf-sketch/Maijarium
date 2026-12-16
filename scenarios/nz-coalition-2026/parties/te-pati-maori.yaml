@@ -1,0 +1,496 @@
+# Te Pāti Māori brief for the 2026 coalition-talks simulator.
+# Built 16 December 2026 from the earlier sheet plus about 40 web calls this pass.
+# Status on every claim: verified (read on the cited page this pass), unverified, inferred.
+
+id: te-pati-maori
+name: Te Pāti Māori
+short: TPM
+as_of: 2026-12-16
+seats: 5
+party_vote_pct: 0.63
+bloc: left
+leaders:
+  - name: Rawiri Waititi
+    role: Co-leader; MP for Waiariki
+  - name: Debbie Ngarewa-Packer
+    role: Co-leader; MP for Te Tai Hauāuru
+  - name: John Tamihere
+    role: Party president (not an MP)
+identity: >-
+  Te Pāti Māori is a kaupapa Māori party that stands only in the seven Māori
+  electorates and campaigns for tino rangatiratanga and Te Tiriti-based constitutional
+  transformation. In 2026 it asked supporters to give it their electorate vote and to
+  give their party vote to Labour or the Greens; it won 5 of 7 Māori electorates on 0.63%
+  of the party vote, so 4 of its 5 seats are overhang (verified, 1News 27 Nov 2026 and
+  The Spinoff 27 Nov 2026). It lost Te Tai Tonga to Labour and lost one MP net from 2023,
+  after a 2025-26 split in which two MPs were expelled and one formed the Te Tai Tokerau
+  Party (verified, The Spinoff 8 Nov and 12 May 2026).
+values:
+  - "Tino rangatiratanga and mana motuhake: Māori authority over Māori lives, lands and resources (verified, party policy page)"
+  - "Te Tiriti o Waitangi as the source of Crown obligations, to be made enforceable, with constitutional transformation by 2040 (verified, Te Ao Māori News 2 Sep 2026)"
+  - "By Māori, for Māori, according to Māori solutions in health, justice, education and child care (verified, Te Ao Māori News 26 Jan 2026)"
+  - "Redistribution: the wealthiest pay their fair share and the revenue funds housing, health, education and whānau (verified, party policy page)"
+  - "Climate justice is inseparable from social justice; protect whenua and moana from extractive industries (verified, 2026 manifesto climate section via interest.co.nz)"
+policies:
+  - area: treaty_maori
+    position: "Entrench Te Tiriti: legislation binding Crown conduct to Te Tiriti obligations, without Parliament defining Te Tiriti; called a bottom line for post-election negotiations."
+    importance: 5
+    flexibility: "Mechanism for entrenchment not specified; party said details would be settled in coalition negotiations (verified, same source)."
+    status: verified
+    source: https://www.teaonews.co.nz/2026/09/02/te-pati-maoris-te-tiriti-entrenchment-plan-how-would-it-work-and-could-it-happen/
+  - area: treaty_maori
+    position: "Independent Te Tiriti Commission able to investigate ministers and agencies and issue Te Tiriti compliance orders suspending decisions, which a government would have to challenge in the High Court; it cannot strike down legislation."
+    importance: 4
+    flexibility: "The August 2026 Spinoff summary describes a parliamentary commissioner for te tiriti and te tiriti impact statements on every bill, a weaker form that could be a fallback (inferred)."
+    status: verified
+    source: https://www.teaonews.co.nz/2026/09/02/te-pati-maoris-te-tiriti-entrenchment-plan-how-would-it-work-and-could-it-happen/
+  - area: treaty_maori
+    position: "Amend the Treaty of Waitangi Act 1975 and the Constitution Act to make Waitangi Tribunal recommendations binding, with implementation timeframes and judicial enforcement."
+    importance: 5
+    flexibility: "none stated"
+    status: verified
+    source: https://www.teaonews.co.nz/2026/09/02/te-pati-maoris-te-tiriti-entrenchment-plan-how-would-it-work-and-could-it-happen/
+  - area: treaty_maori
+    position: "Mātike Mai Fund of $220 million over four years for a Mātike Mai secretariat, iwi and hapū constitutional kōrero, a Māori Constitutional Convention and then a national Tiriti Convention, aiming at transformation by 2040."
+    importance: 4
+    flexibility: "Amount not stated as fixed; Labour said 'certainly not $220 million, not right now' but supports Mātike Mai in principle (verified, same source), so a smaller or later fund is the obvious compromise (inferred)."
+    status: verified
+    source: https://www.teaonews.co.nz/2026/09/02/te-pati-maoris-te-tiriti-entrenchment-plan-how-would-it-work-and-could-it-happen/
+  - area: treaty_maori
+    position: "A national framework implementing the UN Declaration on the Rights of Indigenous Peoples by 2040 (the earlier sheet's 'UNDRIP plan within 100 days' was not found on any page this pass)."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://www.teaonews.co.nz/2026/09/02/te-pati-maoris-te-tiriti-entrenchment-plan-how-would-it-work-and-could-it-happen/
+  - area: treaty_maori
+    position: "Mana motuhake: commit to Te Tiriti-based constitutional change, strengthen Māori political authority and governance structures, and progress land back and rangatiratanga commitments."
+    importance: 4
+    flexibility: "none stated"
+    status: verified
+    source: https://www.maoriparty.org.nz/mana_motuhake
+  - area: democracy_integrity
+    position: "Keep the Māori electorates; removing them would breach Te Tiriti ('Kāwanatanga was never a blank cheque', Ngarewa-Packer); fix the overhang rule instead of abolishing the seats (Waititi)."
+    importance: 5
+    flexibility: "Open to changing the overhang rule (verified, Waititi 24 Nov 2026); no flexibility on the seats themselves."
+    status: verified
+    source: https://www.1news.co.nz/2026/11/24/act-calls-for-maori-seats-to-go-as-mmp-overhang-fight-heats-up/
+  - area: economy_tax
+    position: "First $30,000 of income tax-free (party says 97% pay less, about $4,000 a year on average); 5% stamp duty on residential sales with first-home buyers under $1m exempt ($2.1bn)."
+    importance: 4
+    flexibility: "Waititi reportedly said a wealth tax was more likely than other measures because the Greens back one (unverified, quoted only in a National Party release)."
+    status: verified
+    source: https://thespinoff.co.nz/politics/27-08-2026/te-pati-maoris-tax-plan-30k-tax-free-a-new-stamp-duty-and-a-kai-credit
+  - area: economy_tax
+    position: "Wealth tax of 1.5% on net wealth above $2m, 2% above $5m and 2.5% at $10m or more; company tax back from 28% to 33%; 5% international profit transfer tax; 33% taxes on land-banking and vacant houses; $1bn against fraud and tax evasion."
+    importance: 4
+    flexibility: "Described by Waititi as 'transformational tax changes were a bottom line' (unverified, National Party release 26 Aug 2026); Labour has ruled out major changes beyond its capital gains tax (verified, Spinoff tax plan article)."
+    status: verified
+    source: https://thespinoff.co.nz/politics/27-08-2026/te-pati-maoris-tax-plan-30k-tax-free-a-new-stamp-duty-and-a-kai-credit
+  - area: spending
+    position: "Kai credit of about $1,000 a person for those earning $60,000 or less (about 3 million people), replacing the earlier GST-off-fresh-food pledge; whole plan costed at $20bn revenue, $16bn spending, $4bn surplus."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://thespinoff.co.nz/politics/27-08-2026/te-pati-maoris-tax-plan-30k-tax-free-a-new-stamp-duty-and-a-kai-credit
+  - area: law_order
+    position: "Abolish prisons by 2040 in favour of community-led solutions; establish a Māori Justice Authority; shut youth residences and military-style bootcamps; repeal many of the government's punitive justice laws; restore prisoner voting."
+    importance: 4
+    flexibility: "Waititi: 'we will not compromise'; Labour says it cannot envisage supporting abolition (verified, same source)."
+    status: verified
+    source: https://www.teaonews.co.nz/2026/01/27/election-2026-te-pati-maori-to-campaign-on-abolishing-prisons-labour-dead-set-against-it/
+  - area: law_order
+    position: "Raise the Steps to Freedom payment from $300 to $1,000, require police body cameras, restore funding for section 27 cultural reports, and invest in kaupapa Māori mental health, addiction and restorative justice services."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://www.teaonews.co.nz/2026/01/27/election-2026-te-pati-maori-to-campaign-on-abolishing-prisons-labour-dead-set-against-it/
+  - area: other
+    position: "Mokopuna Māori: end the pipeline that removes Māori children from their people, restore whānau authority and whānau-led care, and make the state accountable for harm from uplifts and placements."
+    importance: 4
+    flexibility: "none stated"
+    status: verified
+    source: https://www.maoriparty.org.nz/mokopuna_m_ori
+  - area: health
+    position: "Rebuild Māori-led health authority, shift toward prevention and whānau wellbeing, and make services culturally safe and accountable to Māori (summary from the party's policy index; the health page itself would not load)."
+    importance: 4
+    flexibility: "Labour does not intend to reinstate Te Aka Whai Ora in its previous form (unverified, opinion piece in Waatea News)."
+    status: verified
+    source: https://www.maoriparty.org.nz/policy
+  - area: housing
+    position: "Build more public and affordable homes, make building on Māori and ancestral land easier, and stop speculation and land-banking (summary from the party's policy index; the housing page itself would not load)."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://www.maoriparty.org.nz/policy
+  - area: climate_environment
+    position: "Ban seabed mining (Ngarewa-Packer's Seabed Mining Prohibition Act 2026 member's bill); end new oil and gas exploration, withdraw existing permits within five years and decommission within 10; end mining on conservation land."
+    importance: 4
+    flexibility: "none stated"
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-11/Climate.pdf
+  - area: climate_environment
+    position: "Repeal the Fast-Track Approvals Act and revoke all fast-tracked mining consents; $300m for Mātai Ahuwhenua regenerative farming and a five-year phase-out of synthetic fertilisers; $1bn Pūngao Auaha energy fund."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://www.interest.co.nz/sites/default/files/2026-11/Climate.pdf
+  - area: climate_environment
+    position: "Repeal the 2025 Marine and Coastal Area (Takutai Moana) amendment that tightened the test for customary marine title (opposition parties including TPM promised repeal)."
+    importance: 4
+    flexibility: "none stated"
+    status: verified
+    source: https://www.rnz.co.nz/news/political/576583/opposition-promises-to-repeal-marine-and-coastal-rights-law-change
+  - area: climate_environment
+    position: "Assert Māori rights and authority over freshwater, stop decisions made without Māori consent, and share benefits fairly."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://www.maoriparty.org.nz/policy
+  - area: foreign_defence
+    position: "Declare Aotearoa militarily neutral, review military alignments, and refocus the Defence Force on protection and disaster response (summary from policy index; detail page would not load)."
+    importance: 2
+    flexibility: "none stated"
+    status: verified
+    source: https://www.maoriparty.org.nz/policy
+  - area: other
+    position: "Kai sovereignty: protect Māori food systems, seed sovereignty, reject GE foods, uphold WAI 262, and support Māori-owned supermarkets and community food systems."
+    importance: 2
+    flexibility: "none stated"
+    status: verified
+    source: https://www.maoriparty.org.nz/policy
+  - area: education
+    position: "Build Māori-led education authority, embed mātauranga Māori, strengthen and normalise te reo Māori, and make the state accountable for protecting it."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://www.maoriparty.org.nz/policy
+issue_stances:
+  new_taxes:
+    preferred: wealth_tax
+    acceptable: [wealth_tax, cgt_property, land_value_tax]
+    importance: 4
+    red_line: false
+    note: "Wealth tax from $2m plus a 5% residential stamp duty (verified); would likely take Labour's CGT as a step (inferred); 'bottom line' wording only in a National release (unverified)."
+    status: verified
+    source: https://thespinoff.co.nz/politics/27-08-2026/te-pati-maoris-tax-plan-30k-tax-free-a-new-stamp-duty-and-a-kai-credit
+  paris_agreement:
+    preferred: stay
+    acceptable: [stay]
+    importance: 2
+    red_line: false
+    note: "No Paris statement found; climate manifesto says climate justice is inseparable from social justice and backs solidarity with Pasifika nations, so staying in is inferred (inferred)."
+    status: inferred
+    source: https://www.interest.co.nz/sites/default/files/2026-11/Climate.pdf
+  climate_commission:
+    preferred: keep_independent
+    acceptable: [keep_independent]
+    importance: 2
+    red_line: false
+    note: "No statement on the Commission found; position inferred from its climate manifesto and left-bloc alignment (inferred)."
+    status: inferred
+    source: null
+  bottom_trawling:
+    preferred: phased_with_review
+    acceptable: [phase_out_now, phased_with_review]
+    importance: 2
+    red_line: false
+    note: "No TPM statement found; it opposes extractive use of the moana but iwi fishing interests (Te Ohu Kaimoana, Moana NZ) urged parties to uphold fisheries settlement rights, so a phase-out that protects settlement quota is the likely stance (inferred)."
+    status: inferred
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  waitangi_tribunal:
+    preferred: binding
+    acceptable: [binding, leave_alone]
+    importance: 5
+    red_line: true
+    note: "Binding recommendations are part of its Te Tiriti bottom line package (verified); it would never sign limiting or winding up the Tribunal (inferred)."
+    status: verified
+    source: https://www.teaonews.co.nz/2026/09/02/te-pati-maoris-te-tiriti-entrenchment-plan-how-would-it-work-and-could-it-happen/
+  treaty_constitution:
+    preferred: entrench
+    acceptable: [entrench]
+    importance: 5
+    red_line: true
+    note: "Entrenching Te Tiriti with a pathway to constitutional transformation is its stated bottom line for any government (verified)."
+    status: verified
+    source: https://www.teaonews.co.nz/2026/09/02/te-pati-maoris-te-tiriti-entrenchment-plan-how-would-it-work-and-could-it-happen/
+  maori_seats:
+    preferred: entrench
+    acceptable: [entrench, status_quo]
+    importance: 5
+    red_line: true
+    note: "Says abolishing the seats breaches Te Tiriti and the overhang rule should be fixed instead (verified); entrenchment as a formal 2026 policy not seen this pass (unverified); a referendum is unacceptable (inferred)."
+    status: verified
+    source: https://www.1news.co.nz/2026/11/24/act-calls-for-maori-seats-to-go-as-mmp-overhang-fight-heats-up/
+  competition:
+    preferred: structural_separation
+    acceptable: [structural_separation, stronger_powers]
+    importance: 2
+    red_line: false
+    note: "Backs Māori-owned supermarkets and energy sovereignty with public-interest regulation (verified, policy index); no stated position on break-ups (inferred)."
+    status: inferred
+    source: https://www.maoriparty.org.nz/policy
+  lobbying_donations:
+    preferred: caps_and_register
+    acceptable: [caps_and_register, register_only]
+    importance: 1
+    red_line: false
+    note: "No statement found; inferred from left-bloc alignment (inferred)."
+    status: inferred
+    source: null
+  health_plan:
+    preferred: funding_boost
+    acceptable: [funding_boost, cross_party_10yr]
+    importance: 3
+    red_line: false
+    note: "Wants Māori-led health authority rebuilt and kaupapa Māori providers funded (verified, policy index); a cross-party plan would only suit it if Māori-led commissioning is in it (inferred)."
+    status: inferred
+    source: https://www.maoriparty.org.nz/policy
+  kiwisaver:
+    preferred: employer_6pct
+    acceptable: [employer_6pct, compulsory_higher, status_quo]
+    importance: 1
+    red_line: false
+    note: "No KiwiSaver policy found this pass; placed with Labour by bloc alignment (inferred)."
+    status: inferred
+    source: null
+  immigration:
+    preferred: status_quo
+    acceptable: [status_quo, more_open, tighter]
+    importance: 1
+    red_line: false
+    note: "No 2026 immigration policy found this pass; low priority for the party (inferred)."
+    status: inferred
+    source: null
+  fiscal:
+    preferred: more_spending
+    acceptable: [more_spending]
+    importance: 3
+    red_line: false
+    note: "Costed plan raises $20bn and spends $16bn (verified)."
+    status: verified
+    source: https://thespinoff.co.nz/politics/27-08-2026/te-pati-maoris-tax-plan-30k-tax-free-a-new-stamp-duty-and-a-kai-credit
+  law_and_order:
+    preferred: decarcerate
+    acceptable: [decarcerate]
+    importance: 4
+    red_line: false
+    note: "Prison abolition by 2040, repeal of punitive laws, close bootcamps (verified); Labour rejects abolition, so a decarceration path short of abolition is the realistic landing (inferred)."
+    status: verified
+    source: https://www.teaonews.co.nz/2026/01/27/election-2026-te-pati-maori-to-campaign-on-abolishing-prisons-labour-dead-set-against-it/
+  regulatory_standards:
+    preferred: repeal
+    acceptable: [repeal]
+    importance: 4
+    red_line: false
+    note: "Opposed the bill, toured against it and called it 'the cold, calculated arson' of constitutional protections (verified); a specific TPM repeal pledge was not seen (inferred)."
+    status: verified
+    source: https://www.rnz.co.nz/news/top/578793/controversial-regulatory-standards-bill-passes-third-reading
+  foreign_minister:
+    preferred: someone_else
+    acceptable: [someone_else]
+    importance: 2
+    red_line: false
+    note: "Former leader Te Ururoa Flavell describes an 'obvious war' between NZ First and TPM; no current TPM statement on Peters as foreign minister found (inferred)."
+    status: inferred
+    source: https://thespinoff.co.nz/atea/02-12-2026/could-winston-peters-go-left-again
+  deal_structure:
+    preferred: joint_agreement
+    acceptable: [joint_agreement, bilateral]
+    importance: 1
+    red_line: false
+    note: "TPM is not in the current talks; in a left arrangement it has stressed working on 'areas of agreement' while staying independent (verified, Waatea 19 Aug 2026), so either form could work (inferred)."
+    status: inferred
+    source: https://waateanews.com/2026/08/19/coalition-chess-heats-up-as-hipkins-draws-lines-around-te-pati-maori/
+red_lines:
+  - text: "Protecting Te Tiriti and a pathway to constitutional transformation, including entrenchment and binding Tribunal recommendations, is a bottom line for any government it supports."
+    status: verified
+    source: https://www.teaonews.co.nz/2026/09/02/te-pati-maoris-te-tiriti-entrenchment-plan-how-would-it-work-and-could-it-happen/
+  - text: "Ngarewa-Packer: entrenching te tiriti in the constitution would be a bottom line in any negotiations to form the next government."
+    status: verified
+    source: https://thespinoff.co.nz/atea/25-08-2026/where-political-parties-stand-on-te-tiriti-o-waitangi
+  - text: "Transformational tax changes a bottom line (Waititi, as quoted by National's Simeon Brown; no original source seen)."
+    status: unverified
+    source: https://www.national.org.nz/news/260826-simeonbrown
+  - text: "No support for abolishing the Māori seats; it treats removal as a breach of Te Tiriti."
+    status: verified
+    source: https://www.1news.co.nz/2026/11/24/act-calls-for-maori-seats-to-go-as-mmp-overhang-fight-heats-up/
+voting_record:
+  - item: "Treaty Principles Bill, first reading (68-54); TPM MPs led a haka that disrupted the vote"
+    vote: against
+    date: 2024-11-14
+    status: verified
+    source: https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - item: "Treaty Principles Bill, second reading (defeated 11-112)"
+    vote: against
+    date: 2025-04-10
+    status: verified
+    source: https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - item: "Local Government (Electoral Legislation and Māori Wards) Amendment Bill, third reading"
+    vote: against
+    date: 2024-07-30
+    status: verified
+    source: https://www.rnz.co.nz/news/top/523622/maori-wards-bill-passes-third-reading
+  - item: "Pae Ora (Disestablishment of Māori Health Authority) Amendment Bill, third reading under urgency (68-54, coalition parties only in favour)"
+    vote: against
+    date: 2024-02-28
+    status: inferred
+    source: https://www.rnz.co.nz/news/top/510396/bill-to-disestablish-maori-health-authority-passes-third-reading
+  - item: "Oranga Tamariki (Repeal of Section 7AA) Amendment Bill, third reading (68-54); TPM opposed in debate and asked the Governor-General to withhold assent"
+    vote: against
+    date: 2025-04-03
+    status: verified
+    source: https://www.rnz.co.nz/news/top/557101/bill-unbinding-treaty-principles-oranga-tamariki-passes-final-reading
+  - item: "Marine and Coastal Area (Takutai Moana) (Customary Marine Title) Amendment Bill, third reading; Ngarewa-Packer and Ferris burned a copy outside Parliament on 21 October 2025"
+    vote: against
+    date: 2025-10-21
+    status: inferred
+    source: https://www.1news.co.nz/2025/10/22/speaker-taking-advice-after-tpm-mps-burn-bill-outside-parliament
+  - item: "Regulatory Standards Bill, third reading (passed with National, ACT and NZ First); TPM ran a national tour against it from June 2025"
+    vote: against
+    date: 2025-11-13
+    status: inferred
+    source: https://www.rnz.co.nz/news/top/578793/controversial-regulatory-standards-bill-passes-third-reading
+  - item: "House motion upholding Privileges Committee suspensions over the haka: Waititi and Ngarewa-Packer 21 days, Maipi-Clarke 7 days (suspensions verified; TPM's vote against is inferred)"
+    vote: against
+    date: 2025-06-05
+    status: inferred
+    source: https://en.wikipedia.org/wiki/Maori_Party
+coalition_stance:
+  prefers: [labour, greens]
+  open_to: [top]
+  rules_out:
+    - party: nz-first
+      firmness: soft
+      status: inferred
+      source: https://thespinoff.co.nz/atea/02-12-2026/could-winston-peters-go-left-again
+    - party: act
+      firmness: soft
+      status: inferred
+      source: https://www.teaonews.co.nz/2026/09/02/te-pati-maoris-te-tiriti-entrenchment-plan-how-would-it-work-and-could-it-happen/
+    - party: national
+      firmness: soft
+      status: inferred
+      source: https://thespinoff.co.nz/politics/17-08-2026/te-pati-maoris-election-pitch-candidate-vote-only
+  arrangements: [coalition, confidence_and_supply, opposition]
+  wants:
+    - "Te Tiriti entrenchment pathway and binding Tribunal recommendations written into any agreement (verified)"
+    - "Mātike Mai Fund ($220m over four years) and a Māori Constitutional Convention (verified)"
+    - "Repeal of the 2025 Takutai Moana amendment and the Regulatory Standards Act (inferred priority)"
+    - "Ministerial roles: none publicly sought; Hipkins said senior roles for TPM were 'unlikely' (verified, Spinoff 17 Aug 2026)"
+  note: >-
+    TPM is outside the live talks. The left bloc (Labour 36, Greens 17, TPM 5) is 58 and
+    reaches only 65 with Opportunity, one short, so TPM has no route to government unless
+    NZ First switches, which Peters has refused (context file). Its campaign goal was to
+    remove the government and 'get the left block in', and it insists there is no left bloc
+    without it (verified, RNZ 23 Dec 2025). Hipkins said on 10 December 2026 that Labour,
+    the Greens and TPM did 'all the prep work' together after election night (verified,
+    1News). No TPM statement on the current National-Opportunity talks was found this pass.
+    Its main live interest is defensive: the Māori seats referendum ACT and NZ First want,
+    and the Treaty policies Opportunity may or may not block (inferred).
+recent_news:
+  - date: 2026-12-10
+    summary: "Hipkins reveals an unsent letter conceding all of Opportunity's bottom lines and says Labour, the Greens and TPM did 'all the prep work' together after election night."
+    source: https://1news.co.nz/2026/12/10/hipkins-had-letter-ready-conceding-all-of-opportunitys-bottom-lines/
+  - date: 2026-12-07
+    summary: "Spinoff survey of Māori policy in the talks: ACT may seek a Māori seats referendum in November 2027, NZ First wants a Treaty Completion Commission to replace the Tribunal; Opportunity rules out abolishing the Tribunal and wants the Takutai Moana amendment reversed. TPM is not a party to the talks."
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  - date: 2026-12-02
+    summary: "Iwi Chairs Forum figure Tukoroirangi Morgan urges a Labour-NZ First deal; former TPM leader Te Ururoa Flavell calls it impractical and describes an 'obvious war' between NZ First and TPM. Peters later signals a centre-right government."
+    source: https://thespinoff.co.nz/atea/02-12-2026/could-winston-peters-go-left-again
+  - date: 2026-11-27
+    summary: "Final results: TPM 0.63% party vote, 5 seats, 4 of them overhang in a 130-seat House; Aperahama Edwards holds Te Tai Tokerau by 583 votes after specials."
+    source: https://www.1news.co.nz/2026/11/27/the-special-votes-are-in-whats-changed-since-election-night/
+  - date: 2026-11-25
+    summary: "Chris Bishop warns the overhang tactic TPM pioneered will become 'a race to the bottom'; TPM says ACT is distracting from a 'botched overhang campaign' on the right and that the seats let the Crown meet Te Tiriti obligations."
+    source: https://thespinoff.co.nz/politics/25-11-2026/david-seymour-eyes-a-maori-seats-referendum-as-chris-bishop-warns-of-an-overhang-arms-race
+  - date: 2026-11-24
+    summary: "ACT calls for a referendum to abolish the Māori seats; Waititi says the overhang rule should be fixed instead and Ngarewa-Packer says removal would breach Te Tiriti."
+    source: https://www.1news.co.nz/2026/11/24/act-calls-for-maori-seats-to-go-as-mmp-overhang-fight-heats-up/
+  - date: 2026-11-09
+    summary: "Waititi: 'Te Pati Māori delivered five of the overhang seats' and Hipkins would be PM had Labour and the Greens left all seven Māori seats to TPM; Ngarewa-Packer calls the electorate-vote strategy 'extremely successful'."
+    source: https://www.1news.co.nz/2026/11/09/how-a-greens-maori-seat-win-could-hurt-the-lefts-chances-of-governing/
+  - date: 2026-11-08
+    summary: "Election night: TPM holds five Māori seats but loses Te Tai Tonga to Labour; the Greens' party vote in the Māori electorates rises from about 9% to 36%, helped by TPM's own party-vote advice. Expelled MPs Kapa-Kingi (Te Tai Tokerau Party) and Ferris (independent) both finish fourth."
+    source: https://thespinoff.co.nz/atea/08-11-2026/te-pati-maori-holds-five-maori-seats-despite-turmoil-as-greens-surge
+leader_style: >-
+  Reporting shows a party that uses protest inside and outside the House as a core
+  tool: the haka at the Treaty Principles Bill first reading (14 Nov 2024), which led to
+  21-day suspensions for both co-leaders (Wikipedia, citing Parliament), and the burning
+  of the Takutai Moana bill outside Parliament (1News, 22 Oct 2025), which the Speaker
+  called 'highly arrogant'. Waititi frames negotiations around non-negotiables ('We are
+  going to go into these coalition agreements very clear on what is bottom line for us',
+  Te Ao Māori News 2 Sep 2026) and points to ACT's Treaty Principles Bill deal as proof a
+  small party can extract concessions. Ngarewa-Packer has said the party would show
+  leadership that 'may not be popular' (RNZ 23 Dec 2025) and accuses opponents of double
+  standards. Strategy is built on electorate seats and overhang rather than party vote
+  (Spinoff 17 Aug 2026). The 2025-26 split and the leaders' backing of president Tamihere
+  suggest a leadership that holds tight central control and treats dissent as disloyalty
+  (inferred from The Spinoff 12 May 2026). What it wants to be seen to win is defence of
+  the Māori seats and Te Tiriti; what it fears is losing ground in the Māori electorates
+  to the Greens and Labour (inferred).
+negotiation_notes:
+  must_win:
+    - "A written Te Tiriti entrenchment pathway and binding Tribunal recommendations in any agreement it signs (verified bottom line)"
+    - "No referendum on, or abolition of, the Māori seats (verified position, red line inferred)"
+    - "Visible reversal of 2023-26 Treaty-related laws: Takutai Moana amendment, section 7AA repeal, Regulatory Standards Act (inferred)"
+  could_trade:
+    - "Size and timing of the $220m Mātike Mai Fund (inferred, given Labour's 'not right now')"
+    - "Te Tiriti Commission compliance-order powers, down to a parliamentary commissioner and te tiriti impact statements (inferred)"
+    - "Specific tax design: wealth tax rates or stamp duty, if some wealth or capital taxation is agreed (inferred)"
+    - "Prison abolition by 2040, down to a decarceration programme (inferred)"
+    - "Cabinet roles: could sit outside Cabinet on confidence and supply (inferred; Hipkins called senior roles unlikely)"
+  pressure_points:
+    - "Arithmetic: the left bloc plus Opportunity is 65 of 66, so TPM has no leverage this term unless NZ First moves (context file)"
+    - "Threat to the Māori seats and possible overhang reform, which would remove its route into Parliament (verified, 1News and Spinoff Nov 2026)"
+    - "Competition in the Māori electorates: Greens party vote rose to 36% there and Labour retook Te Tai Tonga and kept Ikaroa-Rāwhiti (verified, Spinoff 8 Nov 2026)"
+    - "Internal unity after the expulsions of Kapa-Kingi and Ferris and the Te Tai Tokerau Party breakaway (verified, Spinoff 12 May 2026)"
+    - "Labour's reluctance to accept a body that overrules Cabinet or to fund Mātike Mai now (verified, Te Ao Māori News 2 Sep 2026)"
+gaps:
+  - "The party's own health, housing, tax, Te Tiriti entrenchment, climate and military neutrality pages failed to load; only the policy index summaries, the mana motuhake, justice and mokopuna pages, and the manifesto climate section (via interest.co.nz) were read."
+  - "No TPM statement since 27 November 2026 on the National-led talks, Opportunity or a post-election opposition arrangement was found; Waatea items from 30 Nov and 4 Dec 2026 were audio only."
+  - "Party-by-party votes for Te Aka Whai Ora disestablishment, Takutai Moana, Regulatory Standards, Fast-track, smokefree repeal, gang patch ban and three strikes were not read on Hansard; these are marked inferred or left out."
+  - "No TPM position found on Paris, the Climate Change Commission, bottom trawling, KiwiSaver, immigration, lobbying or Peters as foreign minister; all are inferred."
+  - "The earlier sheet's 'UNDRIP plan within 100 days' was not found; sources this pass give a 2040 target for a national UNDRIP framework."
+  - "Date of the court ruling reinstating Kapa-Kingi differs between sources (5 Dec 2025 vs March 2026)."
+  - "Whether TPM formally seeks entrenchment of the Māori seats in its 2026 manifesto was not confirmed."
+sources:
+  - https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  - https://thespinoff.co.nz/atea/02-12-2026/could-winston-peters-go-left-again
+  - https://waateanews.com/2026/09/05/te-pati-maori-draws-a-line-in-the-sand-but-what-are-the-real-coalition-bottom-lines/
+  - https://www.maoriparty.org.nz/mana_motuhake
+  - https://www.maoriparty.org.nz/policy
+  - https://www.maoriparty.org.nz/justice
+  - https://www.maoriparty.org.nz/mokopuna_m_ori
+  - https://www.maoriparty.org.nz/permanently_ban_seabed_mining
+  - https://www.teaonews.co.nz/2026/09/02/te-pati-maoris-te-tiriti-entrenchment-plan-how-would-it-work-and-could-it-happen/
+  - https://www.teaonews.co.nz/2026/01/27/election-2026-te-pati-maori-to-campaign-on-abolishing-prisons-labour-dead-set-against-it/
+  - https://thespinoff.co.nz/atea/08-11-2026/te-pati-maori-holds-five-maori-seats-despite-turmoil-as-greens-surge
+  - https://thespinoff.co.nz/politics/27-11-2026/who-won-the-2026-nz-election
+  - https://www.odt.co.nz/news/national/election-2026-final-results-released-f6ydj3qq
+  - https://www.1news.co.nz/2026/11/27/the-special-votes-are-in-whats-changed-since-election-night/
+  - https://thespinoff.co.nz/politics/27-11-2026/a-better-visual-breakdown-of-the-final-2026-election-results
+  - https://www.1news.co.nz/2026/11/09/how-a-greens-maori-seat-win-could-hurt-the-lefts-chances-of-governing/
+  - https://thespinoff.co.nz/atea/23-11-2026/another-long-three-years-five-maori-leaders-on-the-potential-return-of-the-coalition-government
+  - https://www.rnz.co.nz/news/top/582519/te-pati-maori-insists-no-left-bloc-without-it-prepares-to-mobilise-support-again-next-year
+  - https://thespinoff.co.nz/politics/12-05-2026/the-further-unravelling-of-te-pati-maori
+  - https://en.wikipedia.org/wiki/Maori_Party
+  - https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - https://www.rnz.co.nz/news/top/578793/controversial-regulatory-standards-bill-passes-third-reading
+  - https://www.rnz.co.nz/news/top/557101/bill-unbinding-treaty-principles-oranga-tamariki-passes-final-reading
+  - https://www.rnz.co.nz/news/top/523622/maori-wards-bill-passes-third-reading
+  - https://www.rnz.co.nz/news/thehouse/576781/a-question-of-intent-takutai-moana-bill-passes-third-reading
+  - https://www.rnz.co.nz/news/top/510396/bill-to-disestablish-maori-health-authority-passes-third-reading
+  - https://www.1news.co.nz/2025/10/22/speaker-taking-advice-after-tpm-mps-burn-bill-outside-parliament
+  - https://www.rnz.co.nz/news/political/576583/opposition-promises-to-repeal-marine-and-coastal-rights-law-change
+  - https://thespinoff.co.nz/politics/27-08-2026/te-pati-maoris-tax-plan-30k-tax-free-a-new-stamp-duty-and-a-kai-credit
+  - https://thespinoff.co.nz/atea/25-08-2026/where-political-parties-stand-on-te-tiriti-o-waitangi
+  - https://www.1news.co.nz/2026/11/24/act-calls-for-maori-seats-to-go-as-mmp-overhang-fight-heats-up/
+  - https://thespinoff.co.nz/politics/25-11-2026/david-seymour-eyes-a-maori-seats-referendum-as-chris-bishop-warns-of-an-overhang-arms-race
+  - https://1news.co.nz/2026/12/10/hipkins-had-letter-ready-conceding-all-of-opportunitys-bottom-lines/
+  - https://waateanews.com/2026/12/04/rawiri-waititi-co-leader-of-te-pati-maori-39/
+  - https://waateanews.com/2026/11/30/john-tamihere-president-of-te-pati-maori-54/
+  - https://waateanews.com/2026/08/19/coalition-chess-heats-up-as-hipkins-draws-lines-around-te-pati-maori/
+  - https://waateanews.com/2026/08/30/te-tiriti-as-the-bottom-line-john-tamihere-on-te-pati-maoris-push-to-reshape-the-crown-maori-relationship/
+  - https://www.interest.co.nz/sites/default/files/2026-11/Climate.pdf
+  - https://www.national.org.nz/news/260826-simeonbrown
+  - https://thespinoff.co.nz/politics/17-08-2026/te-pati-maoris-election-pitch-candidate-vote-only
