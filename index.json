@@ -1,6 +1,22 @@
 {
  "batches": [
   {
+   "id": "49729895873",
+   "request": "mmxppqh6y-acb0c27a",
+   "event": "workflow_dispatch",
+   "scenario": "NZ coalition talks, December 2026",
+   "model": "claude-sonnet-5-5",
+   "effort": "high",
+   "runs": 10,
+   "started": "2026-12-16T05:52:01Z",
+   "seconds": 812,
+   "cost_usd": 8.4334,
+   "outcomes": {
+    "National + ACT + NZ First (support: Opportunity (TOP))": 10
+   },
+   "errors": 0
+  },
+  {
    "id": "49723929739",
    "request": "",
    "event": "push",

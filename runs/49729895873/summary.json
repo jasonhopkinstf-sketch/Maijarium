@@ -1,0 +1,123 @@
+{
+ "scenario": "nz-coalition-2026",
+ "brain": "claude-sonnet-5-5",
+ "runs": 10,
+ "outcomes": {
+  "National + ACT + NZ First (support: Opportunity (TOP))": 10
+ },
+ "roles": {
+  "national": {
+   "in government": 10
+  },
+  "labour": {
+   "opposition": 10
+  },
+  "greens": {
+   "opposition": 10
+  },
+  "act": {
+   "in government": 10
+  },
+  "nz-first": {
+   "in government": 10
+  },
+  "top": {
+   "support deal": 10
+  },
+  "te-pati-maori": {
+   "opposition": 10
+  }
+ },
+ "terms": {
+  "new_taxes": {
+   "none": 10
+  },
+  "paris_agreement": {
+   "stay": 10
+  },
+  "climate_commission": {
+   "keep_independent": 10
+  },
+  "bottom_trawling": {
+   "phased_with_review": 10
+  },
+  "waitangi_tribunal": {
+   "leave_alone": 9,
+   "limit": 1
+  },
+  "treaty_constitution": {
+   "review_clauses": 10
+  },
+  "maori_seats": {
+   "status_quo": 10
+  },
+  "competition": {
+   "stronger_powers": 10
+  },
+  "lobbying_donations": {
+   "caps_and_register": 10
+  },
+  "health_plan": {
+   "cross_party_10yr": 10
+  },
+  "kiwisaver": {
+   "employer_6pct": 6,
+   "status_quo": 4
+  },
+  "immigration": {
+   "tighter": 9,
+   "hard_cap": 1
+  },
+  "fiscal": {
+   "moderate_restraint": 10
+  },
+  "law_and_order": {
+   "tougher": 6,
+   "status_quo": 4
+  },
+  "regulatory_standards": {
+   "keep": 10
+  },
+  "foreign_minister": {
+   "someone_else": 10
+  },
+  "deal_structure": {
+   "bilateral": 8,
+   "joint_agreement": 2
+  }
+ },
+ "gave_up": {
+  "act": {
+   "climate_commission": 10,
+   "lobbying_donations": 10,
+   "waitangi_tribunal": 9,
+   "kiwisaver": 6,
+   "immigration": 1
+  },
+  "nz-first": {
+   "bottom_trawling": 10,
+   "lobbying_donations": 10,
+   "foreign_minister": 10,
+   "waitangi_tribunal": 9,
+   "law_and_order": 4,
+   "kiwisaver": 4
+  },
+  "top": {
+   "law_and_order": 6,
+   "waitangi_tribunal": 1,
+   "immigration": 1
+  },
+  "national": {
+   "kiwisaver": 4,
+   "immigration": 1
+  }
+ },
+ "avg_score_when_signed": {
+  "national": 30.8,
+  "act": 4.8,
+  "nz-first": -7.9,
+  "top": 36.5
+ },
+ "avg_rounds": 4.2,
+ "errors": 0
+}
