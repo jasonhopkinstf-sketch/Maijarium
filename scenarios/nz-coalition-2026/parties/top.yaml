@@ -1,0 +1,435 @@
+id: top
+name: The Opportunity Party
+short: Opportunity (TOP)
+as_of: 2026-12-16
+seats: 7
+party_vote_pct: 6.06
+bloc: centre
+leaders:
+  - name: Qiulae Wong
+    role: Leader (since 16 November 2025); former sustainability consultant, including at KPMG [verified https://en.wikipedia.org/wiki/The_Opportunity_Party ; https://www.odt.co.nz/news/national/who-are-the-new-mps-a1hr7ecu]
+  - name: Daniel Eb
+    role: Deputy leader (since March 2026) [verified https://en.wikipedia.org/wiki/The_Opportunity_Party]
+  - name: Iain Lees-Galloway
+    role: Chief of staff (not an MP); attended the first Luxon meeting on 9 November [verified https://1news.co.nz/2026/11/10/opportunitys-wong-meets-luxon-and-hipkins-what-we-know-so-far/]
+identity: >-
+  A self-described radical-centre, evidence-based party founded in 2016 by Gareth Morgan, which
+  won no seats in 2017 (2.4%), 2020 (1.5%) or 2023 (2.2%). In 2026 it won 6.06% of the party
+  vote and 7 list seats, its first time in Parliament, and its 7 seats decide whether National,
+  ACT and NZ First (65) can govern. Its MPs are Qiulae Wong, Daniel Eb, Jessica Hammond, Kayla
+  Kingdon-Bebb, Eden Skipper, Jodie Kuntzsch and Sarah Lucas (list order not found); its support
+  was concentrated in left-leaning Wellington electorates and two-thirds of its supporters are
+  reported to want it to go left.
+values:
+  - "Left-right politics is failing New Zealand: judge policy on evidence, work with either side"
+  - Long-term, cross-party plans (10-year plans for health and education) over budget-by-budget politics
+  - Tax the land, not work (Tax Reset), with a universal citizen's income
+  - Clean up politics: limit money and lobbying in government
+  - Protect nature and climate commitments (oceans, Paris, the Climate Change Commission)
+  - Honour Te Tiriti; the Treaty relationship is "fundamental" to any agreement
+policies:
+  - area: economy_tax
+    position: "Tax Reset: land value tax of 1.75% a year on residential and commercial land and 0.5% on rural land, with deferrals for retirees and farmers in bad seasons; income tax cut to three rates of 28%, 34% and 39%; said to raise about $4bn a year net and cut house prices 10-15%; phased in over a decade."
+    importance: 2
+    flexibility: Explicitly not a bottom line; Wong said tax reform was never expected overnight and the full policy suite is open for negotiation.
+    status: verified
+    source: https://www.opportunity.org.nz/tax-reset
+  - area: economy_tax
+    position: "Citizen's income of up to $370 a week ($19,400 a year) for almost all adults 18+, replacing most benefits and tax credits; superannuitants topped up to current NZ Super rates; introduced to age cohorts starting with the young."
+    importance: 2
+    flexibility: Not a bottom line (1News, 29 Sep 2026).
+    status: verified
+    source: https://www.opportunity.org.nz/tax-reset
+  - area: economy_tax
+    position: "KiwiSaver 2.0: make KiwiSaver compulsory, with employee and employer contributions each rising over time to 6%."
+    importance: 2
+    flexibility: none stated; not a bottom line.
+    status: verified
+    source: https://www.opportunity.org.nz/tax-reset
+  - area: economy_tax
+    position: "Bottom line 1 (costs): give the Commerce Commission 'the independence and tools it needs to take on excessive market power', including power to seek break-up of duopolies through the High Court; $20m a year more for the Commission and a $5m a year Consumer Advocacy Fund; open to structural separation of banking, supermarkets and electricity generation on expert analysis and court supervision."
+    importance: 5
+    flexibility: The bottom line is stronger powers and funding; forced break-ups are framed as a case-by-case court decision, not an up-front demand.
+    status: verified
+    source: https://www.opportunity.org.nz/breakthrough-economy
+  - area: economy_tax
+    position: "Breakthrough Economy: lift R&D to at least 2% of GDP; $600m a year technology adoption tax credit; $125m a year to restore core science funding; about $1.33bn a year of new operating spending in total, funded from the Tax Reset."
+    importance: 2
+    flexibility: Page also suggests funding through future budgets.
+    status: verified
+    source: https://www.opportunity.org.nz/breakthrough-economy
+  - area: democracy_integrity
+    position: "Bottom line 2: $30,000 cap on donations per donor (page says per election; FAQ says per three-year cycle); ban company and trust donations; disclose donations over $1,000; mandatory public lobbying register; one-year cooling-off period for ministers; statutory lobbyist code with fines and deregistration; independent anti-corruption body (about $40m a year); about $52m a year in total."
+    importance: 5
+    flexibility: Bottom line as announced 29 Sep; no stated flexibility on the cap amount.
+    status: verified
+    source: https://www.opportunity.org.nz/clean_up_politics
+  - area: health
+    position: "Bottom line 3: a cross-party 10-year health plan with 'clear commitments on funding, workforce and infrastructure'; the policy page aims to lift health funding from 7.4% to 9% of GDP over the decade, raise the primary care share, restore school lunches and a smokefree pathway."
+    importance: 5
+    flexibility: The bottom line is the plan itself; the 9% of GDP figure is a goal for the plan, not stated as the bottom line.
+    status: verified
+    source: https://www.opportunity.org.nz/healthy_people
+  - area: climate_environment
+    position: "Bottom line 4: begin phasing out bottom trawling 'immediately', ending it first in heavily damaged inshore areas, with transition support for affected workers; also 30% of ocean territory in marine reserves by 2035 and opposition to all seabed mining."
+    importance: 5
+    flexibility: No end date is stated on the party page; Wong said the bottom lines must be 'achievable and realistic in the next three years', so the test is that the phase-out starts this term (inferred).
+    status: verified
+    source: https://www.1news.co.nz/2026/09/29/opportunity-outlines-its-five-bottom-lines/
+  - area: climate_environment
+    position: "Bottom line 5: recommit to the Paris Agreement and protect the Climate Change Commission's independence; 'We will not support a government that walks away from our international obligations.'"
+    importance: 5
+    flexibility: none stated
+    status: verified
+    source: https://www.1news.co.nz/2026/09/29/opportunity-outlines-its-five-bottom-lines/
+  - area: climate_environment
+    position: "Climate Action: implement the Climate Change Commission's advice on 2050 targets; restore the integrity of the NDC; $1bn fund from ETS revenue to move industry off coal and gas; $5bn Climate Resilience Fund including $500m for nature-based solutions; cap-and-trade approach for farm methane and nitrous oxide."
+    importance: 3
+    flexibility: none stated
+    status: verified
+    source: https://www.opportunity.org.nz/climate_action
+  - area: housing
+    position: "Affordable Housing: replace more than 1,000 planning zones with 10 national zones; national pre-approval for proven prefab and modular methods; refund GST to councils on new builds meeting strong environmental standards; low-cost government finance for councils, community housing providers and iwi; extend Warmer Kiwi Homes to rentals; let developers defer land value tax for up to two years."
+    importance: 2
+    flexibility: No targets or dollar figures on the page.
+    status: verified
+    source: https://www.opportunity.org.nz/affordable_housing
+  - area: education
+    position: "Future-fit Education: a 10-year cross-party education plan; an Independent Curriculum and Assessment Council so politicians do not set curriculum; restore the Independent Teaching Council; teacher pay and workload handled inside the 10-year plan; expand te reo Māori learning."
+    importance: 2
+    flexibility: Takes no position on the 2028 qualification changes; says an independent council should decide.
+    status: verified
+    source: https://www.opportunity.org.nz/future_fit_education
+  - area: treaty_maori
+    position: "Honouring Te Tiriti: honour existing settlements and finish historical claims; restore customary marine title settings that applied before the 2025 changes; strengthen Treaty analysis in lawmaking; a deliberative national conversation on Te Tiriti's constitutional place with Māori as Treaty partner; opposed the Treaty Principles Bill."
+    importance: 4
+    flexibility: Not one of the five bottom lines; its release said Te Tiriti partnership 'is an approach we will bring to the negotiation table', which ODT read as room to move.
+    status: verified
+    source: https://www.opportunity.org.nz/honouring_te_tiriti
+  - area: treaty_maori
+    position: "Waitangi Tribunal: Wong ruled out supporting its abolition and called the abolition policies the 'most egregious'; says the 'treaty relationship is fundamental' to any agreement."
+    importance: 4
+    flexibility: Not formally a bottom line (corrects the earlier sheet); position on limiting the Tribunal's contemporary jurisdiction not stated.
+    status: verified
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  - area: treaty_maori
+    position: "Māori seats: opposes scrapping them; whether it would agree to a referendum on them is not stated."
+    importance: 3
+    flexibility: Referendum position open (Spinoff, 7 Dec).
+    status: verified
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  - area: law_order
+    position: "Smart on Crime: early voluntary support from a child's first Oranga Tamariki report of concern; grow specialist courts (Young Adult List, Te Pae Oranga, AOD Treatment Court); finish the specialist sexual violence court rollout; post-release training and mentoring; regulate recreational cannabis to undercut organised crime."
+    importance: 2
+    flexibility: Page says nothing on three strikes, sentencing, gangs or prison numbers.
+    status: verified
+    source: https://www.opportunity.org.nz/smart_on_crime
+  - area: democracy_integrity
+    position: "Regulatory Standards: its 2025 submission asked Parliament to 'Withdraw this Bill', arguing it narrows the purpose of regulation and creates near-limitless compensation liability."
+    importance: 2
+    flexibility: No 2026 statement found on repealing the Act now that it is law.
+    status: verified
+    source: https://www.opportunity.org.nz/regulatory_standards_bill_submission_of_the_opportunities_party
+  - area: spending
+    position: "Public service: wants a smaller public service but through 'carefully planned changes' rather than 'arbitrary' cuts."
+    importance: 2
+    flexibility: none stated
+    status: unverified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - area: foreign_defence
+    position: "Winston Peters cannot be foreign minister in a government it supports; Wong called his position 'untenable' after his attack on Green MP Lawrence Xu-Nan: 'We wouldn't want to be part of a government where he is still in that role.' A spokesperson confirmed on or after 10 December it remains a bottom line."
+    importance: 5
+    flexibility: Aimed at Peters holding Foreign Affairs, not at NZ First being in government; Peters in another portfolio has not been ruled out (inferred).
+    status: verified
+    source: https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  - area: foreign_defence
+    position: "No published foreign or defence policy platform (no stated view on AUKUS Pillar II or defence spending targets)."
+    importance: 1
+    flexibility: Open by default (inferred).
+    status: verified
+    source: https://www.lowyinstitute.org/the-interpreter/the-power-broker-in-new-zealand-s-election-has-no-foreign-policy
+  - area: other
+    position: "Supported the under-16 social media ban bill going to select committee (party statement 26 Aug 2026), which ACT and NZ First opposed."
+    importance: 1
+    flexibility: none stated
+    status: unverified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+issue_stances:
+  new_taxes:
+    preferred: land_value_tax
+    acceptable: [land_value_tax, none]
+    importance: 2
+    red_line: false
+    note: Land value tax is its flagship but was left out of the bottom lines, so a deal with no new taxes is acceptable (verified).
+    status: verified
+    source: https://www.1news.co.nz/2026/09/29/no-land-tax-or-citizens-income-in-opportunitys-bottom-lines/
+  paris_agreement:
+    preferred: stay
+    acceptable: [stay]
+    importance: 5
+    red_line: true
+    note: Recommitting to Paris is bottom line 5; "We will not support a government that walks away from our international obligations" (verified).
+    status: verified
+    source: https://www.1news.co.nz/2026/09/29/opportunity-outlines-its-five-bottom-lines/
+  climate_commission:
+    preferred: keep_independent
+    acceptable: [keep_independent]
+    importance: 5
+    red_line: true
+    note: Protecting the Commission's independence is part of bottom line 5; ODT calls it non-negotiable (verified).
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  bottom_trawling:
+    preferred: phase_out_now
+    acceptable: [phase_out_now, phased_with_review]
+    importance: 5
+    red_line: true
+    note: Bottom line 4 requires the phase-out to begin now, starting with damaged inshore areas (verified); a slower phase-out with a review is acceptable only if some of it starts this term, and no_ban is out (inferred).
+    status: verified
+    source: https://www.1news.co.nz/2026/09/29/opportunity-outlines-its-five-bottom-lines/
+  waitangi_tribunal:
+    preferred: leave_alone
+    acceptable: [leave_alone]
+    importance: 4
+    red_line: false
+    note: Wong ruled out supporting abolition (verified); not one of the five bottom lines, and no stated view on limiting contemporary jurisdiction or binding powers (inferred that limit would be very hard).
+    status: verified
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  treaty_constitution:
+    preferred: status_quo
+    acceptable: [status_quo, review_clauses]
+    importance: 4
+    red_line: false
+    note: Wants legislation to give proper effect to Treaty obligations and a deliberative constitutional conversation, opposed the Treaty Principles Bill, and has not said how it would vote on the pending Treaty-clause bills (verified); removal of clauses is outside its position (inferred).
+    status: inferred
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  maori_seats:
+    preferred: status_quo
+    acceptable: [status_quo]
+    importance: 3
+    red_line: false
+    note: Opposes scrapping the seats; whether it would accept a referendum is "another question" (verified).
+    status: verified
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  competition:
+    preferred: stronger_powers
+    acceptable: [stronger_powers, structural_separation]
+    importance: 5
+    red_line: true
+    note: Bottom line 1 is Commerce Commission independence and tools; the policy lets the Commission seek break-ups through the High Court case by case (verified).
+    status: verified
+    source: https://www.opportunity.org.nz/breakthrough-economy
+  lobbying_donations:
+    preferred: caps_and_register
+    acceptable: [caps_and_register]
+    importance: 5
+    red_line: true
+    note: Bottom line 2, $30,000 donation cap, lobbying register, cooling-off period, code of conduct (verified).
+    status: verified
+    source: https://www.1news.co.nz/2026/09/29/opportunity-outlines-its-five-bottom-lines/
+  health_plan:
+    preferred: cross_party_10yr
+    acceptable: [cross_party_10yr]
+    importance: 5
+    red_line: true
+    note: Bottom line 3, a cross-party 10-year plan with funding, workforce and infrastructure commitments (verified).
+    status: verified
+    source: https://www.1news.co.nz/2026/09/29/opportunity-outlines-its-five-bottom-lines/
+  kiwisaver:
+    preferred: compulsory_higher
+    acceptable: [compulsory_higher, employer_6pct, status_quo]
+    importance: 2
+    red_line: false
+    note: Policy is compulsory KiwiSaver with employee and employer rates each rising to 6% (verified); not a bottom line, so lesser options are acceptable (inferred).
+    status: verified
+    source: https://www.opportunity.org.nz/tax-reset
+  immigration:
+    preferred: status_quo
+    acceptable: [status_quo, tighter, more_open]
+    importance: 1
+    red_line: false
+    note: No immigration policy found on its platform pages; a hard cap is likely unwelcome to a party courting talent and returning Kiwis (inferred).
+    status: inferred
+    source: null
+  fiscal:
+    preferred: more_spending
+    acceptable: [more_spending, moderate_restraint]
+    importance: 3
+    red_line: false
+    note: Its programme adds spending funded by the land value tax, and it opposes "arbitrary" public sector cuts (unverified, ODT); deep cuts would clash with the health plan bottom line (inferred).
+    status: inferred
+    source: https://www.opportunity.org.nz/breakthrough-economy
+  law_and_order:
+    preferred: decarcerate
+    acceptable: [decarcerate, status_quo]
+    importance: 2
+    red_line: false
+    note: Prevention, specialist courts, rehabilitation and cannabis regulation to cut youth incarceration (verified); silent on three strikes and gangs, and not a bottom line (inferred).
+    status: inferred
+    source: https://www.opportunity.org.nz/smart_on_crime
+  regulatory_standards:
+    preferred: repeal
+    acceptable: [repeal, keep]
+    importance: 2
+    red_line: false
+    note: Asked for the Bill to be withdrawn in 2025 (verified) but also warned that repeal of a contested law adds cost and uncertainty; no 2026 repeal demand found (inferred low priority).
+    status: inferred
+    source: https://www.opportunity.org.nz/regulatory_standards_bill_submission_of_the_opportunities_party
+  foreign_minister:
+    preferred: someone_else
+    acceptable: [someone_else]
+    importance: 5
+    red_line: true
+    note: Will not be part of a government with Peters as foreign minister; spokesperson reconfirmed it as a bottom line in December (verified).
+    status: verified
+    source: https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  deal_structure:
+    preferred: bilateral
+    acceptable: [bilateral, joint_agreement]
+    importance: 2
+    red_line: false
+    note: Wong says "there are options on the table for various arrangements" and is negotiating National-first, which fits a separate bilateral deal (inferred); no stated position on a single joint agreement.
+    status: inferred
+    source: https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/
+red_lines:
+  - text: "Costs: give the Commerce Commission the independence and tools it needs to take on excessive market power."
+    status: verified
+    source: https://www.1news.co.nz/2026/09/29/opportunity-outlines-its-five-bottom-lines/
+  - text: "Clean up politics: real reform of lobbying and donations ($30,000 donation cap, lobbying register, cooling-off periods for departing politicians, mandatory code of conduct)."
+    status: verified
+    source: https://www.1news.co.nz/2026/09/29/opportunity-outlines-its-five-bottom-lines/
+  - text: "Health: a cross-party 10-year plan with clear commitments on funding, workforce and infrastructure."
+    status: verified
+    source: https://www.1news.co.nz/2026/09/29/opportunity-outlines-its-five-bottom-lines/
+  - text: "Oceans: the next government must begin phasing out bottom trawling immediately."
+    status: verified
+    source: https://www.1news.co.nz/2026/09/29/opportunity-outlines-its-five-bottom-lines/
+  - text: "Climate: recommit to the Paris Agreement and protect the Climate Change Commission's independence."
+    status: verified
+    source: https://www.1news.co.nz/2026/09/29/opportunity-outlines-its-five-bottom-lines/
+  - text: "Winston Peters cannot be foreign minister in a government Opportunity is part of or supports; reconfirmed as a bottom line by a spokesperson in December."
+    status: verified
+    source: https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  - text: "The five bottom lines are 'the minimum standard'; if they are not met, Opportunity keeps all options open, including abstaining or a second election."
+    status: verified
+    source: https://www.1news.co.nz/2026/12/03/opportunitys-options-decoded-from-coalition-to-the-cross-benches/
+voting_record: []
+coalition_stance:
+  prefers: []
+  open_to: [national, labour, act, nz-first]
+  rules_out: []
+  arrangements: [coalition, confidence_and_supply, abstain]
+  wants:
+    - All five bottom lines in the agreement
+    - Someone other than Winston Peters as foreign minister
+    - Ministerial roles not ruled in or out ("All of these things are matters for negotiations", Wong, 16 Dec)
+  note: >-
+    Studiously neutral before the election; committed to talk first to the party with the most
+    seats (National), then Labour if talks failed. Talks so far are bilateral with National; Wong
+    has spoken to Seymour by phone and plans to meet him this week, but had not spoken to NZ First
+    as of 16 December (verified, 1News). It rules out no party, but the Peters foreign minister
+    line and its trawling and Paris bottom lines collide with NZ First, and Peters ruled out
+    working with it in the campaign, calling it the "Opportunist Party" and "pinko communists"
+    (verified, 1News). Labour said it would accept all five bottom lines, but the left plus
+    Opportunity is 65, one short (verified, Spinoff). Commentators (Audrey Young; Shaw and
+    Timperley) suggest a looser arrangement outside cabinet is safer for its brand (verified).
+recent_news:
+  - date: 2026-12-16
+    summary: Wong confirms she has still not talked to NZ First, will not commit to a deal by Christmas ("we also can't rush it"), and says ministerial roles and the form of arrangement are matters for negotiation; Seymour told her "this not-talking needs to end" and they plan to meet this week.
+    source: https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/
+  - date: 2026-12-14
+    summary: Wong recapped the week with Luxon by phone and spoke with Seymour for the first time; Luxon confirms separate agreements with each of ACT, NZ First and Opportunity, with the parties possibly coming together "at the end"; talks could run over Christmas.
+    source: https://www.farmersweekly.co.nz/politics/national-pursues-separate-deals-in-coalition-talks/
+  - date: 2026-12-13
+    summary: Weekend talks with Luxon and Seymour; NZ First's Shane Jones told RNZ a trawling ban would cause "billions and billions of dollars of damage" and unravel the Treaty fisheries settlement.
+    source: https://www.1news.co.nz/2026/12/13/opportunity-in-weekend-talks-with-luxon-and-seymour/
+  - date: 2026-12-11
+    summary: Opportunity spokesperson confirms the Peters foreign minister rule-out remains a bottom line after Eb declined to recommit; Taxpayers' Union-Curia poll has Opportunity at 5.3% (down 0.8); Hipkins reveals an unsent letter accepting all five bottom lines.
+    source: https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  - date: 2026-12-11
+    summary: Wong says "we've only had two weeks really to try and get to know National"; Peters and Wong have not met, and Luxon and Peters reportedly met for eight minutes.
+    source: https://www.interest.co.nz/public-policy/141481/tortoise-talks-luxon-rejects-claims-slowdown-next-government-may-hinge-whether
+  - date: 2026-12-10
+    summary: Wong says several meetings with National that week covered "a range of issues including some difficult ones" and describes "constructive engagement".
+    source: https://www.odt.co.nz/news/national/opportunity-and-national-building-good-relationship-mx0tobi1
+  - date: 2026-12-07
+    summary: Spinoff (Atea) reports Wong has ruled out supporting abolition of the Waitangi Tribunal and says the Treaty relationship is fundamental to any agreement, though Te Tiriti is not one of the five bottom lines.
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  - date: 2026-12-02
+    summary: Peters is reported irritated at being put on a par with Wong and to be "freezing out" Opportunity, as he did the Greens in 2017.
+    source: https://thespinoff.co.nz/politics/02-12-2026/the-owl-the-pussycat-and-winston-peters-negotiation-playbook
+leader_style: >-
+  Reporting presents Wong as a business-world newcomer (sustainability consultant, KPMG) leading a
+  novice party, who bonded with Luxon over private-sector backgrounds and sustainability (1News,
+  10 Nov). She is procedural and patient: she kept her promise to talk to the largest party first,
+  refuses to give a deadline ("we also can't rush it"), and frames choices around the party's
+  survival ("We want to be here for many elections to come", Newsroom via The Spinoff, 30 Nov).
+  She dropped the flagship tax ideas from the bottom lines as unachievable in one term but holds
+  the Peters line firmly. Commentators see her main fear as losing the brand inside a right-leaning
+  government her voters did not expect (Shaw and Timperley, The Conversation via Massey, 2 Dec;
+  Espiner via 1News, 3 Dec) (inferred from reporting).
+negotiation_notes:
+  must_win:
+    - The five bottom lines in writing, at least as starts within this term (trawling phase-out begun, Paris and Commission kept, health plan, Commerce Commission powers, donation cap and lobbying register)
+    - Peters not foreign minister
+    - No abolition of the Waitangi Tribunal (Wong ruled out supporting it)
+  could_trade:
+    - Land value tax and citizen's income (explicitly not bottom lines)
+    - KiwiSaver compulsion and contribution rates
+    - Cabinet seats; a looser confidence and supply or abstention deal is openly on the table
+    - Speed and end date of the trawling phase-out, if it begins in inshore areas this term (inferred)
+    - Exact donation cap figure and timetable for the 10-year plans (inferred)
+  pressure_points:
+    - Christmas and the 14 January deadline for Parliament to sit, and ACT's push for signed deals this weekend
+    - Polling at 5.3% (Curia, 10 Dec), close to the threshold, makes a second election risky for it
+    - Two-thirds of its voters lean left; a deal with NZ First and ACT risks its base
+    - Labour's public offer to accept all five bottom lines, though the left is one seat short
+    - Inexperience of seven first-term MPs; partners could blame it if talks stall
+gaps:
+  - No parliamentary voting record exists; Opportunity had no MPs in 2023-26, so voting_record is empty. Its 2025 submissions against the Treaty Principles Bill and Regulatory Standards Bill are positions, not votes.
+  - List order of the seven MPs and their backgrounds (other than Wong) not found.
+  - Newsroom (Jonathan Milne) reported that several of the five bottom lines differ from the versions Opportunity will negotiate on; chief of staff Lees-Galloway said to treat the original announcement as the official position. The Newsroom article itself was not found.
+  - Party's own "Our Bottom Lines for 2026" page (11 Oct 2026) is listed on its news page but its URL did not resolve; wording here is from 1News.
+  - No stated position on immigration, three strikes, gangs, Regulatory Standards Act repeal after it passed, the pending Treaty-clause bills, a Māori seats referendum, or a single joint coalition agreement.
+  - No Opportunity press releases from November or December 2026 found on its site; December positions come from news reports.
+  - Exact date of Wong's original Peters foreign minister statement not confirmed (Lowy, 3 Nov, places it before the election, after Peters' attack on Green MP Lawrence Xu-Nan).
+  - B Lab NZ in Wong's background (earlier sheet) not checked.
+sources:
+  - https://www.opportunity.org.nz/platform
+  - https://www.opportunity.org.nz/tax-reset
+  - https://www.opportunity.org.nz/clean_up_politics
+  - https://www.opportunity.org.nz/healthy-oceans
+  - https://www.opportunity.org.nz/breakthrough-economy
+  - https://www.opportunity.org.nz/climate_action
+  - https://www.opportunity.org.nz/healthy_people
+  - https://www.opportunity.org.nz/affordable_housing
+  - https://www.opportunity.org.nz/future_fit_education
+  - https://www.opportunity.org.nz/honouring_te_tiriti
+  - https://www.opportunity.org.nz/smart_on_crime
+  - https://www.opportunity.org.nz/regulatory_standards_bill_submission_of_the_opportunities_party
+  - https://www.opportunity.org.nz/statements
+  - https://www.opportunity.org.nz/news
+  - https://en.wikipedia.org/wiki/The_Opportunity_Party
+  - https://www.1news.co.nz/2026/09/29/opportunity-outlines-its-five-bottom-lines/
+  - https://www.1news.co.nz/2026/09/29/no-land-tax-or-citizens-income-in-opportunitys-bottom-lines/
+  - https://1news.co.nz/2026/11/10/opportunitys-wong-meets-luxon-and-hipkins-what-we-know-so-far/
+  - https://www.1news.co.nz/2026/11/27/the-special-votes-are-in-whats-changed-since-election-night/
+  - https://www.1news.co.nz/2026/11/28/analysis-luxon-folds-on-opportunity-but-will-peters/
+  - https://www.1news.co.nz/2026/12/03/opportunitys-options-decoded-from-coalition-to-the-cross-benches/
+  - https://www.1news.co.nz/2026/12/10/difficult-issues-raised-as-opportunity-holds-meetings-with-national/
+  - https://www.1news.co.nz/2026/12/13/opportunity-in-weekend-talks-with-luxon-and-seymour/
+  - https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/
+  - https://www.odt.co.nz/news/national/who-are-the-new-mps-a1hr7ecu
+  - https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - https://www.odt.co.nz/news/national/opportunity-and-national-building-good-relationship-mx0tobi1
+  - https://thespinoff.co.nz/politics/24-11-2026/a-simple-10-step-guide-to-opportunity-going-into-coalition-with-the-right
+  - https://thespinoff.co.nz/politics/30-11-2026/kingmaker-or-spoiler-all-eyes-on-opportunity
+  - https://thespinoff.co.nz/politics/02-12-2026/the-owl-the-pussycat-and-winston-peters-negotiation-playbook
+  - https://thespinoff.co.nz/atea/24-08-2026/where-political-parties-stand-on-te-tiriti-o-waitangi
+  - https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  - https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  - https://thespinoff.co.nz/politics/11-12-2026/chris-hipkins-on-the-letter-to-qiulae-wong-that-he-never-sent
+  - https://www.interest.co.nz/public-policy/141481/tortoise-talks-luxon-rejects-claims-slowdown-next-government-may-hinge-whether
+  - https://www.farmersweekly.co.nz/politics/national-pursues-separate-deals-in-coalition-talks/
+  - https://www.massey.ac.nz/about/news/balance-of-power-why-qiulae-wongs-golden-opportunity-also-carries-real-risk/
+  - https://www.lowyinstitute.org/the-interpreter/the-power-broker-in-new-zealand-s-election-has-no-foreign-policy

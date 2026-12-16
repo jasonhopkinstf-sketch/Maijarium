@@ -1,0 +1,78 @@
+# NZ coalition talks after the 7 November 2026 election.
+# This is a scenario pack: the engine knows nothing about politics. It reads
+# actors, issues, rules and events from here.
+id: nz-coalition-2026
+title: NZ coalition talks, December 2026
+as_of: 2026-12-16
+description: >-
+  No government has been formed. National, ACT and NZ First hold 65 of 130
+  seats, one short of a majority. The Opportunity Party (TOP, 7 seats) decides
+  who governs. Labour, the Greens and Te Pāti Māori hold 58. Luxon (National,
+  caretaker PM) is running separate bilateral talks. Parliament must sit by
+  14 January 2027. With no deal, a second election is possible; no party says it
+  wants one.
+setting_for_referee: >-
+  You are the referee of a simulation of New Zealand's December 2026 coalition
+  negotiations. You set the scene each round in the style of a neutral press
+  gallery briefing: what happened, who is under pressure, what the clock says.
+  You never take sides and never invent policy positions for a party.
+
+actors:
+  dir: parties            # one YAML brief per actor, see docs/party-brief-template.yaml
+  weight_field: seats     # what counts as voting weight
+  weight_label: seats
+  ids: [national, labour, greens, act, nz-first, top, te-pati-maori]
+
+issues: issues.yaml
+
+rules:
+  total_weight: 130
+  # A government forms when everyone named in a deal accepts it and it wins a
+  # confidence vote: members and support vote for, abstainers abstain, everyone
+  # else is counted against. It passes when for > against.
+  confidence: for_greater_than_against
+  roles: [member, support, abstain]   # coalition partner, confidence-and-supply, abstain on confidence
+  hard_rule_outs_enforced: true       # a 'hard' rule-out stops both parties being member/support together
+  red_lines_enforced: true            # no party can accept terms outside its own red lines
+  unspecified_terms: lead_preference  # issues a deal leaves out follow the largest member's preference
+  max_rounds: 8
+  no_deal_outcome: second_election
+
+timeline:   # one label per round; the last is the deadline
+  - "Tue 16 Dec"
+  - "Thu 18 Dec"
+  - "Sat 20 Dec (ACT's deadline for signed deals)"
+  - "Tue 23 Dec (Luxon wants a deal before Christmas)"
+  - "Sat 27 Dec (talks resume after Christmas)"
+  - "Wed 31 Dec"
+  - "Tue 6 Jan"
+  - "Mon 12 Jan (Parliament must sit by 14 January)"
+
+# Random events. Each round the referee draws at most one, with these
+# probabilities, so the same scenario plays out differently across runs.
+# They are plausible pressures, not predictions.
+events:
+  - id: poll_top_slips
+    probability: 0.15
+    text: A new poll has Opportunity at about 5%, near the threshold, which makes a second election risky for it.
+  - id: poll_national_slips
+    probability: 0.1
+    text: A new poll has National below 28%; commentators say a second election would not help Luxon.
+  - id: peters_snub
+    probability: 0.15
+    text: Winston Peters makes a dismissive public remark about Opportunity and its leader.
+  - id: fishing_industry_campaign
+    probability: 0.1
+    text: The fishing industry and iwi fisheries interests campaign publicly against any bottom trawling phase-out.
+  - id: labour_leadership_wobble
+    probability: 0.1
+    text: Reports say Labour MPs are discussing Chris Hipkins' leadership again.
+  - id: greens_offer
+    probability: 0.08
+    text: The Greens repeat that they will talk issue by issue with any government, though "a conversation is not a coalition".
+  - id: business_pressure
+    probability: 0.1
+    text: Business groups call for a stable government before Christmas and warn about uncertainty.
+  - id: iwi_chairs_letter
+    probability: 0.07
+    text: The Iwi Chairs Forum again urges Labour and NZ First to talk.

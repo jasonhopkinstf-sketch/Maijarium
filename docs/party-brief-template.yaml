@@ -1,0 +1,77 @@
+# Party brief template. Every party in scenarios/nz-coalition-2026/parties/ uses
+# exactly these keys, in this order, so no party is described more richly or
+# more harshly than another.
+#
+# Status on every claim:
+#   verified   - read on a page this pass and the URL is given
+#   unverified - believed true but not checked against a page this pass
+#   inferred   - a reading of reporting, not a stated position
+# Leader style is always characterisation from reporting, never fact.
+
+id: example            # file name without .yaml
+name: Full party name
+short: Short name used in reports
+as_of: 2026-12-16
+seats: 0               # final 2026 result
+party_vote_pct: 0.0    # null if not found
+bloc: left | right | centre
+leaders:
+  - name: ""
+    role: ""
+identity: >-
+  Two or three plain sentences: who they are, who votes for them, what changed
+  at this election.
+values:
+  - ""                 # 3-6 short lines, in the party's own terms
+policies:              # 10-25 items, across areas; the meat of the brief
+  - area: economy_tax  # economy_tax | spending | health | education | housing |
+                       # climate_environment | treaty_maori | law_order |
+                       # immigration | foreign_defence | democracy_integrity | other
+    position: ""       # one sentence, specific (numbers, dates where the source has them)
+    importance: 3      # 1 = nice to have ... 5 = red line
+    flexibility: ""    # what they could accept instead, or "none stated"
+    status: verified
+    source: https://...
+issue_stances:         # one entry per issue id in issues.yaml, every issue, no gaps
+  new_taxes:
+    preferred: none            # an option id from issues.yaml
+    acceptable: [none]         # options they could sign up to (includes preferred)
+    importance: 3              # 1..5
+    red_line: false            # true = they will not sign anything outside 'acceptable'
+    note: ""                   # why, in a sentence, with status in brackets
+    status: verified | unverified | inferred
+    source: https://... or null
+red_lines:
+  - text: ""
+    status: verified
+    source: https://...
+voting_record:         # key Parliament votes 2023-26 (Hansard, Parliament site, reliable news)
+  - item: ""
+    vote: for | against | split | abstain
+    date: YYYY-MM-DD or YYYY-MM
+    status: verified
+    source: https://...
+coalition_stance:
+  prefers: []          # party ids
+  open_to: []
+  rules_out:           # party ids with how firm: hard (said publicly, repeatedly) or soft
+    - party: ""
+      firmness: hard | soft
+      status: verified
+      source: https://...
+  arrangements: []     # coalition | confidence_and_supply | abstain | opposition
+  wants: []            # portfolios, roles or process demands
+  note: ""
+recent_news:           # 3-8 items from the last six weeks, newest first
+  - date: YYYY-MM-DD
+    summary: ""
+    source: https://...
+leader_style: >-
+  Characterisation from reporting (how they negotiate, what they fear, what they want
+  to be seen to win). Cite the reporting.
+negotiation_notes:
+  must_win: []         # what they need to show their voters
+  could_trade: []      # what they would give up
+  pressure_points: []  # what makes them move (deadline, polls, leadership)
+gaps: []               # what this pass could not find
+sources: []            # every URL used, deduplicated

@@ -1,0 +1,484 @@
+id: national
+name: New Zealand National Party
+short: National
+as_of: 2026-12-16
+seats: 40
+party_vote_pct: 28.35
+bloc: right
+leaders:
+  - name: Christopher Luxon
+    role: "Leader; caretaker Prime Minister and caretaker Minister of Finance (verified: https://1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/)"
+  - name: Louise Upston
+    role: "Expected deputy leader; not confirmed on any page read this pass. The Spinoff (30 Nov) said it was 'broadly accepted in National Party circles' she would take the role and a caucus vote could come that Tuesday; her National profile still lists only MP for Taupo and ministerial roles (inferred / unverified)"
+identity: >-
+  National is the main centre-right party and led the 2023-26 coalition with ACT and NZ First.
+  At the 7 November 2026 election it fell to 28.35% of the party vote (behind Labour's 29.88%)
+  but won 40 seats, all of them electorates, giving a 6-seat overhang; because it won no list
+  seats it lost list-only deputy leader and Finance Minister Nicola Willis, and Chris Bishop and
+  Paul Goldsmith lost their electorates (verified: Spinoff 27 Nov, 1News 14 Nov). It is the
+  largest party and leads the talks, but on a much weaker party vote than 2023.
+values:
+  - "Responsibly managing the books: no new taxes, surplus in 2028/29, debt toward 40% of GDP (verified, manifesto)"
+  - "Grow the economy to create jobs and boost wages; cut red tape and replace the RMA (verified, national.org.nz/plan)"
+  - "Staying tough on crime: back Police, target repeat offenders, crack down on gangs (verified, plan page)"
+  - "Fixing the basics in schools and health: reading, writing and maths; medicines, screening and treatment sooner (verified, plan page)"
+  - "Building financial security through saving: compulsory KiwiSaver, wage-linked super (verified, manifesto)"
+  - "Protect the environment while supporting growth (verified, manifesto landing page)"
+policies:
+  - area: economy_tax
+    position: "No new taxes (manifesto item 1); no income tax cuts promised for the next term, with Willis saying 'now is not the time to cut taxes' until debt falls."
+    importance: 5
+    flexibility: "none stated; Luxon in July ruled out Opportunity over its land tax: 'We're a party of low tax'"
+    status: verified
+    source: https://thespinoff.co.nz/politics/13-10-2026/nationals-fiscal-plan-no-tax-cuts-but-a-fight-over-health-spending
+  - area: spending
+    position: "Return to surplus in 2028/29, net core Crown debt toward and then below 40% of GDP, core Crown spending toward 30% of GDP, $2.4b operating allowances, capital allowances of $3.5b in Budgets 2027-28 then $5b (manifesto items 2-5)."
+    importance: 4
+    flexibility: "Timing of surplus and allowances is a number that can move in a deal (inferred)"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: spending
+    position: "About $1bn of savings: $431m from foreign aid outside the Pacific and MFAT admin, $583m from 'stronger welfare expectations and case management'; $7.5bn unallocated headroom over four years."
+    importance: 3
+    flexibility: "Opportunity wants planned rather than 'arbitrary' cuts; ACT and NZ First want deeper restraint (inferred from ODT/RNZ 30 Nov)"
+    status: verified
+    source: https://thespinoff.co.nz/politics/13-10-2026/nationals-fiscal-plan-no-tax-cuts-but-a-fight-over-health-spending
+  - area: spending
+    position: "Fund an independent election policy costings unit in the year of the next election (item 7); Willis tried this term but ACT and NZ First blocked it."
+    importance: 2
+    flexibility: "Could be traded away again (inferred)"
+    status: verified
+    source: https://thespinoff.co.nz/politics/13-10-2026/nationals-fiscal-plan-no-tax-cuts-but-a-fight-over-health-spending
+  - area: other
+    position: "Make KiwiSaver (or an equivalent scheme) compulsory for workers from 1 July 2028; lift default contributions 0.5 points a year until employee and employer each reach 6% in 2032; auto-enrol every NZ-born child with a $1,500 Baby Boost from 1 July 2027 (items 136-143); about $784m extra cost."
+    importance: 4
+    flexibility: "ACT opposes compulsion (ODT/RNZ 30 Nov); Opportunity's 'up to 6%' is closer; phasing or opt-outs are the likely give (inferred)"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: economy_tax
+    position: "Give the Commerce Commission resources to assess separating Foodstuffs into two groups and legislate if recommended (item 128); pass the Commerce (Promoting Competition) Amendment Bill and Commerce Commission governance law (items 83-84); make affordability a core Electricity Authority objective (item 106)."
+    importance: 3
+    flexibility: "ACT opposes a supermarket break-up outright; NZ First and Opportunity want more (ODT/RNZ 30 Nov)"
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - area: economy_tax
+    position: "Complete replacement of the RMA with a simpler planning system, 19 national farming and growing standards, keep agriculture out of the ETS with no price on agricultural emissions (items 11, 42-43)."
+    importance: 4
+    flexibility: "none stated"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: health
+    position: "Health cost pressures funded for four years ($14.6bn, a fourth year beyond Labour), a further $604m for Pharmac, free cervical screening 25-69 from 1 March 2027, bowel screening to age 50 and breast screening to 74 by 2029 (items 191-206)."
+    importance: 4
+    flexibility: "Could sign a cross-party health plan if it sits on top of these commitments (inferred)"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: health
+    position: "80% of people to see a GP or primary care within a week; 100 overseas doctor placements, 120 nurse practitioner places, incentives for up to 400 graduate nurses a year; Waikato Medical School with 120 extra places from 2028 (items 205, 208-209)."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: education
+    position: "Replace NCEA with national qualifications and subject-based assessment, keep the cellphone ban, require students to stay at school until Year 11 or 16, expand Maths Acceleration by 40,000 students, ban under-16s from high-risk social media, extend school lunches to 2029 (items 175-190)."
+    importance: 3
+    flexibility: "Social media ban was run as government legislation, which Seymour wants any deal to constrain (Spinoff 30 Nov)"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: housing
+    position: "Lift the First Home Loan income cap to $300,000 for all applicants (5% deposit), standardised zoning for growth near town centres and transport, granny flats extended to attached garages and tiny homes, rates capped at 2-4% a year (items 15, 124-126, 135)."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: climate_environment
+    position: "Stay in the Paris Agreement; RNZ reported 'National and Opportunity have said remaining in Paris is a bottom line', and that National 'is happy to keep' the Climate Change Commission. Luxon (Sept) said there was an economic argument for staying but NZ would not send money offshore to meet targets."
+    importance: 4
+    flexibility: "Will not pay offshore mitigation; 'we're not here to chase emissions reduction as the end goal' (Luxon, June, per interest.co.nz)"
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - area: climate_environment
+    position: "Adaptation focus: national flood risk map, adaptation plans for highest-risk communities, climate risk in long-term infrastructure decisions (items 239-241); Home Energy Fund for solar, batteries and heat pumps (item 100)."
+    importance: 2
+    flexibility: "none stated"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: climate_environment
+    position: "Fisheries: $20m Fish Tech Innovation Fund to reduce seabed contact, ban commercial fishing in Hauraki Gulf high protection areas, new Waiheke marine reserve, EEZ protected areas from 32% to 50% by 2040, ratify the High Seas Treaty, review (not commit on) Hauraki Gulf bottom trawling (items 64, 233-238)."
+    importance: 2
+    flexibility: "RNZ (30 Nov): on a bottom trawling ban 'National is open to it'; no public National statement on a phase-out found in December (unverified beyond that)"
+    status: verified
+    source: https://thespinoff.co.nz/politics/14-10-2026/why-fisheries-policies-is-such-a-hot-issue-this-election
+  - area: treaty_maori
+    position: "No Treaty policy in the 260-item manifesto. Luxon has said there is a need to question the Waitangi Tribunal's post-settlement role but National has not backed abolishing it; Luxon says Maori seats 'don't make much sense' but a referendum 'isn't a priority', not ruled out."
+    importance: 2
+    flexibility: "Room to give ACT or NZ First a Tribunal review, or Opportunity a 'leave it alone' (inferred)"
+    status: verified
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  - area: law_order
+    position: "Continue Three Strikes, the 40% sentence discount cap, gang patch ban and non-consorting orders; 50 more sworn officers in an Auckland Transport Police team; 'No Body, No Parole'; define consent in the Crimes Act; more prison capacity (items 149-173)."
+    importance: 4
+    flexibility: "none stated"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: spending
+    position: "Welfare: intensive support for 30,000 long-term Jobseekers, lower Jobseeker payment from 1 April 2028 for those on benefit two of the last three years, 10,000 random drug tests in year one, benefit residence requirement from two to five years from 1 April 2028 (items 130-134)."
+    importance: 3
+    flexibility: "Opportunity's UBI-style thinking is the opposite pole (inferred)"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: other
+    position: "Cut student loan repayments for NZ-based borrowers from 12 to 10 cents in the dollar from 1 April 2027; extend paid parental leave from 26 to 30 weeks over the term (items 119, 121)."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: other
+    position: "Infrastructure: $1.75b for Mill Road Stage One in Budget 2028, $800m Belfast to Pegasus motorway from 2027, next Roads of National Significance tranche, Auckland harbour crossing business case (items 86-90)."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: foreign_defence
+    position: "Trade: work toward doubling export value by 2034, negotiations with seven new markets in five years, implement the India agreement, at least 23 trade missions; trial seamless trans-Tasman travel (items 65-75). No defence or foreign minister commitments in the manifesto."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: democracy_integrity
+    position: "No lobbying or donations policy in the manifesto; it proposes a cross-party AI accord and an election costings unit only."
+    importance: 1
+    flexibility: "Silent, so Opportunity's caps and register is a new ask National could accept or water down (inferred)"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - area: other
+    position: "Public services: Public Service Transformation, shift resources to the frontline, disestablish the Broadcasting Standards Authority, reset FENZ as a departmental agency (items 245-260)."
+    importance: 2
+    flexibility: "none stated"
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+issue_stances:
+  new_taxes:
+    preferred: none
+    acceptable: [none]
+    importance: 5
+    red_line: true
+    note: "'No new taxes' is manifesto item 1 and a headline pledge; Luxon ruled out Opportunity in July citing its land tax (verified)."
+    status: verified
+    source: https://www.1news.co.nz/2026/10/29/your-guide-to-the-elections-coalition-red-lines-whos-ruled-out-who/
+  paris_agreement:
+    preferred: stay
+    acceptable: [stay]
+    importance: 4
+    red_line: true
+    note: "RNZ reported National has said remaining in Paris is a bottom line (verified); Luxon will not buy offshore credits to meet targets (verified, interest.co.nz 1 Sept)."
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  climate_commission:
+    preferred: keep_independent
+    acceptable: [keep_independent, weaken]
+    importance: 2
+    red_line: false
+    note: "RNZ: 'National is happy to keep it' (verified); whether it would accept narrowing the role for ACT is not stated (inferred)."
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  bottom_trawling:
+    preferred: phased_with_review
+    acceptable: [phased_with_review, no_ban]
+    importance: 2
+    red_line: false
+    note: "Manifesto funds seabed-contact reduction and only 'reviews' Hauraki Gulf trawling (verified); RNZ says National 'is open to' a ban (verified); the preferred landing is inferred."
+    status: inferred
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  waitangi_tribunal:
+    preferred: leave_alone
+    acceptable: [leave_alone, limit]
+    importance: 2
+    red_line: false
+    note: "National has not backed abolishing it; Luxon says its post-settlement role needs questioning (verified), which suggests a limit is acceptable (inferred)."
+    status: inferred
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  treaty_constitution:
+    preferred: review_clauses
+    acceptable: [review_clauses, status_quo]
+    importance: 2
+    red_line: false
+    note: "The 2023 deal with NZ First produced a review of Treaty clauses and three bills (verified); National voted down the Treaty Principles Bill at second reading (verified), so 'remove clauses' is outside its comfort zone (inferred)."
+    status: inferred
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  maori_seats:
+    preferred: status_quo
+    acceptable: [status_quo, referendum]
+    importance: 2
+    red_line: false
+    note: "Luxon says the seats 'don't make much sense' but a referendum 'isn't a priority' and has not ruled one out (verified)."
+    status: verified
+    source: https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  competition:
+    preferred: stronger_powers
+    acceptable: [stronger_powers, structural_separation]
+    importance: 3
+    red_line: false
+    note: "Manifesto funds a Commerce Commission assessment of splitting Foodstuffs and legislates if recommended (verified); RNZ describes National as campaigning on a Foodstuffs break-up (verified)."
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  lobbying_donations:
+    preferred: status_quo
+    acceptable: [status_quo, register_only, caps_and_register]
+    importance: 1
+    red_line: false
+    note: "No policy in the 260-item manifesto (verified); acceptance of Opportunity's package is inferred from National's silence."
+    status: inferred
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  health_plan:
+    preferred: funding_boost
+    acceptable: [funding_boost, cross_party_10yr]
+    importance: 3
+    red_line: false
+    note: "Funds four years of cost pressures and $604m Pharmac (verified); openness to a 10-year cross-party plan is inferred."
+    status: inferred
+    source: https://thespinoff.co.nz/politics/13-10-2026/nationals-fiscal-plan-no-tax-cuts-but-a-fight-over-health-spending
+  kiwisaver:
+    preferred: compulsory_higher
+    acceptable: [compulsory_higher, employer_6pct]
+    importance: 4
+    red_line: false
+    note: "Compulsory from 1 July 2028, 6% each by 2032 (verified); ACT opposes compulsion, so a non-compulsory version is the fallback (inferred)."
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  immigration:
+    preferred: status_quo
+    acceptable: [status_quo, tighter]
+    importance: 2
+    red_line: false
+    note: "Manifesto has no resident-visa policy; it lengthens the benefit residence requirement to five years and trials trans-Tasman seamless travel (verified); stance on NZ First's cap is inferred."
+    status: inferred
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  fiscal:
+    preferred: moderate_restraint
+    acceptable: [moderate_restraint, deep_cuts]
+    importance: 4
+    red_line: false
+    note: "About $1bn of named savings, surplus 2028/29, spending toward 30% of GDP (verified); willingness to go deeper for ACT is inferred."
+    status: verified
+    source: https://thespinoff.co.nz/politics/13-10-2026/nationals-fiscal-plan-no-tax-cuts-but-a-fight-over-health-spending
+  law_and_order:
+    preferred: tougher
+    acceptable: [tougher, status_quo]
+    importance: 4
+    red_line: false
+    note: "Keep three strikes and gang laws and add new offences and police (verified)."
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  regulatory_standards:
+    preferred: keep
+    acceptable: [keep]
+    importance: 2
+    red_line: false
+    note: "National voted for the Regulatory Standards Bill at second and third readings in November 2025 (verified)."
+    status: verified
+    source: https://en.wikipedia.org/wiki/Regulatory_Standards_Bill
+  foreign_minister:
+    preferred: peters
+    acceptable: [peters, someone_else]
+    importance: 2
+    red_line: false
+    note: "No National statement found on Opportunity's 11 Dec rule-out of Peters (verified absence in the pages read); Peters was National's FM 2023-26, but Luxon has clashed with him over Iran and the UN vote (verified, Spinoff 19 Nov); preference is inferred."
+    status: inferred
+    source: https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  deal_structure:
+    preferred: bilateral
+    acceptable: [bilateral, joint_agreement]
+    importance: 3
+    red_line: false
+    note: "Luxon: separate deals 'you just have to because you've got four parties involved', but suggested there may be an opportunity 'at the end' to come together formally (verified)."
+    status: verified
+    source: https://www.farmersweekly.co.nz/politics/national-pursues-separate-deals-in-coalition-talks/
+red_lines:
+  - text: "No new taxes (manifesto item 1)."
+    status: verified
+    source: https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - text: "Remain in the Paris Agreement (RNZ: National has said it is a bottom line)."
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - text: "Will not talk to the Greens ('National won't be talking to the Greens', 30 Nov) and ruled out Labour and Te Pati Maori in January ('separatist agenda')."
+    status: verified
+    source: https://www.1news.co.nz/2026/11/30/luxon-says-things-changed-with-opportunity-but-not-the-greens/
+  - text: "National keeps the Treasury/Finance portfolio; it had ruled out Seymour as finance minister."
+    status: verified
+    source: https://www.1news.co.nz/2026/11/30/luxon-says-things-changed-with-opportunity-but-not-the-greens/
+voting_record:
+  - item: "Treaty Principles Bill, first reading (passed 68-54; National 49 for, under the coalition agreement)"
+    vote: for
+    date: 2024-11-14
+    status: verified
+    source: https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - item: "Treaty Principles Bill, second reading (defeated 11-112; only ACT for; National 49 against, as Luxon had promised)"
+    vote: against
+    date: 2025-04-10
+    status: verified
+    source: https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - item: "Regulatory Standards Bill, second and third readings (68-55, party lines; Act in force 1 Jan 2026)"
+    vote: for
+    date: 2025-11-13
+    status: verified
+    source: https://en.wikipedia.org/wiki/Regulatory_Standards_Bill
+  - item: "Fast-track Approvals Bill, third reading (party lines; royal assent 23 Dec 2024)"
+    vote: for
+    date: 2024-12-17
+    status: verified
+    source: https://en.wikipedia.org/wiki/Fast-track_Approvals_Act_2024
+  - item: "Gang patch ban (Gang Legislation Amendment Bill, split into two bills, both passed; National, ACT, NZ First for)"
+    vote: for
+    date: 2024-09-19
+    status: verified
+    source: https://www.rnz.co.nz/news/top/528460/coalition-s-gang-legislation-passes-into-law-banning-patches-in-public-places
+  - item: "Sentencing (Reinstating Three Strikes) Amendment Bill, third reading (passed under urgency; party-level vote not on the page read, National vote inferred as government bill)"
+    vote: for
+    date: 2024-12
+    status: inferred
+    source: https://www.rnz.co.nz/news/political/536600/new-three-strikes-regime-passed-into-law
+  - item: "Smokefree Environments amendment repeal (passed under urgency; party vote not on page read, National vote inferred as government bill)"
+    vote: for
+    date: 2024-02-28
+    status: inferred
+    source: https://en.wikipedia.org/wiki/Smokefree_Environments_and_Regulated_Products_(Smoked_Tobacco)_Amendment_Act_2022
+  - item: "Maori wards: reinstating local referendums (coalition parties for; Labour, Greens, TPM against)"
+    vote: for
+    date: 2024-07-30
+    status: verified
+    source: https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand
+  - item: "Te Aka Whai Ora (Maori Health Authority) abolished under urgency"
+    vote: for
+    date: 2024-02-28
+    status: inferred
+    source: https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand
+  - item: "Reserve Bank mandate narrowed to inflation only (government bill, Willis)"
+    vote: for
+    date: 2023-12-13
+    status: inferred
+    source: https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand
+coalition_stance:
+  prefers: [act, nz-first, top]
+  open_to: []
+  rules_out:
+    - party: greens
+      firmness: hard
+      status: verified
+      source: https://www.1news.co.nz/2026/11/30/luxon-says-things-changed-with-opportunity-but-not-the-greens/
+    - party: te-pati-maori
+      firmness: hard
+      status: verified
+      source: https://www.1news.co.nz/2026/10/29/your-guide-to-the-elections-coalition-red-lines-whos-ruled-out-who/
+    - party: labour
+      firmness: hard
+      status: verified
+      source: https://www.1news.co.nz/2026/10/29/your-guide-to-the-elections-coalition-red-lines-whos-ruled-out-who/
+  arrangements: [coalition, confidence_and_supply]
+  wants:
+    - "Prime Minister for Luxon"
+    - "Finance/Treasury stays with National (verified, 1News 30 Nov)"
+    - "Separate bilateral agreements with ACT, NZ First and Opportunity, as in 2023 (verified)"
+    - "A government formed before Christmas, back at it 27 December if not (verified)"
+  note: >-
+    Luxon ruled out Opportunity at least 19 times in the campaign, then reversed after the
+    result, citing three changes: limited choices, 'no one's going to thank us for going back
+    to the polls', and voters wanting cross-party collaboration (verified, 1News 30 Nov).
+    National's 260 manifesto items are being sorted into alignment, compromise and 'major
+    areas of difference' against about 160 each from ACT and NZ First (verified, Farmers
+    Weekly/RNZ 14 Dec). Opportunity has so far negotiated only with National (verified, Spinoff 11 Dec).
+recent_news:
+  - date: 2026-12-16
+    summary: "Opportunity had still not talked to NZ First; four leaders not yet in one room. Luxon defends separate deals and wants a deal before Christmas; Parliament must sit by 14 January."
+    source: https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/
+  - date: 2026-12-14
+    summary: "Luxon: about 260 National items and 160 each from ACT and NZ First worked through; next week 'hard' on 'crunchier issues'; all parties 'working in good faith'; possible formal coming-together 'at the end'."
+    source: https://www.farmersweekly.co.nz/politics/national-pursues-separate-deals-in-coalition-talks/
+  - date: 2026-12-13
+    summary: "Wong spoke with Luxon over the weekend to recap progress; Luxon called reports of slow talks 'utter rubbish and total fabrication'. Bottom trawling flagged as a sticking point over NZ First."
+    source: https://www.1news.co.nz/2026/12/13/opportunity-in-weekend-talks-with-luxon-and-seymour/
+  - date: 2026-12-11
+    summary: "Opportunity confirmed via spokesperson that Peters not being foreign minister remains a bottom line; no National response found. Taxpayers' Union-Curia poll has National at 28.1%."
+    source: https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  - date: 2026-12-10
+    summary: "Opportunity MPs and staff met National counterparts several times, covering 'some difficult' issues; Luxon and Seymour met two days in Wellington on their harder differences; National's team, led by Luxon, meets each evening."
+    source: https://www.odt.co.nz/news/national/opportunity-and-national-building-good-relationship-mx0tobi1
+  - date: 2026-12-08
+    summary: "Luxon reports 'good progress' and 'a lot of complexity'; 'It will take as long as it takes, but not longer than it needs either.'"
+    source: https://www.odt.co.nz/news/national/luxon-stays-tight-lipped-on-state-of-coalition-talks-lxa3a1tk
+  - date: 2026-11-30
+    summary: "Luxon reverses his Opportunity rule-out, keeps the Greens rule-out, says National holds Treasury; RNZ lists National as open to a trawling ban, holding Paris as a bottom line and happy to keep the Climate Commission."
+    source: https://www.1news.co.nz/2026/11/30/luxon-says-things-changed-with-opportunity-but-not-the-greens/
+leader_style: >-
+  Managerial and process-focused: talks run at chief-of-staff level first, separate bilateral
+  deals, nightly team meetings, and little public detail ('It will take as long as it takes')
+  (ODT/RNZ 8 Dec; Spinoff 30 Nov). Weakened going in: he survived a self-called confidence vote
+  in April and a Chris Penk challenge on 12 August 2026, after which he sacked Penk; a rumoured
+  Stanford-Mitchell-Bishop ticket never eventuated, and the Spinoff described a party 'at war with
+  itself' (Spinoff 12 Aug; 1News 12 Aug). The election then cost him Willis, Bishop and Goldsmith.
+  Commentators say Peters often sets the agenda and Luxon follows (Spinoff 19 Nov, 'who is the
+  captain of the coalition, really?'), and Seymour resents National's 'haughtiness'. He reversed
+  a repeated campaign rule-out of Opportunity, so pragmatism over consistency when government is
+  at stake (1News 30 Nov). Wants to be seen as the stable mediator who delivers a government fast.
+negotiation_notes:
+  must_win:
+    - "Luxon as Prime Minister and National holding Finance"
+    - "No new taxes"
+    - "A government formed quickly, ideally before Christmas, avoiding a second election"
+    - "Signature policies: compulsory KiwiSaver, health funding and screening, NCEA replacement, law and order continuity"
+    - "Staying in Paris (stated bottom line)"
+  could_trade:
+    - "Climate Commission's shape (happy to keep it, but low salience)"
+    - "Bottom trawling: open to a ban or phased approach"
+    - "Waitangi Tribunal: could accept a review of its post-settlement role, or leave it"
+    - "Maori seats referendum: not a priority, not ruled out"
+    - "Lobbying and donations rules: no position to defend"
+    - "Foodstuffs break-up mechanism (assessment first vs legislated)"
+    - "Pace of KiwiSaver compulsion and contribution rises"
+    - "Who is foreign minister: no public stake found"
+  pressure_points:
+    - "Deadlines: Christmas target, Parliament must sit by 14 January 2027"
+    - "Weak mandate: 28.35% party vote, behind Labour; post-election poll at 28.1%"
+    - "Leadership fragility after the April and August confidence votes and loss of senior ministers"
+    - "A second election would likely give a similar result (Spinoff 11 Dec), so the threat has little upside for National"
+    - "Must hold ACT and NZ First while meeting Opportunity's bottom lines that collide with them"
+gaps:
+  - "Deputy leader: no page read confirms a caucus vote; Upston is only 'expected' (Spinoff 30 Nov)."
+  - "No National statement found on Peters as foreign minister after Opportunity's 11 Dec reaffirmation."
+  - "No December National statement on bottom trawling, Paris, the Climate Commission or the Tribunal beyond RNZ's 30 Nov summary; 1News 11 Dec on trawling quotes only Shane Jones."
+  - "Per-party tallies for three strikes, smokefree repeal, Te Aka Whai Ora and Reserve Bank votes not read; marked inferred."
+  - "Number of National ministers and who leads National's negotiating team beyond Luxon not found."
+  - "The manifesto PDF could only be read through a summarising fetch; item wording is condensed, not verbatim."
+  - "Newsroom 'second confidence vote' headline and Prebble's call for Luxon to resign seen only as search snippets (unverified)."
+sources:
+  - https://national.org.nz/plan
+  - https://www.national.org.nz/policies/national-manifesto
+  - https://assets.national.org.nz/web/prod/National%20Party%20Manifesto.pdf?v=1793748956
+  - https://www.national.org.nz/team/louiseupston
+  - https://thespinoff.co.nz/politics/13-10-2026/nationals-fiscal-plan-no-tax-cuts-but-a-fight-over-health-spending
+  - https://thespinoff.co.nz/politics/27-11-2026/who-won-the-2026-nz-election
+  - https://thespinoff.co.nz/politics/30-11-2026/christopher-luxons-path-to-power-littered-with-obstacles
+  - https://thespinoff.co.nz/politics/12-08-2026/what-will-voters-take-away-from-luxons-chaotic-two-day-caucus-crisis
+  - https://thespinoff.co.nz/politics/19-11-2026/who-is-the-captain-of-the-coalition-really
+  - https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  - https://thespinoff.co.nz/politics/14-10-2026/why-fisheries-policies-is-such-a-hot-issue-this-election
+  - https://thespinoff.co.nz/atea/07-12-2026/what-maori-policy-will-be-on-the-table-in-coalition-negotiations
+  - https://www.1news.co.nz/2026/08/12/pm-wins-leadership-vote-after-challenge-fails-penk-wont-seek-re-election/
+  - https://1news.co.nz/2026/11/14/politics-can-be-tough-luxon-farewells-outgoing-national-heavyweights/
+  - https://1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/
+  - https://www.1news.co.nz/2026/12/13/opportunity-in-weekend-talks-with-luxon-and-seymour/
+  - https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/
+  - https://www.1news.co.nz/2026/11/30/luxon-says-things-changed-with-opportunity-but-not-the-greens/
+  - https://www.1news.co.nz/2026/10/29/your-guide-to-the-elections-coalition-red-lines-whos-ruled-out-who/
+  - https://www.farmersweekly.co.nz/politics/national-pursues-separate-deals-in-coalition-talks/
+  - https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - https://www.odt.co.nz/news/national/opportunity-and-national-building-good-relationship-mx0tobi1
+  - https://www.odt.co.nz/news/national/luxon-stays-tight-lipped-on-state-of-coalition-talks-lxa3a1tk
+  - https://www.interest.co.nz/public-policy/140065/prime-minister-christopher-luxon-sees-economic-argument-nz-staying-paris
+  - https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - https://en.wikipedia.org/wiki/Regulatory_Standards_Bill
+  - https://en.wikipedia.org/wiki/Fast-track_Approvals_Act_2024
+  - https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand
+  - https://en.wikipedia.org/wiki/Smokefree_Environments_and_Regulated_Products_(Smoked_Tobacco)_Amendment_Act_2022
+  - https://www.rnz.co.nz/news/top/528460/coalition-s-gang-legislation-passes-into-law-banning-patches-in-public-places
+  - https://www.rnz.co.nz/news/political/536600/new-three-strikes-regime-passed-into-law

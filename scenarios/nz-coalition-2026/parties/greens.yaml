@@ -1,0 +1,469 @@
+id: greens
+name: Green Party of Aotearoa New Zealand
+short: Greens
+as_of: 2026-12-16
+seats: 17
+party_vote_pct: 14.06
+bloc: left
+leaders:
+  - name: Chlöe Swarbrick
+    role: Co-leader (wants finance portfolio and deputy PM role in a left government)
+  - name: Marama Davidson
+    role: Co-leader
+identity: >-
+  A left environmental party, member-led under its constitution, campaigning in
+  2026 on "For all of us" with tax reform on the super-rich, clean waterways and
+  energy reform as its three headline policies. It won 17 seats in a 130-seat
+  Parliament, up from 15 in 2023, and its best result; the party vote figure of
+  14.06% comes from the earlier sheet and was not rechecked on an official page
+  (a 10 Dec Curia poll put it 1.2 points below its election-night vote, at 12.9%).
+  It is in opposition with Labour and Te Pāti Māori as a left bloc of 58 seats,
+  which cannot govern without both Opportunity and NZ First.
+values:
+  - Climate and nature first; limit warming to 1.5C and protect 30% of land and oceans.
+  - Fair tax that falls on the super-rich and the biggest corporations, with cuts for most earners.
+  - Te Tiriti o Waitangi as a founding constitutional document, with Māori political rights entrenched.
+  - A liveable income for everyone, in or out of work, and an end to benefit sanctions.
+  - Decarceration and restorative justice over longer sentences.
+  - Honest government; get big money out of politics.
+policies:
+  - area: economy_tax
+    position: 2.5% annual tax on net wealth above $10m (family home exempt; trusts apportioned; Māori land, PSGEs and charities excluded), projected $3.7bn in 2027 rising to $4.1bn in 2030.
+    importance: 4
+    flexibility: Not declared a bottom line; Labour rejects it outright and backs its own 28% CGT, so in a left deal the Greens would likely have to accept CGT or landlord changes instead (inferred).
+    status: verified
+    source: https://www.1news.co.nz/2026/10/04/what-are-the-greens-tax-plans-and-who-would-have-to-pay/
+  - area: economy_tax
+    position: 33% tax on inheritances and gifts above $1m paid by the recipient (family farms and homes exempt), affecting about 1,100 people a year and raising about $1bn a year.
+    importance: 3
+    flexibility: none stated; Labour opposes it (Hipkins, 23 June 2026).
+    status: verified
+    source: https://www.1news.co.nz/2026/10/04/what-are-the-greens-tax-plans-and-who-would-have-to-pay/
+  - area: economy_tax
+    position: $10,000 tax-free threshold and lower rates up to $160k (96% get a cut), with a new 45% top rate above $160,000.
+    importance: 4
+    flexibility: none stated; Labour opposes the 45% rate.
+    status: verified
+    source: https://www.1news.co.nz/2026/10/04/what-are-the-greens-tax-plans-and-who-would-have-to-pay/
+  - area: economy_tax
+    position: Company tax back to 33% for firms with turnover above $30m (about 0.7% of firms), 28% kept for SMEs; 0.06% levy on big-four bank liabilities; 5% withholding tax on offshore profits of big tech.
+    importance: 3
+    flexibility: none stated; Hipkins said "now is not the time" for higher corporate tax.
+    status: verified
+    source: https://www.greens.org.nz/greens_commit_to_tax_the_super_rich_and_large_corporates_fairly_cut_income_tax_for_96
+  - area: economy_tax
+    position: Reverse the landlord tax changes - remove interest deductibility on residential investment property and restore a 10-year bright-line test.
+    importance: 3
+    flexibility: The one item Labour said in June 2026 it was still considering; a likely shared left position (inferred).
+    status: verified
+    source: https://www.1news.co.nz/2026/10/04/what-are-the-greens-tax-plans-and-who-would-have-to-pay/
+  - area: spending
+    position: Fiscal plan (23 Oct 2026) adds $4.5-4.7bn a year to the operating allowance, about $8bn a year of new revenue, $3bn a year more for health for four years, reverses $2.4bn of public service baseline savings; surplus moved to 2029/30 ($0.4bn) and net core Crown debt 44% of GDP by 2030/31.
+    importance: 4
+    flexibility: none stated.
+    status: verified
+    source: https://www.interest.co.nz/public-policy/140805/greens-promise-bigger-operating-allowance-and-later-surplus-deliver
+  - area: spending
+    position: Guarantee a liveable income for everyone in or out of work, raise benefits to liveable rates and individualise them, abolish benefit sanctions, work toward writing off MSD debt, and extend Best Start to every child under three. The 2026 manifesto gives no dollar figure; the 2025 Green Budget set the guarantee at $395 a week for anyone out of work.
+    importance: 4
+    flexibility: none stated.
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - area: spending
+    position: Increase paid parental leave to 15 months for the primary caregiver; minimum wage rises at least matching inflation; automatic union membership with opt-out; reverse the 2025 pay equity changes.
+    importance: 3
+    flexibility: none stated.
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - area: health
+    position: Work toward publicly delivered, fully free dental and primary care; sustained Pharmac funding increase; safe staffing levels; $3bn a year extra health funding in the fiscal plan.
+    importance: 3
+    flexibility: none stated.
+    status: verified
+    source: https://www.1news.co.nz/2026/10/23/watch-live-green-party-releases-fiscal-plan/
+  - area: education
+    position: Free early childhood education with for-profit centres removed; expand Ka Ora, Ka Ako toward a locally made lunch for every schoolchild; universal student income and work toward fees-free tertiary.
+    importance: 2
+    flexibility: none stated.
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - area: housing
+    position: Build tens of thousands of new public homes and more papakāinga; cap annual rent rises at 2%; tie new-tenancy rents to the previous rent; rental warrant of fitness; same-day emergency accommodation.
+    importance: 4
+    flexibility: none stated.
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - area: climate_environment
+    position: Meet Paris commitments and the 1.5C limit, strengthen the Zero Carbon Act, let the Climate Change Commission set ETS unit supply directly, phase out free ETS allocation and forestry offsets, and price agricultural emissions to meet methane targets.
+    importance: 5
+    flexibility: none stated; called Opportunity's "status quo" Paris bottom line "not good enough" (9 Dec 2026).
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - area: climate_environment
+    position: Ban new fossil fuel extraction, end fossil fuel subsidies, cancel the LNG import terminal, and revoke fast-track consents for new coal, gold and seabed mining; ban new mining on conservation land.
+    importance: 4
+    flexibility: none stated.
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - area: climate_environment
+    position: End bottom trawling, alongside phasing out seamount trawling, set netting and dredging, with Te Tiriti rights respected, a fair transition and Crown investment; on 15 Dec 2026 it called on the parties negotiating the next government to end it.
+    importance: 4
+    flexibility: Wants it done with Māori fishers and a fair transition; no end date given in the release.
+    status: verified
+    source: https://www.greens.org.nz/damning_documentary_exposes_new_zealand_bottom_trawling_devastation
+  - area: climate_environment
+    position: Protect 30% of land and oceans and restore 30% of degraded wetlands; water rules so rivers are safe to drink, swim in and fish (a 2026 headline policy).
+    importance: 4
+    flexibility: none stated.
+    status: verified
+    source: https://www.greens.org.nz/green_party_launches_2026_election_slogan_and_priorities_at_party_s_agm
+  - area: treaty_maori
+    position: Entrench the Māori electoral seats; restore councils' ability to keep Māori wards; run a national conversation on constitutional transformation based on He Whakaputanga, Te Tiriti and Matike Mai Aotearoa.
+    importance: 5
+    flexibility: none stated.
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - area: treaty_maori
+    position: Give the Waitangi Tribunal binding recommendations for return of Crown and private land; amend the Treaty of Waitangi Act; reform settlements including ending the "large natural grouping" approach; explore a right of first refusal for iwi when private land is sold.
+    importance: 4
+    flexibility: none stated.
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - area: law_order
+    position: Abolish three strikes, mandatory minimum sentences, life sentences and preventive detention; raise the age of criminal responsibility; body cameras for frontline police; regulated access to cannabis for personal use.
+    importance: 4
+    flexibility: none stated.
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - area: immigration
+    position: Raise the refugee quota to 5,000 by 2029; residence pathways for long-settled migrants including overstayers; abolish the Acceptable Standards of Health requirement; restore birthright citizenship; end detention of asylum seekers.
+    importance: 3
+    flexibility: none stated.
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - area: foreign_defence
+    position: Stay out of AUKUS, withdraw from Five Eyes, recognise Palestine and sanction Israel, focus defence on climate, humanitarian and environmental work.
+    importance: 3
+    flexibility: none stated.
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - area: democracy_integrity
+    position: Limit donations to registered voters with a cap per donor, more public campaign funding, a lobbyist register and code of conduct, votes at 16 and for all prisoners, and election-day enrolment.
+    importance: 3
+    flexibility: none stated.
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - area: democracy_integrity
+    position: Backs a cross-party select committee inquiry into MMP disproportionality after the record overhang, open to any fix that keeps Parliament proportional, upholds Te Tiriti and protects the Māori electorates.
+    importance: 3
+    flexibility: Open on the mechanism, as long as the public has a say and the outcome is law, not a report.
+    status: verified
+    source: https://www.greens.org.nz/greens_back_call_to_keep_mmp_proportional
+  - area: other
+    position: Reform competition law and give regulators more power to investigate anti-competitive conduct; a single energy regulator and Ministry for Energy with public wellbeing first in electricity law; a one-year pause on new AI data centre consents.
+    importance: 3
+    flexibility: none stated.
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+issue_stances:
+  new_taxes:
+    preferred: wealth_tax
+    acceptable: [wealth_tax, cgt_property, land_value_tax]
+    importance: 4
+    red_line: false
+    note: Wealth and inheritance tax is the core 2026 offer, but the party has not called it a bottom line and Labour has rejected it in favour of a CGT (verified for positions; acceptability of CGT or land tax inferred).
+    status: verified
+    source: https://www.1news.co.nz/2026/06/23/hipkins-confident-he-can-form-coalition-with-greens-without-budging-on-tax/
+  paris_agreement:
+    preferred: stay
+    acceptable: [stay]
+    importance: 5
+    red_line: true
+    note: Manifesto commits to meeting Paris and 1.5C; withdrawal or renegotiation would not pass a Green membership vote (position verified; red line inferred).
+    status: inferred
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  climate_commission:
+    preferred: keep_independent
+    acceptable: [keep_independent]
+    importance: 4
+    red_line: true
+    note: Wants the Commission strengthened so it sets ETS unit supply directly; narrowing or scrapping it runs against the manifesto (position verified; red line inferred).
+    status: inferred
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  bottom_trawling:
+    preferred: phase_out_now
+    acceptable: [phase_out_now, phased_with_review]
+    importance: 4
+    red_line: false
+    note: Called on the negotiating parties on 15 Dec 2026 to end bottom trawling, with a fair transition for Māori fishers; would vote for any phase-out over none (verified; acceptance of a reviewed phase-out inferred).
+    status: verified
+    source: https://www.greens.org.nz/damning_documentary_exposes_new_zealand_bottom_trawling_devastation
+  waitangi_tribunal:
+    preferred: binding
+    acceptable: [binding, leave_alone]
+    importance: 4
+    red_line: false
+    note: Manifesto wants binding land recommendations; would fight limiting or winding up the Tribunal (position verified; acceptability inferred).
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  treaty_constitution:
+    preferred: entrench
+    acceptable: [entrench, status_quo]
+    importance: 5
+    red_line: true
+    note: Wants constitutional transformation based on Te Tiriti; voted against the Treaty Principles Bill at every reading. Reviewing or removing Treaty clauses would be unacceptable to members (red line inferred).
+    status: inferred
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  maori_seats:
+    preferred: entrench
+    acceptable: [entrench, status_quo]
+    importance: 4
+    red_line: false
+    note: Manifesto entrenches the Māori seats; any MMP review must protect them (verified).
+    status: verified
+    source: https://www.greens.org.nz/greens_back_call_to_keep_mmp_proportional
+  competition:
+    preferred: stronger_powers
+    acceptable: [structural_separation, stronger_powers]
+    importance: 3
+    red_line: false
+    note: Manifesto reforms competition law and boosts regulator powers, with a single energy regulator; no explicit break-up policy was found (verified for powers; structural separation acceptability inferred).
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  lobbying_donations:
+    preferred: caps_and_register
+    acceptable: [caps_and_register, register_only]
+    importance: 3
+    red_line: false
+    note: Donor caps, voters-only donations and a lobbyist register are in the manifesto; it campaigned on National's big-donor haul (verified; register_only acceptability inferred).
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  health_plan:
+    preferred: funding_boost
+    acceptable: [funding_boost, cross_party_10yr]
+    importance: 3
+    red_line: false
+    note: Fiscal plan adds $3bn a year to health; no Green position on a 10-year cross-party plan was found (funding verified; plan stance inferred).
+    status: inferred
+    source: https://www.1news.co.nz/2026/10/23/watch-live-green-party-releases-fiscal-plan/
+  kiwisaver:
+    preferred: employer_6pct
+    acceptable: [employer_6pct, status_quo, compulsory_higher]
+    importance: 1
+    red_line: false
+    note: No KiwiSaver policy found in the manifesto pages read; stance guessed from left-bloc alignment (inferred).
+    status: inferred
+    source: null
+  immigration:
+    preferred: more_open
+    acceptable: [more_open, status_quo]
+    importance: 3
+    red_line: false
+    note: Refugee quota to 5,000 by 2029 and residence pathways for settled migrants (verified); would oppose a hard cap (inferred).
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  fiscal:
+    preferred: more_spending
+    acceptable: [more_spending]
+    importance: 4
+    red_line: false
+    note: Fiscal plan adds $4.5-4.7bn a year and reverses $2.4bn of savings, funded by about $8bn of new revenue (verified).
+    status: verified
+    source: https://www.interest.co.nz/public-policy/140805/greens-promise-bigger-operating-allowance-and-later-surplus-deliver
+  law_and_order:
+    preferred: decarcerate
+    acceptable: [decarcerate, status_quo]
+    importance: 4
+    red_line: false
+    note: Abolish three strikes, mandatory minimums and life sentences; voted against three strikes and the gang patch ban (verified).
+    status: verified
+    source: https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  regulatory_standards:
+    preferred: repeal
+    acceptable: [repeal]
+    importance: 4
+    red_line: false
+    note: Voted against the bill at second and third readings and committed with Labour and TPM to repeal the Act (verified on Wikipedia, which does not quote a Green source).
+    status: verified
+    source: https://en.wikipedia.org/wiki/Regulatory_Standards_Bill
+  foreign_minister:
+    preferred: someone_else
+    acceptable: [someone_else, peters]
+    importance: 1
+    red_line: false
+    note: Not a Green issue as it is not in government talks; Swarbrick has called Peters' record "incredibly racist, incredibly homophobic" but has not ruled out NZ First (inferred).
+    status: inferred
+    source: https://odt.co.nz/news/national/a-conversation-is-not-a-coalition-swarbrick-defends-openness-to-working-with-the-right-mbs83qrm
+  deal_structure:
+    preferred: bilateral
+    acceptable: [bilateral, joint_agreement]
+    importance: 1
+    red_line: false
+    note: Past deals were bilateral with Labour (2017 confidence and supply, 2020 cooperation agreement); no stated preference for 2026 (inferred).
+    status: inferred
+    source: https://en.wikipedia.org/wiki/Green_Party_of_Aotearoa_New_Zealand
+red_lines:
+  - text: No published coalition bottom lines were found for 2026; the party says it will not negotiate before it reaches the table.
+    status: verified
+    source: https://www.odt.co.nz/news/national/deputy-pm-role-for-greens-in-swarbricks-sights-s24np55l
+  - text: Any deal to form a government must be ratified by the membership under the party constitution; members effectively hold a veto. In 2020, 85% of 150 delegates accepted the cooperation agreement; no formal threshold was found.
+    status: verified
+    source: https://odt.co.nz/news/national/a-conversation-is-not-a-coalition-swarbrick-defends-openness-to-working-with-the-right-mbs83qrm
+  - text: Davidson said National would have to move "quite a bit of a way" toward Green positions before the membership would back any deal with it, naming the Treaty Principles Bill, Regulatory Standards Bill, pay equity changes and Waitangi Tribunal plans as the divides.
+    status: verified
+    source: https://www.1news.co.nz/2026/09/27/greens-national-deal-a-conversation-but-gap-wide-davidson/
+  - text: In practice the membership vote makes Paris withdrawal, rolling back Te Tiriti, and scrapping the Climate Commission unacceptable in any deal (inferred).
+    status: inferred
+    source: null
+voting_record:
+  - item: Treaty Principles Bill, first reading (passed 68-54)
+    vote: against
+    date: 2024-11-14
+    status: verified
+    source: https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - item: Treaty Principles Bill, second reading (defeated 112-11)
+    vote: against
+    date: 2025-04-10
+    status: verified
+    source: https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - item: Regulatory Standards Bill, third reading (passed 68-55)
+    vote: against
+    date: 2025-11-13
+    status: verified
+    source: https://en.wikipedia.org/wiki/Regulatory_Standards_Bill
+  - item: Fast-track Approvals Bill, third reading (passed along party lines)
+    vote: against
+    date: 2024-12-17
+    status: verified
+    source: https://en.wikipedia.org/wiki/Fast-track_Approvals_Act_2024
+  - item: Gang legislation including the patch ban, third reading
+    vote: against
+    date: 2024-09-19
+    status: verified
+    source: https://www.rnz.co.nz/news/top/528460/coalition-s-gang-legislation-passes-into-law-banning-patches-in-public-places
+  - item: Sentencing (Reinstating Three Strikes) Amendment Bill, third reading (passed 68-43)
+    vote: against
+    date: 2024-12-13
+    status: verified
+    source: https://en.wikipedia.org/wiki/Sentencing_(Reinstating_Three_Strikes)_Amendment_Act_2024
+  - item: Smokefree Environments and Regulated Products Amendment Bill (repeal of smokefree generation), passed under urgency
+    vote: against
+    date: 2024-02-28
+    status: unverified
+    source: https://www.rnz.co.nz/news/political/510439/smokefree-generation-law-scrapped-by-coalition-government
+coalition_stance:
+  prefers: [labour, te-pati-maori]
+  open_to: [top, national, nz-first]
+  rules_out: []
+  arrangements: [coalition, confidence_and_supply, opposition]
+  wants:
+    - Finance portfolio for Swarbrick (Labour has repeatedly ruled this out)
+    - Deputy PM role, framed as a tool not a bauble
+    - Ratification of any deal by the membership
+    - Policy movement on climate, tax and Te Tiriti before any deal with National
+  note: >-
+    The Greens' first choice is a Labour-led government with Te Pāti Māori and
+    Opportunity, and on 8 Nov Swarbrick told Opportunity it was "time to pick a
+    side". Since late November they have publicly refused to rule anyone out:
+    Swarbrick said ruling things out would be "pretty silly", Davidson said her
+    phone was "always on" if National called, and on 2 Dec Swarbrick defended
+    talking to the government with "A conversation is not a coalition". The
+    pages read did not contain any issue-by-issue list of offers to the
+    government; what was reported was openness to talk and one example of
+    influence (drug policy talks with Simeon Brown that later helped her
+    persuade NZ First not to vote for a bill). The Greens and NZ First are the
+    only two minor parties that have not ruled each other out. Labour and NZ
+    First both ruled out a left-bloc deal on 1 Dec, so the Greens have no
+    realistic path into government this term (inferred). Hipkins said the
+    Greens had agreed in principle to a Labour letter opening talks with
+    Opportunity, which was never sent. The party says it is ready for a second
+    election.
+recent_news:
+  - date: 2026-12-15
+    summary: Davidson called on the new Parliament and the parties negotiating the next government to end bottom trawling, after the documentary Trawled.
+    source: https://www.greens.org.nz/damning_documentary_exposes_new_zealand_bottom_trawling_devastation
+  - date: 2026-12-11
+    summary: Taxpayers' Union-Curia poll (10 Dec) put the Greens at 12.9%, 1.2 points below election night; Hipkins said Labour, Greens and TPM backed in principle a letter to open talks with Opportunity that he never sent.
+    source: https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  - date: 2026-12-09
+    summary: Green climate spokesperson Francisco Hernandez said it "beggars belief" that Opportunity would treat the climate status quo as meeting its Paris bottom line, after the High Court ruled the government's climate plan unlawful; Opportunity replied its bottom lines are minimums.
+    source: https://www.odt.co.nz/news/national/greens-critical-of-opportunitys-climate-bottom-line-rul7cza7
+  - date: 2026-12-02
+    summary: Swarbrick on RNZ, "A conversation is not a coalition"; would not rule out NZ First, said Peters had done "incredibly racist, incredibly homophobic things" but could be "a better man"; said the party is ready for a second election.
+    source: https://odt.co.nz/news/national/a-conversation-is-not-a-coalition-swarbrick-defends-openness-to-working-with-the-right-mbs83qrm
+  - date: 2026-12-01
+    summary: The Spinoff reported the Greens had "opened the door to National"; Davidson said they would consider working with any party to further their policy but National "would have to come quite a bit of a way".
+    source: https://thespinoff.co.nz/politics/01-12-2026/untangling-the-spiders-web-of-coalition-negotiations
+  - date: 2026-11-18
+    summary: Greens backed an open letter for a cross-party inquiry into MMP proportionality after the record overhang.
+    source: https://www.greens.org.nz/greens_back_call_to_keep_mmp_proportional
+  - date: 2026-11-08
+    summary: Swarbrick told Opportunity it was "time to pick a side" and that the left had a "pathway to power".
+    source: https://www.1news.co.nz/2026/11/08/swarbrick-tells-opportunity-its-time-to-choose-a-side/
+leader_style: >-
+  Swarbrick is ambitious and open about wanting finance and the deputy
+  premiership, framing office as a tool rather than "baubles" (ODT, 4 Nov
+  2026). She campaigns hard on wealth and big money in politics and casts
+  herself as the target of National's "bogeyman" attacks (1News, 8 Nov). In
+  December she shifted to a pragmatic, process-first line, defending talks with
+  the right while attacking the government's record (ODT/RNZ, 2 Dec). Davidson
+  is more cautious and values-led, stressing that members decide and that
+  National is far from Green positions (1News, 27 Sep; Spinoff, 1 Dec).
+  Commentators expect any move toward the right to put the leaders offside with
+  members (Spinoff, 2 Dec, opinion). Neither leader appears to fear a second
+  election; the party says it is ready (inferred from ODT, 2 Dec).
+negotiation_notes:
+  must_win:
+    - Visible climate wins (keep Paris, strengthen the Commission, no new fossil fuel extraction)
+    - Movement on tax fairness, at minimum the landlord tax reversal shared with Labour
+    - Protection of Te Tiriti and the Māori seats, and repeal of the Regulatory Standards Act
+    - An end or phase-out of bottom trawling
+    - Anything signed must survive a membership vote
+  could_trade:
+    - The wealth and inheritance tax mechanism, if a left government delivers other revenue (CGT or landlord changes)
+    - The finance portfolio (Labour has ruled it out)
+    - Formal coalition, in favour of confidence and supply or a cooperation agreement as in 2017 and 2020
+    - Issue-by-issue votes for a National-led government on climate, oceans or energy bills without any confidence role (inferred from "a conversation is not a coalition")
+  pressure_points:
+    - Membership veto over any deal; leaders cannot move far right of members
+    - Polls slipping (12.9% on 10 Dec vs 14.1% election night), which makes a second election less attractive than the leaders say
+    - Being shut out if National, ACT, NZ First and Opportunity sign before Christmas
+    - Competition with Opportunity for climate and centre-left voters
+gaps:
+  - No issue-by-issue list of Green offers to the government in December 2026 was found; the ODT/RNZ "conversation is not a coalition" piece has none, and RNZ's own page would not load.
+  - Official Electoral Commission party vote for the Greens (14.06% is from the earlier sheet, not rechecked).
+  - The 2026 dollar figure for the income guarantee; the manifesto gives none, so only the 2025 Green Budget figure ($395 a week) is cited.
+  - The formal threshold for the membership ratification vote under the constitution.
+  - The Green vote on the smokefree repeal (unverified) and on the 2025 pay equity changes (not checked).
+  - Green positions on KiwiSaver and a 10-year cross-party health plan.
+  - Davidson's "long shot" remark about NZ First was not found on a page this pass.
+  - Only one copy of the 2026 manifesto PDF was read (nationbuilder file 1786330483); a second copy with a different file id exists and was not compared.
+sources:
+  - https://www.greens.org.nz/greens_commit_to_tax_the_super_rich_and_large_corporates_fairly_cut_income_tax_for_96
+  - https://assets.nationbuilder.com/beachheroes/pages/78863/attachments/original/1786330483/2026_GREEN_PARTY_MANIFESTO.pdf
+  - https://www.greens.org.nz/green_party_launches_2026_election_slogan_and_priorities_at_party_s_agm
+  - https://www.greens.org.nz/damning_documentary_exposes_new_zealand_bottom_trawling_devastation
+  - https://www.greens.org.nz/greens_back_call_to_keep_mmp_proportional
+  - https://www.greens.org.nz/press_releases
+  - https://www.1news.co.nz/2026/10/04/what-are-the-greens-tax-plans-and-who-would-have-to-pay/
+  - https://www.1news.co.nz/2026/06/23/hipkins-confident-he-can-form-coalition-with-greens-without-budging-on-tax/
+  - https://www.1news.co.nz/2026/10/23/watch-live-green-party-releases-fiscal-plan/
+  - https://www.interest.co.nz/public-policy/140805/greens-promise-bigger-operating-allowance-and-later-surplus-deliver
+  - https://www.rnz.co.nz/news/top/560943/green-party-would-give-almost-400-weekly-payment-to-job-seekers
+  - https://odt.co.nz/news/national/a-conversation-is-not-a-coalition-swarbrick-defends-openness-to-working-with-the-right-mbs83qrm
+  - https://www.odt.co.nz/news/national/greens-critical-of-opportunitys-climate-bottom-line-rul7cza7
+  - https://www.odt.co.nz/news/national/deputy-pm-role-for-greens-in-swarbricks-sights-s24np55l
+  - https://www.1news.co.nz/2026/11/08/swarbrick-tells-opportunity-its-time-to-choose-a-side/
+  - https://www.1news.co.nz/2026/09/27/greens-national-deal-a-conversation-but-gap-wide-davidson/
+  - https://thespinoff.co.nz/politics/01-12-2026/untangling-the-spiders-web-of-coalition-negotiations
+  - https://thespinoff.co.nz/politics/02-12-2026/weird-the-left-bloc-almost-forgot-they-want-to-change-the-government
+  - https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  - https://thespinoff.co.nz/politics/27-07-2026/the-greens-take-on-opportunity-without-taking-on-opportunity
+  - https://thespinoff.co.nz/politics/27-11-2026/who-won-the-2026-nz-election
+  - https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - https://en.wikipedia.org/wiki/Regulatory_Standards_Bill
+  - https://en.wikipedia.org/wiki/Fast-track_Approvals_Act_2024
+  - https://en.wikipedia.org/wiki/Sentencing_(Reinstating_Three_Strikes)_Amendment_Act_2024
+  - https://en.wikipedia.org/wiki/Green_Party_of_Aotearoa_New_Zealand
+  - https://www.rnz.co.nz/news/top/528460/coalition-s-gang-legislation-passes-into-law-banning-patches-in-public-places
+  - https://www.rnz.co.nz/news/political/510439/smokefree-generation-law-scrapped-by-coalition-government

@@ -1,0 +1,506 @@
+# NZ First brief for the 2026 coalition-talks simulator.
+# Built 16 December 2026 from party pages, Wikipedia (vote records) and NZ news.
+
+id: nz-first
+name: New Zealand First
+short: NZ First
+as_of: 2026-12-16
+seats: 12
+party_vote_pct: 9.60   # final count, 27 Nov 2026 (1News and interest.co.nz tables; verified)
+bloc: right
+leaders:
+  - name: Winston Peters
+    role: Leader (founder); caretaker Minister of Foreign Affairs
+  - name: Shane Jones
+    role: Deputy leader (since 17 Sep 2025); caretaker Minister for Oceans and Fisheries, Regional Development, Resources
+identity: >-
+  A nationalist, socially conservative party led by its founder Winston Peters, drawing older,
+  provincial and working-class voters who want lower immigration, "equal laws for all" and
+  economic intervention on the cost of living. It won 9.60% and 12 list seats in 2026 (up from
+  6.08% and 8 seats in 2023) and is one of the three parties of the outgoing National-ACT-NZ
+  First government. Its votes plus National's and ACT's give 65 of 130, one short, so it now
+  shares the balance of power with Opportunity, a party Peters ruled out before the election.
+values:
+  - "Putting New Zealanders first: citizenship as the gateway to Super, welfare, voting and social housing (party's framing)"
+  - "Equal laws for all; end the Treaty 'grievance industry' and co-governance"
+  - "Economic nationalism: keep strategic assets in NZ hands, break up supermarket and power duopolies, a Crown-owned bank"
+  - "Regional development and resources: mining, fishing, oil and gas, rail"
+  - "Tough on crime: 'life means life'"
+  - "Common sense and free speech against 'woke' policy"
+policies:
+  - area: immigration
+    position: "Legislated cap of 20,000 resident visas a year, to be put to a referendum, alongside linking immigration to infrastructure capacity and a 30-year Population Plan (announced 11 Sep 2026)."
+    importance: 5
+    flexibility: "The cap is framed as going to a referendum, so a referendum commitment or tighter rules without a hard cap are possible landing points (inferred)."
+    status: verified
+    source: https://www.nzfirst.nz/nz_first_announces_immigration_reform_policies
+  - area: immigration
+    position: "Citizenship qualifying period from 5 to at least 10 years; permanent residence from 2 to 5 years; non-citizens ineligible for jobseeker, accommodation supplement and other benefits for their first 10 years; automatic birthright citizenship only for children of citizens."
+    importance: 4
+    flexibility: "none stated"
+    status: verified
+    source: https://www.nzfirst.nz/nz_first_announces_immigration_reform_policies
+  - area: immigration
+    position: "A NZ First minister to hold the Immigration portfolio in the next coalition government; remove automatic work rights for international students; temporary protected-person status; deportation for any imprisonable offence, automatic for violent, sexual and fraud crimes."
+    importance: 4
+    flexibility: "none stated"
+    status: verified
+    source: https://www.nzfirst.nz/nz_first_announces_immigration_reform_policies
+  - area: spending
+    position: "NZ Super only for citizens from 2029 (permanent residents and resident-visa holders would lose eligibility); opposes means-testing Super or raising the age of eligibility (announced 6 Sep 2026)."
+    importance: 4
+    flexibility: "1News reported a three-year grace period; detail on how it fits with 2029 is unclear. Peters also signalled benefits should require citizenship."
+    status: verified
+    source: https://1news.co.nz/2026/09/06/only-citizens-would-get-nz-super-under-nz-first-campaign-policy/
+  - area: economy_tax
+    position: "Cut company tax from 28% to 20% for firms with annual turnover under $30 million; NZ First puts the initial cost at about $1bn a year, 'more than covered' in the medium term (announced 24 Sep 2026)."
+    importance: 4
+    flexibility: "none stated; a phased or lower-threshold version is plausible (inferred)"
+    status: verified
+    source: https://www.interest.co.nz/public-policy/140402/nz-first-wants-lower-company-tax-rate-20-28-companies-turnover-under-30
+  - area: economy_tax
+    position: "50% targeted accelerated depreciation for the manufacturing and export sector (announced 23 Oct 2026)."
+    importance: 3
+    flexibility: "none stated"
+    status: unverified
+    source: https://www.nzfirst.nz/nzfirst_policy_announcement_50_targeted_accelerated_depreciation_for_manufacturing_and_export_sector
+  - area: economy_tax
+    position: "Split Foodstuffs into two national co-ops (New World/Four Square and Pak'nSave) by legislation, with no review condition; Commerce Act penalties to Australian levels (up to $10m, three times the gain or 10% of turnover); Groceries Commissioner able to make binding decisions and impose penalties."
+    importance: 4
+    flexibility: "National's version is the same split conditional on a six-month Commerce Commission review, a likely meeting point (inferred)."
+    status: verified
+    source: https://www.scoop.co.nz/stories/PA2604/S00094/nz-first-campaign-policy-announcement-nz-first-will-break-up-the-supermarket-duopoly-bring-food-prices-down-for-kiwis.htm
+  - area: economy_tax
+    position: "Vertical structural separation of the electricity gentailers (generation split from retail), campaign launched 22 Mar 2026; plus a $1bn national survey of oil, gas, geothermal and carbon-storage resources."
+    importance: 4
+    flexibility: "National, ACT and Opportunity all oppose gentailer separation, so a review or stronger market-power enforcement is the likely fallback (inferred)."
+    status: verified
+    source: https://www.simpsongrierson.com/insights-news/legal-updates/election-2026-competition-policy-recap
+  - area: economy_tax
+    position: "Buy BNZ back from National Australia Bank and merge it with Kiwibank into a Crown-owned 'National Bank of New Zealand', funded by sovereign bonds, Crown debt, the Future Fund and ACC; no asset sales including Kiwibank and Air New Zealand."
+    importance: 3
+    flexibility: "none stated; cost unpublished, so a study or Kiwibank capital boost is a possible trade (inferred)"
+    status: verified
+    source: https://www.odt.co.nz/node/3632670
+  - area: spending
+    position: "Compulsory KiwiSaver for the workforce with employee and employer rates rising to 10%; enrol every citizen at birth with a one-off $1,000 Crown contribution."
+    importance: 3
+    flexibility: "National and Opportunity also back compulsory KiwiSaver; NZ First has accused National of copying it (ODT/RNZ 30 Nov)."
+    status: verified
+    source: https://www.odt.co.nz/node/3632670
+  - area: spending
+    position: "Increase Working for Families and the minimum wage (announced 10 Oct 2026); fund NZ Coastguard and the gaming industry; Christchurch commuter rail and a ten-point rail policy."
+    importance: 2
+    flexibility: "none stated"
+    status: unverified
+    source: https://www.nzfirst.nz/news
+  - area: climate_environment
+    position: "Remove the ETS charge from fuel, which it says added 12c a litre to petrol and 14c to diesel over the past year (announced 24 Oct 2026)."
+    importance: 3
+    flexibility: "Timing is 'over the next term', so a phased reduction fits (inferred)."
+    status: verified
+    source: https://www.nzfirst.nz/nzfirst_to_remove_climate_tax_from_fuel
+  - area: climate_environment
+    position: "Leave the Paris Agreement."
+    importance: 3
+    flexibility: "Sat in a government that stayed in Paris 2023-26; in 2025 Peters framed it as needing a 'realistic analysis' and talks with Pacific leaders rather than demanding exit (inferred that staying is tolerable)."
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - area: climate_environment
+    position: "Opposes ending or phasing out bottom trawling; Shane Jones says either would cause 'fiscal carnage' worth 'well north' of $1bn and calls a deadline 'delusional'."
+    importance: 5
+    flexibility: "Jones says phasing out and termination have the same effect; reporting says NZ First would want a lot in return to concede anything (RNZ via ODT, inferred)."
+    status: verified
+    source: https://1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/
+  - area: treaty_maori
+    position: "Abolish the Waitangi Tribunal by legislation about 100 days after the election, replacing it with a Treaty of Waitangi Completion Commission to finish pre-2008 claims; contemporary claims to go to Te Puni Kokiri."
+    importance: 4
+    flexibility: "ACT wants the same end point; limiting contemporary jurisdiction first is a possible staging (inferred)."
+    status: verified
+    source: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/27/nz-nationalist-party-vows-to-scrap-longtime-indigenous-tribunal
+  - area: treaty_maori
+    position: "Opposes co-governance, the UN Declaration on the Rights of Indigenous Peoples and references to Treaty principles in legislation."
+    importance: 4
+    flexibility: "none stated"
+    status: verified
+    source: https://www.odt.co.nz/node/3632670
+  - area: democracy_integrity
+    position: "Referendum on whether the Maori electorate seats are still needed (campaign announced 12 Feb 2026); binding status and timing not stated."
+    importance: 3
+    flexibility: "Not stated as binding; a non-binding or later referendum fits the wording (inferred)."
+    status: verified
+    source: https://www.nzfirst.nz/nz_first_to_campaign_for_referendum_on_maori_seats
+  - area: treaty_maori
+    position: "Disestablish Auckland Council's Independent Maori Statutory Board (campaign announced 18 Jun 2026)."
+    importance: 2
+    flexibility: "none stated"
+    status: unverified
+    source: https://www.nzfirst.nz/news
+  - area: democracy_integrity
+    position: "Restrict voting in general elections to citizens (campaign announced 5 Jul 2026)."
+    importance: 3
+    flexibility: "none stated"
+    status: unverified
+    source: https://www.nzfirst.nz/news
+  - area: democracy_integrity
+    position: "Repeal the Regulatory Standards Act 2025, which NZ First voted for at third reading; Peters said on 20 Nov 2025 it would be repealed if NZ First were re-elected."
+    importance: 3
+    flexibility: "ACT owns the Act; amendment rather than repeal is a plausible trade (inferred)."
+    status: verified
+    source: https://en.wikipedia.org/wiki/New_Zealand_First
+  - area: law_order
+    position: "Three degrees of murder (life without parole; 30-year and 10-year minimums), minimum non-parole for murder from 10 to 20 years, non-plea sentence discounts capped at 10%, parole at 75% of long sentences, life imprisonment for child rape."
+    importance: 4
+    flexibility: "none stated"
+    status: verified
+    source: https://www.nzfirst.nz/nzfirst_law_and_order_policy_announcement_tougher_sentences_degrees_of_murder_smashing_organised_crime_life_means_life
+  - area: law_order
+    position: "A dedicated organised crime agency with its own minister; abolish the Serious Fraud Office and fold it into a specialised Police division; 'all gangs should be terror entities' campaign."
+    importance: 3
+    flexibility: "none stated"
+    status: verified
+    source: https://www.nzfirst.nz/nzfirst_law_and_order_policy_announcement_tougher_sentences_degrees_of_murder_smashing_organised_crime_life_means_life
+  - area: health
+    position: "'Make NZ Healthy' plan: put prevention and metabolic health at the centre, redirect a small share of the ~$33bn health budget to nutrition research, review dietary guidelines, remove Medsafe and Pharmac barriers to safe nutrients, cut GP admin and add health coaches (announced 20 Sep 2026)."
+    importance: 2
+    flexibility: "No dollar figures; fits inside any health plan (inferred)."
+    status: verified
+    source: https://www.nzfirst.nz/nzfirst_campaign_announcement_the_plan_to_make_nz_healthy
+  - area: other
+    position: "Return 50% of mining royalties to the regions; Marsden Point special economic zone; 'use it or lose it' dairy policy."
+    importance: 3
+    flexibility: "none stated"
+    status: unverified
+    source: https://www.nzfirst.nz/news
+  - area: foreign_defence
+    position: "Peters has repeatedly protected the foreign ministry from public-service cuts; NZ First criticised the India FTA (used 'agree to disagree' in Dec 2025) over migration and student work rights."
+    importance: 3
+    flexibility: "Unlikely to oppose wider public sector reform (ODT/RNZ 30 Nov)."
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+issue_stances:
+  new_taxes:
+    preferred: none
+    acceptable: [none]
+    importance: 3
+    red_line: false
+    note: "Campaigned on tax cuts (20% SME company rate) not new taxes; no stated position on a land or capital gains tax found (inferred)."
+    status: inferred
+    source: https://www.interest.co.nz/public-policy/140402/nz-first-wants-lower-company-tax-rate-20-28-companies-turnover-under-30
+  paris_agreement:
+    preferred: withdraw
+    acceptable: [withdraw, renegotiate, stay]
+    importance: 3
+    red_line: false
+    note: "Wants to leave Paris (verified, ODT/RNZ 30 Nov), but stayed in it through 2023-26 and Peters' 2025 line was talks with the Pacific, so staying is tolerable (inferred)."
+    status: verified
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  climate_commission:
+    preferred: weaken
+    acceptable: [weaken, keep_independent, scrap]
+    importance: 2
+    red_line: false
+    note: "No NZ First statement on the Climate Change Commission found this pass; preference inferred from its anti-ETS and anti-Paris stance (inferred)."
+    status: inferred
+    source: null
+  bottom_trawling:
+    preferred: no_ban
+    acceptable: [no_ban]
+    importance: 5
+    red_line: false
+    note: "Jones: phase-out or termination both mean 'fiscal carnage' over $1bn (verified); not formally declared a bottom line, and RNZ says NZ First would want a lot in return to concede (inferred)."
+    status: verified
+    source: https://1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/
+  waitangi_tribunal:
+    preferred: wind_up
+    acceptable: [wind_up, limit]
+    importance: 4
+    red_line: false
+    note: "Pledged to replace the Tribunal with a Treaty of Waitangi Completion Commission within about 100 days (verified); limiting contemporary jurisdiction as a first step would fit (inferred)."
+    status: verified
+    source: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/27/nz-nationalist-party-vows-to-scrap-longtime-indigenous-tribunal
+  treaty_constitution:
+    preferred: remove_clauses
+    acceptable: [remove_clauses, review_clauses]
+    importance: 4
+    red_line: false
+    note: "Opposes references to Treaty principles in legislation (verified); but voted down ACT's Treaty Principles Bill at second reading, so it prefers its own route over ACT's (verified vote; motive inferred)."
+    status: verified
+    source: https://www.odt.co.nz/node/3632670
+  maori_seats:
+    preferred: referendum
+    acceptable: [referendum, status_quo]
+    importance: 3
+    red_line: false
+    note: "Campaigned for a referendum on the Maori seats, binding status not stated (verified); not listed as a bottom line (inferred)."
+    status: verified
+    source: https://www.nzfirst.nz/nz_first_to_campaign_for_referendum_on_maori_seats
+  competition:
+    preferred: structural_separation
+    acceptable: [structural_separation, stronger_powers]
+    importance: 4
+    red_line: false
+    note: "Wants Foodstuffs split without a review and gentailers separated (verified); National backs a conditional Foodstuffs split and Opportunity wants Commission power to force separation, so the supermarket part is close to agreed (inferred)."
+    status: verified
+    source: https://www.simpsongrierson.com/insights-news/legal-updates/election-2026-competition-policy-recap
+  lobbying_donations:
+    preferred: status_quo
+    acceptable: [status_quo, register_only]
+    importance: 1
+    red_line: false
+    note: "No NZ First position found this pass (unverified); low salience assumed."
+    status: unverified
+    source: null
+  health_plan:
+    preferred: funding_boost
+    acceptable: [funding_boost, cross_party_10yr, status_quo]
+    importance: 2
+    red_line: false
+    note: "Its 'Make NZ Healthy' plan is about prevention and nutrition and does not mention a cross-party plan (verified); a cross-party plan is not opposed in anything read (inferred)."
+    status: inferred
+    source: https://www.nzfirst.nz/nzfirst_campaign_announcement_the_plan_to_make_nz_healthy
+  kiwisaver:
+    preferred: compulsory_higher
+    acceptable: [compulsory_higher, employer_6pct]
+    importance: 3
+    red_line: false
+    note: "Compulsory KiwiSaver with rates rising to 10%, plus enrolment at birth with $1,000 (verified)."
+    status: verified
+    source: https://www.odt.co.nz/node/3632670
+  immigration:
+    preferred: hard_cap
+    acceptable: [hard_cap, tighter]
+    importance: 5
+    red_line: false
+    note: "20,000 resident-visa cap via referendum and wants the Immigration portfolio (verified); not declared a bottom line, and the referendum framing leaves room (inferred)."
+    status: verified
+    source: https://www.nzfirst.nz/nz_first_announces_immigration_reform_policies
+  fiscal:
+    preferred: moderate_restraint
+    acceptable: [moderate_restraint, deep_cuts]
+    importance: 2
+    red_line: false
+    note: "Has $1bn+ spending and tax pledges and protects MFAT, but is unlikely to oppose public sector reform (ODT/RNZ 30 Nov; position inferred)."
+    status: inferred
+    source: https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  law_and_order:
+    preferred: tougher
+    acceptable: [tougher]
+    importance: 4
+    red_line: false
+    note: "Degrees of murder, life means life, 10% discount cap (verified); voted for three strikes and the gang patch ban (verified)."
+    status: verified
+    source: https://www.nzfirst.nz/nzfirst_law_and_order_policy_announcement_tougher_sentences_degrees_of_murder_smashing_organised_crime_life_means_life
+  regulatory_standards:
+    preferred: repeal
+    acceptable: [repeal, keep]
+    importance: 3
+    red_line: false
+    note: "Peters promised repeal on 20 Nov 2025 after voting for it at third reading (verified); not a stated bottom line (inferred)."
+    status: verified
+    source: https://en.wikipedia.org/wiki/New_Zealand_First
+  foreign_minister:
+    preferred: peters
+    acceptable: [peters]
+    importance: 5
+    red_line: false
+    note: "Peters is caretaker Foreign Minister and Opportunity's veto of him is its sharpest bottom line (verified); NZ First has said nothing public, but given his reported need for respect, conceding to Wong would cost face heavily (inferred)."
+    status: inferred
+    source: https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  deal_structure:
+    preferred: bilateral
+    acceptable: [bilateral, joint_agreement]
+    importance: 2
+    red_line: false
+    note: "Negotiating bilaterally with National and has not met Opportunity (verified); in 2023 Peters was 'relaxed' about one deal or two; a bilateral deal avoids signing with Opportunity (inferred)."
+    status: inferred
+    source: https://www.farmersweekly.co.nz/politics/national-pursues-separate-deals-in-coalition-talks/
+red_lines:
+  - text: "Will not work with Labour: Peters said before the election that 'nothing has changed' since his 2022 rule-out, and he has rebuffed the Iwi Chairs Forum call to talk to Labour."
+    status: verified
+    source: https://thespinoff.co.nz/politics/30-10-2026/a-definitive-guide-of-election-2026-rule-outs-as-of-right-now
+  - text: "Ruled out Opportunity before the election ('long ago ruled out working with this bunch of pinko communists', on X). The right cannot reach 66 seats without Opportunity's votes or abstention, so this has to bend into at least tolerance (inferred)."
+    status: verified
+    source: https://thespinoff.co.nz/politics/30-10-2026/a-definitive-guide-of-election-2026-rule-outs-as-of-right-now
+  - text: "No ban or phase-out of bottom trawling (Jones). Not formally labelled a bottom line by the party."
+    status: inferred
+    source: https://1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/
+  - text: "Peters keeping Foreign Affairs. No public statement from NZ First; inferred from Opportunity's veto and Peters' record."
+    status: inferred
+    source: https://thespinoff.co.nz/politics/02-12-2026/the-owl-the-pussycat-and-winston-peters-negotiation-playbook
+voting_record:
+  - item: "Treaty Principles Bill, first reading (68-54)"
+    vote: for
+    date: 2024-11-14
+    status: verified
+    source: https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - item: "Treaty Principles Bill, second reading (11-112, bill defeated)"
+    vote: against
+    date: 2025-04-10
+    status: verified
+    source: https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - item: "Regulatory Standards Bill, third reading"
+    vote: for
+    date: 2025-11-13
+    status: verified
+    source: https://en.wikipedia.org/wiki/New_Zealand_First
+  - item: "Fast-track Approvals Bill, third reading (party lines)"
+    vote: for
+    date: 2024-12-17
+    status: verified
+    source: https://en.wikipedia.org/wiki/Fast-track_Approvals_Act_2024
+  - item: "Gangs Legislation Amendment Bill (gang patch ban), passed into law"
+    vote: for
+    date: 2024-09-19
+    status: verified
+    source: https://www.rnz.co.nz/news/top/528460/coalition-s-gang-legislation-passes-into-law-banning-patches-in-public-places
+  - item: "Sentencing (Reinstating Three Strikes) Amendment Bill, third reading (68-43)"
+    vote: for
+    date: 2024-12-13
+    status: verified
+    source: https://en.wikipedia.org/wiki/Sentencing_(Reinstating_Three_Strikes)_Amendment_Act_2024
+  - item: "English Language Act 2026 (passed with coalition and Labour support)"
+    vote: for
+    date: 2026-07-30
+    status: verified
+    source: https://en.wikipedia.org/wiki/New_Zealand_First
+  - item: "Smokefree Environments repeal under urgency"
+    vote: for
+    date: 2024-02
+    status: unverified
+    source: null
+  - item: "Local Government (Electoral Matters) Amendment Bill restoring Maori ward referendums (a 2023 coalition commitment)"
+    vote: for
+    date: 2024-07
+    status: unverified
+    source: https://en.wikipedia.org/wiki/New_Zealand_First
+coalition_stance:
+  prefers: [national, act]
+  open_to: [top]
+  rules_out:
+    - party: labour
+      firmness: hard
+      status: verified
+      source: https://thespinoff.co.nz/politics/30-10-2026/a-definitive-guide-of-election-2026-rule-outs-as-of-right-now
+    - party: top
+      firmness: soft
+      status: verified
+      source: https://thespinoff.co.nz/politics/30-10-2026/a-definitive-guide-of-election-2026-rule-outs-as-of-right-now
+    - party: te-pati-maori
+      firmness: soft
+      status: unverified
+      source: null
+  arrangements: [coalition]
+  wants:
+    - "Immigration portfolio for a NZ First minister (verified, party policy page)"
+    - "Peters to keep Foreign Affairs (inferred)"
+    - "Cabinet places under a comprehensive coalition agreement (ODT/RNZ 27 Nov, inferred)"
+    - "Not to be treated as on a par with Opportunity; Peters reportedly irritated at being listed alongside Wong (Spinoff 2 Dec, reported)"
+  note: >-
+    Peters' only post-election statement (about 1-2 Dec) committed NZ First to "a stable and lasting
+    centre-right government" with National and ACT and did not mention Opportunity (verified, Spinoff
+    2 Dec). Opportunity's rule-out was pre-election; Opportunity is listed as open_to only because the
+    seat maths force at least tolerance of its votes or abstention (inferred). No NZ First rule-out of
+    the Greens or Te Pati Maori was recorded by The Spinoff's 30 Oct guide, so the TPM line from the
+    earlier sheet stays unverified. Labour's caucus kept its own rule-out of NZ First on 1-2 Dec.
+recent_news:
+  - date: 2026-12-16
+    summary: "Wong confirmed Opportunity still has not talked to NZ First ('No, we haven't'); says it will sit down with ACT and NZ First 'in due course, if they are open to that'."
+    source: https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/
+  - date: 2026-12-14
+    summary: "Luxon confirms separate bilateral deals; NZ First brought about 160 policy items (as did ACT) against National's ~260; Parliament must sit by 14 January."
+    source: https://www.farmersweekly.co.nz/politics/national-pursues-separate-deals-in-coalition-talks/
+  - date: 2026-12-11
+    summary: "Jones warns ending or phasing out bottom trawling would be 'fiscal carnage' worth 'well north' of $1bn; Opportunity declines to comment."
+    source: https://1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/
+  - date: 2026-12-11
+    summary: "Opportunity says its veto of Peters as foreign minister remains a bottom line; Peters and Jones photographed lunching in the Beehive, possibly with a list of Opportunity's bottom lines. Curia poll (10 Dec) has NZ First on 9.3%."
+    source: https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  - date: 2026-12-11
+    summary: "Interest.co.nz/The Post report Luxon and Peters met for only eight minutes; Peters' choice is a deal with National and ACT or forcing a second election."
+    source: https://www.interest.co.nz/public-policy/141481/tortoise-talks-luxon-rejects-claims-slowdown-next-government-may-hinge-whether
+  - date: 2026-12-02
+    summary: "Peters' first post-result statement backs 'a stable and lasting centre-right government' with National and ACT, without naming Opportunity; Labour caucus upholds its rule-out of NZ First despite the Iwi Chairs Forum letter."
+    source: https://thespinoff.co.nz/politics/02-12-2026/what-the-hell-is-going-on-with-labour-and-nz-first
+  - date: 2026-12-01
+    summary: "Bryce Edwards: NZ First's leverage is timing and price, its aim to stop Opportunity becoming the kingmaker; Peters met Seymour and Jones and got 'quite far' on policy and process."
+    source: https://www.democracyproject.org.nz/p/democracy-briefing-how-nz-first-is
+  - date: 2026-11-27
+    summary: "Final count: NZ First 9.60%, 12 list seats, unchanged from election night. Party email to members says the team is 'ready to go'; Peters negotiating with chief of staff Darroch Ball and Jones (expected)."
+    source: https://www.odt.co.nz/news/national/heres-what-to-expect-from-coalition-talks-ifrbget5
+leader_style: >-
+  Reported as secretive and patient: keeps partners guessing, is ready to walk away (threatened the
+  crossbenches in 2005 and 2023), rebukes partners who presume, and "craves respect" (Spinoff 2 Dec,
+  citing a former aide, Wayne Eagleson and Mike Munro's memoir). He went silent for weeks after the
+  2026 result and is reported to be freezing Opportunity out as he froze out the Greens in 2017, and to
+  be irritated at being placed on a par with "newcomer" Qiulae Wong (Spinoff 2 Dec). Commentators
+  read his main aim as stopping Opportunity replacing NZ First as the party that decides who governs,
+  and his leverage as the threat of a second election plus control over timing and price (Democracy
+  Project 1 Dec). He is described as cautious about actually triggering a second election (Andrew
+  Ketels, same source). Characterisation, not fact.
+negotiation_notes:
+  must_win:
+    - "A visible immigration win: the 20,000 cap or a referendum on it, and the Immigration portfolio"
+    - "Respect and seniority for Peters: Foreign Affairs or an equivalent he chooses, and no appearance of taking orders from Opportunity"
+    - "No bottom trawling ban or phase-out (Jones, Fisheries)"
+    - "Citizens-first measures (NZ Super for citizens from 2029, welfare stand-down)"
+    - "Supermarket break-up and a move on power prices"
+  could_trade:
+    - "Leaving Paris (stayed in it 2023-26)"
+    - "Repeal of the Regulatory Standards Act"
+    - "Gentailer separation (no partner supports it), in return for a review or other power-price action"
+    - "The BNZ buyback and Crown bank (uncosted)"
+    - "Health and social pledges (Make NZ Healthy, Working for Families, rail)"
+    - "Timing of the Waitangi Tribunal abolition (limit first, wind up later)"
+  pressure_points:
+    - "Seat maths: National, ACT and NZ First have 65 of 66; it needs Opportunity's votes or abstention"
+    - "Deadlines: Luxon wants a deal before Christmas, Parliament must sit by 14 January 2027"
+    - "Polls: Curia 10 Dec has NZ First at 9.3%, and a second election is projected to cost the right bloc seats"
+    - "Labour has kept its rule-out, so NZ First has no credible left alternative"
+    - "Disappointed incoming MPs and internal discipline (the Michael Laws comments Peters called 'absolutely disgusting')"
+gaps:
+  - "No public list of NZ First's ~160 negotiating items or its portfolio asks beyond the Immigration pledge."
+  - "No December 2026 Peters quote naming Opportunity or Wong was found; the earlier sheet's 'Opportunist Party' line could not be verified."
+  - "Whether NZ First would accept Opportunity's votes via confidence and supply or abstention only."
+  - "NZ First positions on the Climate Change Commission, lobbying and donations, and a cross-party health plan."
+  - "SME tax, Super and several 2026 policy pages on nzfirst.nz would not load; some items rest on page titles only (marked unverified)."
+  - "Smokefree repeal and Maori wards votes not checked against Hansard."
+  - "Te Pati Maori rule-out from the earlier sheet not confirmed."
+  - "Fluoride removal and vaccine-injury inquiry from the earlier sheet not confirmed this pass."
+sources:
+  - https://www.1news.co.nz/2026/11/27/the-special-votes-are-in-whats-changed-since-election-night/
+  - https://www.interest.co.nz/public-policy/141255/election-results-opportunity-path-power-right-after-special-votes-see-national
+  - https://www.odt.co.nz/news/national/election-2026-final-results-released-f6ydj3qq
+  - https://www.nzfirst.nz/news
+  - https://www.nzfirst.nz/nz_first_announces_immigration_reform_policies
+  - https://www.nzfirst.nz/nz_first_to_campaign_for_referendum_on_maori_seats
+  - https://www.nzfirst.nz/nzfirst_campaign_announcement_the_plan_to_make_nz_healthy
+  - https://www.nzfirst.nz/nzfirst_to_remove_climate_tax_from_fuel
+  - https://www.nzfirst.nz/nzfirst_law_and_order_policy_announcement_tougher_sentences_degrees_of_murder_smashing_organised_crime_life_means_life
+  - https://www.nzfirst.nz/nzfirst_policy_announcement_50_targeted_accelerated_depreciation_for_manufacturing_and_export_sector
+  - https://1news.co.nz/2026/09/06/only-citizens-would-get-nz-super-under-nz-first-campaign-policy/
+  - https://www.interest.co.nz/public-policy/140402/nz-first-wants-lower-company-tax-rate-20-28-companies-turnover-under-30
+  - https://www.scoop.co.nz/stories/PA2604/S00094/nz-first-campaign-policy-announcement-nz-first-will-break-up-the-supermarket-duopoly-bring-food-prices-down-for-kiwis.htm
+  - https://www.simpsongrierson.com/insights-news/legal-updates/election-2026-competition-policy-recap
+  - https://www.odt.co.nz/node/3632670
+  - https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/27/nz-nationalist-party-vows-to-scrap-longtime-indigenous-tribunal
+  - https://www.rnz.co.nz/international/pacific-news/573981/winston-peters-wants-talanoa-with-pacific-leaders-on-paris-agreement
+  - https://en.wikipedia.org/wiki/Treaty_Principles_Bill
+  - https://en.wikipedia.org/wiki/New_Zealand_First
+  - https://en.wikipedia.org/wiki/Fast-track_Approvals_Act_2024
+  - https://en.wikipedia.org/wiki/Sentencing_(Reinstating_Three_Strikes)_Amendment_Act_2024
+  - https://www.rnz.co.nz/news/top/528460/coalition-s-gang-legislation-passes-into-law-banning-patches-in-public-places
+  - https://thespinoff.co.nz/politics/30-10-2026/a-definitive-guide-of-election-2026-rule-outs-as-of-right-now
+  - https://thespinoff.co.nz/politics/02-12-2026/the-owl-the-pussycat-and-winston-peters-negotiation-playbook
+  - https://thespinoff.co.nz/politics/02-12-2026/what-the-hell-is-going-on-with-labour-and-nz-first
+  - https://thespinoff.co.nz/politics/11-12-2026/theres-something-about-opportunity-a-new-poll-the-foreign-minister-rule-out-and-a-negotiation-update
+  - https://www.democracyproject.org.nz/p/democracy-briefing-how-nz-first-is
+  - https://www.interest.co.nz/public-policy/141481/tortoise-talks-luxon-rejects-claims-slowdown-next-government-may-hinge-whether
+  - https://1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/
+  - https://www.1news.co.nz/2026/12/10/difficult-issues-raised-as-opportunity-holds-meetings-with-national/
+  - https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/
+  - https://www.odt.co.nz/news/national/what-could-go-wrong-in-four-party-talks-b45hsnyb
+  - https://www.odt.co.nz/news/national/heres-what-to-expect-from-coalition-talks-ifrbget5
+  - https://www.farmersweekly.co.nz/politics/national-pursues-separate-deals-in-coalition-talks/
+  - https://islandsbusiness.com/pacnews/pacnews-two-14-december-2026/
+  - https://www.stuff.co.nz/politics/361068470/opportunity-goes-quiet-not-talking-act-or-nz-first

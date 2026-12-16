@@ -1,0 +1,68 @@
+"""Command line: python -m maijarium run scenarios/nz-coalition-2026 --runs 20"""
+from __future__ import annotations
+
+import argparse
+import sys
+import time
+from pathlib import Path
+
+from .brains import ClaudeBrain, StubBrain
+from .engine import run_many
+from .report import write_outputs
+from .scenario import load_scenario
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="maijarium", description=__doc__)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("run", help="run a scenario pack several times and summarise the patterns")
+    r.add_argument("scenario", help="path to a scenario pack folder")
+    r.add_argument("--runs", type=int, default=20)
+    r.add_argument("--seed", type=int, default=1, help="first seed; run i uses seed+i")
+    r.add_argument("--stub", action="store_true", help="play the actors with simple rules instead of Claude (free)")
+    r.add_argument("--model", default="claude-opus-5-5", help="model for the actors")
+    r.add_argument("--referee-model", default=None, help="model for the referee's narration (default: same)")
+    r.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
+    r.add_argument("--parallel", type=int, default=1, help="runs at once")
+    r.add_argument("--verified-only", action="store_true", help="drop inferred stances and leader style")
+    r.add_argument("--soft-rule-outs", action="store_true", help="let parties break their firm rule-outs")
+    r.add_argument("--soft-red-lines", action="store_true", help="let parties break their red lines")
+    r.add_argument("--out", default=None, help="output folder (default runs/<scenario>-<time>)")
+    a = ap.parse_args(argv)
+
+    scn = load_scenario(a.scenario, verified_only=a.verified_only,
+                        soft_rule_outs=a.soft_rule_outs, soft_red_lines=a.soft_red_lines)
+    if a.stub:
+        factory, name = StubBrain, "stub"
+    else:
+        brains: list[ClaudeBrain] = []
+
+        def factory():
+            b = ClaudeBrain(model=a.model, referee_model=a.referee_model, effort=a.effort)
+            brains.append(b)
+            return b
+        name = a.model
+    out = Path(a.out or f"runs/{scn.id}-{time.strftime('%Y%m%d-%H%M%S')}")
+
+    done = 0
+
+    def tick(res):
+        nonlocal done
+        done += 1
+        print(f"[{done}/{a.runs}] seed {res.seed}: {res.label} after {res.rounds} rounds", file=sys.stderr)
+
+    results = run_many(scn, factory, a.runs, base_seed=a.seed, parallel=a.parallel, on_done=tick)
+    results.sort(key=lambda x: x.seed)
+    write_outputs(scn, results, name, out)
+    print((out / "summary.md").read_text())
+    if not a.stub:
+        calls = sum(b.usage["calls"] for b in brains)
+        tin = sum(b.usage["input_tokens"] for b in brains)
+        tout = sum(b.usage["output_tokens"] for b in brains)
+        print(f"Claude calls: {calls}, input tokens {tin:,} (plus cached reads), output tokens {tout:,}", file=sys.stderr)
+    print(f"Transcripts and summary written to {out}/", file=sys.stderr)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
