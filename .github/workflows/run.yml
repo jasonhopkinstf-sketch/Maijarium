@@ -3,12 +3,15 @@
 #
 # Started from Maijel (workflow_dispatch), from the Actions tab, or by a push to a branch
 # whose commit message contains [haiku-test] (used to test before merging).
+# 0.3.0: while a batch runs, each turn is pushed to the branch live-<run id> for Maijel's live view.
+# A push with [live-stub] in its message plays the talks with the free stub, slowed down, to test that
+# without spending anything; its results are not published.
 # The Anthropic key lives only in this repo's ANTHROPIC_API_KEY secret.
 name: Run Maijarium
 
 run-name: >-
   ${{ github.event_name == 'workflow_dispatch'
-      && format('Maijarium {0} x{1} {2}', inputs.model, inputs.runs, inputs.request)
+      && format('Maijarium {0} x{1} {2} r{3}', inputs.model, inputs.runs, inputs.request, inputs.rounds)
       || 'Maijarium Haiku test' }}
 
 on:
@@ -23,6 +26,10 @@ on:
         description: How many runs of the talks (1 to 20)
         type: number
         default: 5
+      rounds:
+        description: Rounds of talks per run (2 to 20; 8 is the pack's own dates)
+        type: number
+        default: 8
       effort:
         description: How hard each model thinks
         type: choice
@@ -33,19 +40,24 @@ on:
         type: string
         default: ""
   push:
-    branches-ignore: [main, results]
+    branches-ignore: [main, results, "live-*"]
 
 permissions:
   contents: write
 
 jobs:
   run:
-    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[haiku-test]')
+    if: >-
+      github.event_name == 'workflow_dispatch'
+      || contains(github.event.head_commit.message, '[haiku-test]')
+      || contains(github.event.head_commit.message, '[live-stub]')
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
       MODEL: ${{ inputs.model || 'claude-haiku-5-5' }}
-      RUNS: ${{ inputs.runs || 5 }}
+      RUNS: ${{ inputs.runs || (contains(github.event.head_commit.message, '[live-stub]') && 2) || 5 }}
+      STUB: ${{ github.event_name != 'workflow_dispatch' && contains(github.event.head_commit.message, '[live-stub]') && '1' || '' }}
+      ROUNDS: ${{ inputs.rounds || 8 }}
       EFFORT: ${{ inputs.effort || 'medium' }}
       REQUEST: ${{ inputs.request }}
     steps:
@@ -62,26 +74,42 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          if [ -z "${ANTHROPIC_API_KEY}" ]; then
+          if [ -z "${ANTHROPIC_API_KEY}" ] && [ -z "$STUB" ]; then
             echo "::error::The ANTHROPIC_API_KEY repository secret is missing."
             exit 1
           fi
-          echo "ANTHROPIC_API_KEY is set."
+          [ -n "$STUB" ] && echo "Free stub test: no key needed." || echo "ANTHROPIC_API_KEY is set."
           case "$RUNS" in ''|*[!0-9]*) echo "::error::runs must be a whole number"; exit 1;; esac
           if [ "$RUNS" -lt 1 ] || [ "$RUNS" -gt 20 ]; then echo "::error::runs must be 1 to 20"; exit 1; fi
+          case "$ROUNDS" in ''|*[!0-9]*) echo "::error::rounds must be a whole number"; exit 1;; esac
+          if [ "$ROUNDS" -lt 2 ] || [ "$ROUNDS" -gt 20 ]; then echo "::error::rounds must be 2 to 20"; exit 1; fi
           case "$REQUEST" in *[!A-Za-z0-9-]*) echo "::error::request may only hold letters, digits and hyphens"; exit 1;; esac
 
-      - name: Run the talks
+      - name: Run the talks (and push each turn to the live-<run id> branch as it happens)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LIVE_TOKEN: ${{ github.token }}
         run: |
           PAR=$(( RUNS < 5 ? RUNS : 5 ))
-          python -m maijarium run scenarios/nz-coalition-2026 \
-            --model "$MODEL" --runs "$RUNS" --effort "$EFFORT" --parallel "$PAR" \
-            --out "out/$GITHUB_RUN_ID"
-          cat "out/$GITHUB_RUN_ID/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          OUT="out/$GITHUB_RUN_ID"
+          mkdir -p "$OUT/live"
+          tools/push_live.sh "$OUT/live" "live-$GITHUB_RUN_ID" &
+          PUSHER=$!
+          BRAIN=(--model "$MODEL" --effort "$EFFORT")
+          if [ -n "$STUB" ]; then BRAIN=(--stub); export MAIJARIUM_STUB_DELAY=1; fi
+          set +e
+          env -u LIVE_TOKEN python -m maijarium run scenarios/nz-coalition-2026 \
+            "${BRAIN[@]}" --runs "$RUNS" --rounds "$ROUNDS" --parallel "$PAR" --out "$OUT"
+          STATUS=$?
+          set -e
+          kill "$PUSHER" 2>/dev/null || true
+          wait "$PUSHER" 2>/dev/null || true
+          tools/push_live.sh "$OUT/live" "live-$GITHUB_RUN_ID" --once
+          [ -f "$OUT/summary.md" ] && cat "$OUT/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          exit $STATUS
 
       - name: Keep the raw records for 30 days
+        if: env.STUB == ''
         uses: actions/upload-artifact@v4
         with:
           name: maijarium-${{ github.run_id }}
@@ -89,6 +117,7 @@ jobs:
           retention-days: 30
 
       - name: Publish to the results branch
+        if: env.STUB == ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -116,3 +145,14 @@ jobs:
           done
           echo "::error::Could not publish to the results branch."
           exit 1
+
+      - name: Remove the live branch (the results branch keeps the same files)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # a failed batch never reaches the results branch, so its live branch stays for a day to look at
+          if [ "${{ job.status }}" = "success" ]; then
+            git push -q "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+              --delete "live-$GITHUB_RUN_ID" 2>/dev/null || true
+          fi

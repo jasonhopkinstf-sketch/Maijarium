@@ -19,14 +19,16 @@ PRICES: dict[str, tuple[float, float]] = {
 # Models with server-side refusal fallback. Haiku 5.5 has none, so asking for it fails.
 FALLBACK_MODELS = {"claude-fable-5-2", "claude-fable-5-1", "claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5"}
 
-# A rough upper bound per run, from the Haiku test on Dec 16: up to 8 rounds of 7 actors
-# plus the referee is 64 calls; each reads about 10K tokens of brief (cached after the
-# first call per actor) plus about 3K of state, and writes about 1.5K (thinking included).
-CALLS_PER_RUN = 64
+# A rough upper bound per run, from the Haiku test on Dec 16: each round is 7 actors plus
+# the referee, 8 calls; each reads about 10K tokens of brief (cached after the first call
+# per actor) plus about 3K of state, and writes about 1.5K (thinking included). 0.3.0: the
+# round count is chosen per run, so the estimate takes it (8 rounds = the old 64 calls).
+CALLS_PER_ROUND = 8
+DEFAULT_ROUNDS = 8
+CALLS_PER_RUN = CALLS_PER_ROUND * DEFAULT_ROUNDS
 STATE_TOKENS = 3_000
 BRIEF_TOKENS = 10_000
 OUTPUT_TOKENS = 1_500
-CACHED_SHARE = 7 / 8  # each actor's brief is read from the cache on 7 of its 8 turns
 
 
 def cost_usd(model: str, usage: dict[str, int]) -> float | None:
@@ -39,15 +41,16 @@ def cost_usd(model: str, usage: dict[str, int]) -> float | None:
                   + usage.get("output_tokens", 0) * pout) / 1e6, 4)
 
 
-def estimate_usd(model: str, runs: int) -> float | None:
+def estimate_usd(model: str, runs: int, rounds: int = DEFAULT_ROUNDS) -> float | None:
     if model not in PRICES:
         return None
     pin, pout = PRICES[model]
+    cached = (rounds - 1) / rounds  # each actor's brief is read from the cache on all but its first turn
     per_call_in = (STATE_TOKENS * pin
-                   + BRIEF_TOKENS * (1 - CACHED_SHARE) * pin * 1.25
-                   + BRIEF_TOKENS * CACHED_SHARE * pin * 0.1)
+                   + BRIEF_TOKENS * (1 - cached) * pin * 1.25
+                   + BRIEF_TOKENS * cached * pin * 0.1)
     per_call = (per_call_in + OUTPUT_TOKENS * pout) / 1e6
-    return round(runs * CALLS_PER_RUN * per_call, 2)
+    return round(runs * CALLS_PER_ROUND * rounds * per_call, 2)
 
 
 def total_cost(usage_by_model: dict[str, dict[str, int]]) -> float | None:

@@ -1,0 +1,64 @@
+# Build the turn-by-turn replay files (live/) for batches that ran before 0.3.0, from their raw records
+# (the Actions artifact maijarium-<run id>, kept 30 days), and add them to the results branch.
+# Costs nothing: it calls no model. Run it from the Actions tab, or by a push whose commit message
+# contains [backfill].
+name: Backfill replays
+
+on:
+  workflow_dispatch:
+  push:
+    branches-ignore: [main, results, "live-*"]
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: results-branch-backfill
+
+jobs:
+  backfill:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[backfill]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install
+        run: pip install -e .
+      - name: Add replays to batches that have none
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          URL="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for i in 1 2 3 4 5; do
+            rm -rf pub raw
+            git clone -q --depth 1 --branch results "$URL" pub
+            added=0
+            for d in pub/runs/*/; do
+              id=$(basename "$d")
+              case "$id" in *[!0-9]*) continue;; esac
+              [ -f "$d/live/index.json" ] && continue
+              if ! gh run download "$id" -n "maijarium-$id" -D "raw/$id" >/dev/null 2>&1; then
+                echo "No raw records left for $id (they are kept 30 days)."
+                continue
+              fi
+              python tools/backfill_live.py scenarios/nz-coalition-2026 "raw/$id"
+              mkdir -p "$d/live"
+              cp raw/"$id"/live/*.json "$d/live/"
+              added=$((added + 1))
+            done
+            if [ "$added" -eq 0 ]; then echo "Nothing to add."; exit 0; fi
+            python tools/publish_results.py pub --reindex
+            git -C pub add -A
+            git -C pub commit -q -m "Replays for $added earlier batches"
+            if git -C pub push -q origin results; then echo "Added replays to $added batches."; exit 0; fi
+            sleep $(( i * 5 ))
+          done
+          echo "::error::Could not push to the results branch."
+          exit 1

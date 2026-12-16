@@ -62,7 +62,7 @@ Each batch also writes `results.json`: the summary, a line per run (outcome, the
 
 ### Cost
 
-Each actor turn is one Claude call with a cached system prompt of about 10,000 tokens (the party's full brief). A run is up to 8 rounds of 7 actors plus the referee. The CLI prints an upper-bound estimate before it starts and the real cost when it ends (`maijarium/cost.py`). Upper bounds at medium effort: 5 runs about $0.40 on Haiku 5.5, $8 on Sonnet 5.5 and $17 on Opus 5.5; 20 runs about $1.70, $33 and $66.
+Each actor turn is one Claude call with a cached system prompt of about 10,000 tokens (the party's full brief). A run is up to 8 rounds of 7 actors plus the referee (`--rounds 2..20` changes that; the estimate scales with it). The CLI prints an upper-bound estimate before it starts and the real cost when it ends (`maijarium/cost.py`). Upper bounds at medium effort: 5 runs about $0.40 on Haiku 5.5, $8 on Sonnet 5.5 and $17 on Opus 5.5; 20 runs about $1.70, $33 and $66.
 
 ## Running on GitHub, and from Maijel
 
@@ -71,7 +71,19 @@ Each actor turn is one Claude call with a cached system prompt of about 10,000 t
 - `index.json`: one line per batch, newest first.
 - `runs/<id>/results.json`, `summary.md` and `run-NNN.md` transcripts.
 
-Start it from the Actions tab (Run Maijarium, Run workflow: model, runs 1 to 20, effort), or from the Maijarium page in Maijel, which starts the same workflow and reads the `results` branch back. The raw per-turn records stay as an Actions artifact for 30 days.
+Start it from the Actions tab (Run Maijarium, Run workflow: model, runs 1 to 20, rounds 2 to 20, effort), or from the Maijarium page in Maijel, which starts the same workflow and reads the `results` branch back. The raw per-turn records stay as an Actions artifact for 30 days.
+
+### Rounds
+
+The pack's timeline has 8 steps from Wed 16 Dec to Tue 12 Jan. With another round count (`--rounds`), the rounds are spread evenly over the pack's `calendar` (16 Dec to 12 Jan), and each milestone (ACT's 20 December deadline, Christmas, Parliament by 14 January) is shown on the round that falls on its date, or on the first round after it as "since Sun 20 Dec: ...".
+
+### Watching the talks live (0.3.0)
+
+While a batch runs, the CLI rewrites `out/<id>/live/seed-NNN.json` after every turn, and the workflow pushes that folder every 10 seconds to the branch `live-<run id>` (one commit, force-pushed). Each file holds, round by round: the scene, what each party said and to whom, its private aim, its answers and any proposal it tabled, the referee's rulings (proposals not tabled and why, acceptances refused on red lines, answers to proposals no longer on the table, walk-outs, a government formed), and a standing of every open proposal. The "closest deal" is the valid open proposal with the largest share of its seats already signed, and that share (100 once a government forms) is the closeness meter Maijel draws round by round, with each party's stance toward that deal.
+
+When the batch ends the same files go to `runs/<id>/live/` on the `results` branch, for replay, and the live branch is deleted. `tools/backfill_live.py` and the "Backfill replays" workflow build the same files for batches that ran before 0.3.0, from their raw records (free; it calls no model).
+
+A push whose commit message contains `[live-stub]` tests all this with the free stub, slowed to one second a turn; its results are not published.
 
 ## Secrets
 

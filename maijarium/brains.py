@@ -10,7 +10,9 @@ Two kinds:
 from __future__ import annotations
 
 import json
+import os
 import random
+import time
 from itertools import combinations
 from typing import Any, Protocol
 
@@ -267,6 +269,9 @@ class StubBrain:
     name = "stub"
 
     def act(self, scn: Scenario, actor: Actor, view: dict[str, Any], rng: random.Random) -> dict[str, Any]:
+        # MAIJARIUM_STUB_DELAY (seconds per turn) slows the stub down to test the live view without spending anything
+        if os.environ.get("MAIJARIUM_STUB_DELAY"):
+            time.sleep(float(os.environ["MAIJARIUM_STUB_DELAY"]))
         rnd = view["round"]
         last = scn.max_rounds - 1
         pressure = rnd / max(last, 1)  # 0 at start, 1 at the deadline
