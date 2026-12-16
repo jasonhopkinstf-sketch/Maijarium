@@ -8,7 +8,9 @@
    "model": "claude-sonnet-5-5",
    "effort": "high",
    "runs": 10,
+   "rounds": null,
    "started": "2026-12-16T05:52:01Z",
+   "live": true,
    "seconds": 812,
    "cost_usd": 8.4334,
    "outcomes": {
@@ -24,7 +26,9 @@
    "model": "claude-haiku-5-5",
    "effort": "medium",
    "runs": 5,
+   "rounds": null,
    "started": "2026-12-16T05:08:56Z",
+   "live": true,
    "seconds": 459,
    "cost_usd": 0.354,
    "outcomes": {
@@ -40,7 +44,9 @@
    "model": "claude-haiku-5-5",
    "effort": "medium",
    "runs": 5,
+   "rounds": null,
    "started": "2026-12-16T05:07:02Z",
+   "live": true,
    "seconds": 12,
    "cost_usd": 0.0078,
    "outcomes": {
@@ -56,7 +62,9 @@
    "model": "claude-haiku-5-5",
    "effort": "medium",
    "runs": 5,
+   "rounds": null,
    "started": "2026-12-16T05:03:25Z",
+   "live": true,
    "seconds": 89,
    "cost_usd": 0.0841,
    "outcomes": {
