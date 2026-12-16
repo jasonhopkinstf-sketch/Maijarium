@@ -50,7 +50,7 @@ def _view_for(scn: Scenario, actor_id: str, rnd: int, scene: str, event: str | N
             for p in proposals if p.status == "open"
         ],
         "messages": visible_msgs[-30:],
-        "your_private_notes": notes.get(actor_id, [])[-4:],
+        "your_earlier_aims": notes.get(actor_id, [])[-4:],
         "referee_feedback_to_you": feedback.get(actor_id, [])[-6:],
         "walked_away": sorted(walked),
     }
@@ -104,9 +104,10 @@ def run_one(scn: Scenario, brain: Brain, seed: int, on_round: Callable[[int, str
                 round_log["moves"].append({"actor": actor_id, "error": str(e)})
                 continue
             move: dict[str, Any] = {"actor": actor_id}
-            if action.get("private_note"):
-                notes.setdefault(actor_id, []).append(f"[{scn.round_label(rnd)}] {action['private_note']}")
-                move["private_note"] = action["private_note"]
+            aim = action.get("next_steps") or action.get("private_note")
+            if aim:
+                notes.setdefault(actor_id, []).append(f"[{scn.round_label(rnd)}] {aim}")
+                move["next_steps"] = aim
             for m in action.get("messages") or []:
                 to = m.get("to", "all")
                 if to != "all" and to not in scn.actors:

@@ -90,7 +90,7 @@ def test_claude_brain_request_shape(scn, monkeypatch):
     class FakeMessages:
         def create(self, **kw):
             sent.update(kw)
-            empty = {"private_note": "", "messages": [], "responses": [], "walk_away": False,
+            empty = {"next_steps": "", "messages": [], "responses": [], "walk_away": False,
                      "new_proposal": {"make_proposal": False, "members": [], "support": [], "abstain": [],
                                       "terms": [], "side_deals": "", "pitch": ""}}
             return SimpleNamespace(stop_reason="end_turn", usage=SimpleNamespace(input_tokens=1, output_tokens=1),

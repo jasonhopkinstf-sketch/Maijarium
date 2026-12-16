@@ -29,7 +29,9 @@ from .scenario import Actor, Scenario
 ACTION_SCHEMA: dict[str, Any] = {
     "type": "object",
     "properties": {
-        "private_note": {"type": "string", "description": "Your private reasoning and plan. Only you see it."},
+        # 0.2.0: worded as a plan, not as "reasoning": asking a model to write out its reasoning is read by Anthropic's
+        # classifiers as an attempt to extract it, and Haiku 5.5 declined every turn
+        "next_steps": {"type": "string", "description": "Your side's aim for the next round, in one to three sentences. Kept for your later turns; the other parties never see it."},
         "messages": {
             "type": "array",
             "items": {
@@ -79,7 +81,7 @@ ACTION_SCHEMA: dict[str, Any] = {
         },
         "walk_away": {"type": "boolean", "description": "True only if you are leaving talks for opposition for good."},
     },
-    "required": ["private_note", "messages", "responses", "new_proposal", "walk_away"],
+    "required": ["next_steps", "messages", "responses", "new_proposal", "walk_away"],
     "additionalProperties": False,
 }
 
@@ -268,7 +270,7 @@ class StubBrain:
         rnd = view["round"]
         last = scn.max_rounds - 1
         pressure = rnd / max(last, 1)  # 0 at start, 1 at the deadline
-        out: dict[str, Any] = {"private_note": "", "messages": [], "responses": [],
+        out: dict[str, Any] = {"next_steps": "", "messages": [], "responses": [],
                                "new_proposal": {"make_proposal": False, "members": [], "support": [], "abstain": [],
                                                 "terms": [], "side_deals": "", "pitch": ""},
                                "walk_away": False}
