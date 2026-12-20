@@ -1,0 +1,114 @@
+{
+ "scenario": "nz-coalition-2026",
+ "brain": "claude-opus-5-5",
+ "runs": 5,
+ "outcomes": {
+  "National + ACT + NZ First (support: Opportunity (TOP))": 5
+ },
+ "roles": {
+  "national": {
+   "in government": 5
+  },
+  "labour": {
+   "opposition": 5
+  },
+  "greens": {
+   "opposition": 5
+  },
+  "act": {
+   "in government": 5
+  },
+  "nz-first": {
+   "in government": 5
+  },
+  "top": {
+   "support deal": 5
+  },
+  "te-pati-maori": {
+   "opposition": 5
+  }
+ },
+ "terms": {
+  "new_taxes": {
+   "none": 5
+  },
+  "paris_agreement": {
+   "stay": 5
+  },
+  "climate_commission": {
+   "keep_independent": 5
+  },
+  "bottom_trawling": {
+   "phased_with_review": 5
+  },
+  "waitangi_tribunal": {
+   "leave_alone": 5
+  },
+  "treaty_constitution": {
+   "review_clauses": 5
+  },
+  "maori_seats": {
+   "status_quo": 5
+  },
+  "competition": {
+   "stronger_powers": 5
+  },
+  "lobbying_donations": {
+   "caps_and_register": 5
+  },
+  "health_plan": {
+   "cross_party_10yr": 5
+  },
+  "kiwisaver": {
+   "status_quo": 3,
+   "employer_6pct": 2
+  },
+  "immigration": {
+   "tighter": 5
+  },
+  "fiscal": {
+   "moderate_restraint": 5
+  },
+  "law_and_order": {
+   "tougher": 5
+  },
+  "regulatory_standards": {
+   "keep": 5
+  },
+  "foreign_minister": {
+   "someone_else": 5
+  },
+  "deal_structure": {
+   "bilateral": 5
+  }
+ },
+ "gave_up": {
+  "national": {
+   "kiwisaver": 3
+  },
+  "act": {
+   "climate_commission": 5,
+   "waitangi_tribunal": 5,
+   "lobbying_donations": 5,
+   "kiwisaver": 2
+  },
+  "nz-first": {
+   "bottom_trawling": 5,
+   "waitangi_tribunal": 5,
+   "lobbying_donations": 5,
+   "foreign_minister": 5,
+   "kiwisaver": 3
+  },
+  "top": {
+   "law_and_order": 5
+  }
+ },
+ "avg_score_when_signed": {
+  "national": 32.6,
+  "act": 6.6,
+  "nz-first": -5.8,
+  "top": 37.0
+ },
+ "avg_rounds": 4.2,
+ "errors": 0
+}
